@@ -1,0 +1,72 @@
+[NODE] Mounted NODEFS /disc -> D:\Games\Juiced (USA, Europe) (En,Fr,De,Es,It)
+[KRNL] Loaded XBE '/disc/default.xbe': base=0x10000 size=0x3AACE0 entry=0x001AF14A
+[NODE] wasm_init returned 0
+[KRNL] Entering statically recompiled XBE entry f_001AF14A...
+[ALLOC] size=65536 (0.06 MB) align=4096 -> 0x00400000 (bump=0x00410000)
+[KRNL] PsCreateSystemThreadEx tid=1 routine=0x001B196B ctx1=0x001AF0D6 ctx2=0x00000000 susp=0
+[CALL] indirect -> 0x001B196B (esp=0x0040FFD4 ebp=0x00000000)
+[CALL] indirect -> 0x001AF0D6 (esp=0x0040FF94 ebp=0x0040FFD0)
+[MEM] Unmapped read16 @ 0x310081C8 (esp=0x0040FF90 ebp=0x0040FFD0 eax=0x00000000)
+[MEM] Unmapped read16 @ 0x310081D6 (esp=0x0040FF90 ebp=0x0040FFD0 eax=0x00000000)
+[MEM] Unmapped read32 @ 0x310081B2 (esp=0x0040FF90 ebp=0x0040FFD0 eax=0x00000000)
+[KCALL] k_47 esp=0x0040FF40 ebp=0x0040FF8C ret=0x001B14D1 a0=0x3153D8 a1=0x1
+[KCALL] k_107 esp=0x0040FF28 ebp=0x0040FF44 ret=0x001B47CA a0=0x390F20 a1=0x1B47A0
+[KCALL] k_113 esp=0x0040FF2C ebp=0x0040FF44 ret=0x001B47D7 a0=0x390F40 a1=0x0
+[KCALL] k_24 esp=0x0040FF04 ebp=0x0040FF1C ret=0x001B4D9E a0=0x11 a1=0x40FF38
+[KCALL] k_301 esp=0x0040FF14 ebp=0x0040FF1C ret=0x001B4DA5 a0=0x0 a1=0x40FF44
+[KCALL] k_149 esp=0x0040FF20 ebp=0x0040FF44 ret=0x001B479F a0=0x390F40 a1=0xB5659000
+[ALLOC] size=1048576 (1.00 MB) align=4096 -> 0x00410000 (bump=0x00510000)
+[CALL] indirect -> 0x0021D2FB (esp=0x0040F314 ebp=0x0040FF38)
+[KRNL] HalReturnToFirmware(2)
+[CPU] Noreturn trap reached @ 0x001AE6DC
+[CALL] indirect -> 0x001B7AD5 (esp=0x0040FF30 ebp=0x0040FF8C)
+[CALL] indirect -> 0x001BB7D5 (esp=0x0040FEDC ebp=0x0040FF14)
+[CALL] indirect -> 0x001BB7D5 (esp=0x0040FEDC ebp=0x0040FF14)
+[CALL] indirect -> 0x001BB7D5 (esp=0x0040FEDC ebp=0x0040FF14)
+[CALL] indirect -> 0x001BB7D5 (esp=0x0040FEDC ebp=0x0040FF14)
+[CALL] indirect -> 0x001BB7D5 (esp=0x0040FEDC ebp=0x0040FF14)
+[CALL] indirect -> 0x001BB7D5 (esp=0x0040FEDC ebp=0x0040FF14)
+[CALL] indirect -> 0x001BB7D5 (esp=0x0040FEDC ebp=0x0040FF14)
+[CALL] indirect -> 0x001BB7D5 (esp=0x0040FEDC ebp=0x0040FF14)
+[CALL] indirect -> 0x001BB7D5 (esp=0x0040FEDC ebp=0x0040FF14)
+[CALL] indirect -> 0x001BB7D5 (esp=0x0040FEDC ebp=0x0040FF14)
+[CALL] indirect -> 0x001BB7D5 (esp=0x0040FEDC ebp=0x0040FF14)
+[CALL] indirect -> 0x001BB7D5 (esp=0x0040FEDC ebp=0x0040FF14)
+[CALL] indirect -> 0x001BB7D5 (esp=0x0040FEDC ebp=0x0040FF14)
+[CALL] indirect -> 0x001BB7D5 (esp=0x0040FEDC ebp=0x0040FF14)
+[CALL] indirect -> 0x001BA52F (esp=0x0040FF30 ebp=0x0040FF8C)
+[CALL] indirect -> 0x001B8CAB (esp=0x0040FF38 ebp=0x0040FF8C)
+[CALL] indirect -> 0x0022E609 (esp=0x0040FF30 ebp=0x0040FF8C)
+[CALL] indirect -> 0x001B6124 (esp=0x0040FF30 ebp=0x0040FF8C)
+[CALL] indirect -> 0x001B7E2B (esp=0x0040FF30 ebp=0x0040FF8C)
+[CALL] indirect -> 0x001BA458 (esp=0x0040FF30 ebp=0x0040FF8C)
+[CALL] indirect -> 0x001FE1E8 (esp=0x0040FF30 ebp=0x0040FF8C)
+[CALL] indirect -> 0x002BEC0E (esp=0x0040FF30 ebp=0x0040FF8C)
+[CALL] indirect -> 0x00279908 (esp=0x0040FF30 ebp=0x0040FF8C)
+[CALL] indirect -> 0x00279913 (esp=0x0040FF30 ebp=0x0040FF8C)
+[CALL] indirect -> 0x0027C5FC (esp=0x0040FF30 ebp=0x0040FF8C)
+[CALL] indirect -> 0x0027C607 (esp=0x0040FF30 ebp=0x0040FF8C)
+[CALL] indirect -> 0x002C6380 (esp=0x0040FF30 ebp=0x0040FF8C)
+[CALL] indirect -> 0x002C63B0 (esp=0x0040FF30 ebp=0x0040FF8C)
+[CALL] indirect -> 0x001FE3D0 (esp=0x0040FF30 ebp=0x0040FF8C)
+[CALL] indirect -> 0x001814E0 (esp=0x0040FEE0 ebp=0x0040FF24)
+[ALLOC] size=262144 (0.25 MB) align=4096 -> 0x00511000 (bump=0x00551000)
+[CALL] indirect -> 0x001814E0 (esp=0x0040FEFC ebp=0x0040FF8C)
+[CALL] indirect -> 0x001FE3F0 (esp=0x0040FF30 ebp=0x0040FF8C)
+[CALL] indirect -> 0x001814E0 (esp=0x0040FEFC ebp=0x0040FF8C)
+[CALL] indirect -> 0x001FE410 (esp=0x0040FF30 ebp=0x0040FF8C)
+[CALL] indirect -> 0x001814E0 (esp=0x0040FEFC ebp=0x0040FF8C)
+[CALL] indirect -> 0x001FE430 (esp=0x0040FF30 ebp=0x0040FF8C)
+[ALLOC] size=1048576 (1.00 MB) align=4096 -> 0x00551000 (bump=0x00651000)
+[ALLOC] size=5246976 (5.00 MB) align=4096 -> 0x00651000 (bump=0x00B52000)
+[KCALL] k_24 esp=0x0040FE84 ebp=0x0040FEA4 ret=0x001C22EB a0=0x7 a1=0x40FE9C
+[KCALL] k_24 esp=0x0040FE84 ebp=0x0040FEA4 ret=0x001AE731 a0=0x104 a1=0x40FE9C
+[KCALL] k_24 esp=0x0040FD24 ebp=0x0040FD44 ret=0x001C27D8 a0=0x8 a1=0x40FD3C
+[KCALL] k_24 esp=0x0040FD14 ebp=0x0040FD34 ret=0x001AE708 a0=0x103 a1=0x40FD2C
+[KCALL] k_24 esp=0x0040FD24 ebp=0x0040FD44 ret=0x001C27D8 a0=0x8 a1=0x40FD3C
+[KCALL] k_24 esp=0x0040FD14 ebp=0x0040FD34 ret=0x001AE708 a0=0x103 a1=0x40FD2C
+[KCALL] k_24 esp=0x0040FD24 ebp=0x0040FD44 ret=0x001C27D8 a0=0x8 a1=0x40FD3C
+[KCALL] k_24 esp=0x0040FD14 ebp=0x0040FD34 ret=0x001AE708 a0=0x103 a1=0x40FD2C
+[ALLOC] size=45613056 (43.50 MB) align=4096 -> 0x00B52000 (bump=0x036D2000)
+[NODE] Post-boot frames=0 res=640x480
+[NODE] Wrote C:\Users\Admin\Desktop\projects\Juiced Static Web Port\build\wasm_frame.ppm (non-black pixels: 0/307200)

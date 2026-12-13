@@ -1,0 +1,548 @@
+[NODE] Mounted NODEFS /disc -> D:\Games\Juiced (USA, Europe) (En,Fr,De,Es,It)
+[KRNL] Loaded XBE '/disc/default.xbe': base=0x10000 size=0x3AACE0 entry=0x001AF14A
+[NODE] wasm_init returned 0
+[KRNL] Entering statically recompiled XBE entry f_001AF14A...
+[ALLOC] size=65536 (0.06 MB) align=4096 -> 0x00400000 (bump=0x00410000)
+[KRNL] PsCreateSystemThreadEx tid=1 routine=0x001B196B ctx1=0x001AF0D6 ctx2=0x00000000 susp=0
+[CALL] indirect -> 0x001B196B (esp=0x0040FFD4 ebp=0x00000000)
+[CALL] indirect -> 0x001AF0D6 (esp=0x0040FF94 ebp=0x0040FFD0)
+[MEM] Unmapped read16 @ 0x310081C8 (esp=0x0040FF90 ebp=0x0040FFD0 eax=0x00000000)
+[MEM] Unmapped read16 @ 0x310081D6 (esp=0x0040FF90 ebp=0x0040FFD0 eax=0x00000000)
+[MEM] Unmapped read32 @ 0x310081B2 (esp=0x0040FF90 ebp=0x0040FFD0 eax=0x00000000)
+[KCALL] k_47 esp=0x0040FF40 ebp=0x0040FF8C ret=0x001B14D1 a0=0x3153D8 a1=0x1
+[KCALL] k_107 esp=0x0040FF28 ebp=0x0040FF44 ret=0x001B47CA a0=0x390F20 a1=0x1B47A0
+[KCALL] k_113 esp=0x0040FF2C ebp=0x0040FF44 ret=0x001B47D7 a0=0x390F40 a1=0x0
+[KCALL] k_24 esp=0x0040FF04 ebp=0x0040FF1C ret=0x001B4D9E a0=0x11 a1=0x40FF38
+[KCALL] k_301 esp=0x0040FF14 ebp=0x0040FF1C ret=0x001B4DA5 a0=0x0 a1=0x40FF44
+[KCALL] k_149 esp=0x0040FF20 ebp=0x0040FF44 ret=0x001B479F a0=0x390F40 a1=0xB5659000
+[ALLOC] size=1048576 (1.00 MB) align=4096 -> 0x00410000 (bump=0x00510000)
+[CALL] indirect -> 0x0021D2FB (esp=0x0040F314 ebp=0x0040FF38)
+[KRNL] HalReturnToFirmware(2)
+[CPU] Noreturn trap reached @ 0x001AE6DC
+[CALL] indirect -> 0x001B7AD5 (esp=0x0040FF30 ebp=0x0040FF8C)
+[CALL] indirect -> 0x001BB7D5 (esp=0x0040FEDC ebp=0x0040FF14)
+[CALL] indirect -> 0x001BB7D5 (esp=0x0040FEDC ebp=0x0040FF14)
+[CALL] indirect -> 0x001BB7D5 (esp=0x0040FEDC ebp=0x0040FF14)
+[CALL] indirect -> 0x001BB7D5 (esp=0x0040FEDC ebp=0x0040FF14)
+[CALL] indirect -> 0x001BB7D5 (esp=0x0040FEDC ebp=0x0040FF14)
+[CALL] indirect -> 0x001BB7D5 (esp=0x0040FEDC ebp=0x0040FF14)
+[CALL] indirect -> 0x001BB7D5 (esp=0x0040FEDC ebp=0x0040FF14)
+[CALL] indirect -> 0x001BB7D5 (esp=0x0040FEDC ebp=0x0040FF14)
+[CALL] indirect -> 0x001BB7D5 (esp=0x0040FEDC ebp=0x0040FF14)
+[CALL] indirect -> 0x001BB7D5 (esp=0x0040FEDC ebp=0x0040FF14)
+[CALL] indirect -> 0x001BB7D5 (esp=0x0040FEDC ebp=0x0040FF14)
+[CALL] indirect -> 0x001BB7D5 (esp=0x0040FEDC ebp=0x0040FF14)
+[CALL] indirect -> 0x001BB7D5 (esp=0x0040FEDC ebp=0x0040FF14)
+[CALL] indirect -> 0x001BB7D5 (esp=0x0040FEDC ebp=0x0040FF14)
+[CALL] indirect -> 0x001BA52F (esp=0x0040FF30 ebp=0x0040FF8C)
+[CALL] indirect -> 0x001B8CAB (esp=0x0040FF38 ebp=0x0040FF8C)
+[CALL] indirect -> 0x0022E609 (esp=0x0040FF30 ebp=0x0040FF8C)
+[CALL] indirect -> 0x001B6124 (esp=0x0040FF30 ebp=0x0040FF8C)
+[CALL] indirect -> 0x001B7E2B (esp=0x0040FF30 ebp=0x0040FF8C)
+[CALL] indirect -> 0x001BA458 (esp=0x0040FF30 ebp=0x0040FF8C)
+[CALL] indirect -> 0x001FE1E8 (esp=0x0040FF30 ebp=0x0040FF8C)
+[CALL] indirect -> 0x002BEC0E (esp=0x0040FF30 ebp=0x0040FF8C)
+[CALL] indirect -> 0x00279908 (esp=0x0040FF30 ebp=0x0040FF8C)
+[CALL] indirect -> 0x00279913 (esp=0x0040FF30 ebp=0x0040FF8C)
+[CALL] indirect -> 0x0027C5FC (esp=0x0040FF30 ebp=0x0040FF8C)
+[CALL] indirect -> 0x0027C607 (esp=0x0040FF30 ebp=0x0040FF8C)
+[CALL] indirect -> 0x002C6380 (esp=0x0040FF30 ebp=0x0040FF8C)
+[CALL] indirect -> 0x002C63B0 (esp=0x0040FF30 ebp=0x0040FF8C)
+[CALL] indirect -> 0x001FE3D0 (esp=0x0040FF30 ebp=0x0040FF8C)
+[CALL] indirect -> 0x001814E0 (esp=0x0040FEE0 ebp=0x0040FF24)
+[ALLOC] size=262144 (0.25 MB) align=4096 -> 0x00511000 (bump=0x00551000)
+[CALL] indirect -> 0x001814E0 (esp=0x0040FEFC ebp=0x0040FF8C)
+[CALL] indirect -> 0x001FE3F0 (esp=0x0040FF30 ebp=0x0040FF8C)
+[CALL] indirect -> 0x001814E0 (esp=0x0040FEFC ebp=0x0040FF8C)
+[CALL] indirect -> 0x001FE410 (esp=0x0040FF30 ebp=0x0040FF8C)
+[CALL] indirect -> 0x001814E0 (esp=0x0040FEFC ebp=0x0040FF8C)
+[CALL] indirect -> 0x001FE430 (esp=0x0040FF30 ebp=0x0040FF8C)
+[ALLOC] size=1048576 (1.00 MB) align=4096 -> 0x00551000 (bump=0x00651000)
+[ALLOC] size=5246976 (5.00 MB) align=4096 -> 0x00651000 (bump=0x00B52000)
+[KCALL] k_24 esp=0x0040FE84 ebp=0x0040FEA4 ret=0x001C22EB a0=0x7 a1=0x40FE9C
+[KCALL] k_24 esp=0x0040FE84 ebp=0x0040FEA4 ret=0x001AE731 a0=0x104 a1=0x40FE9C
+[KCALL] k_24 esp=0x0040FD24 ebp=0x0040FD44 ret=0x001C27D8 a0=0x8 a1=0x40FD3C
+[KCALL] k_24 esp=0x0040FD14 ebp=0x0040FD34 ret=0x001AE708 a0=0x103 a1=0x40FD2C
+[KCALL] k_24 esp=0x0040FD24 ebp=0x0040FD44 ret=0x001C27D8 a0=0x8 a1=0x40FD3C
+[KCALL] k_24 esp=0x0040FD14 ebp=0x0040FD34 ret=0x001AE708 a0=0x103 a1=0x40FD2C
+[KCALL] k_24 esp=0x0040FD24 ebp=0x0040FD44 ret=0x001C27D8 a0=0x8 a1=0x40FD3C
+[KCALL] k_24 esp=0x0040FD14 ebp=0x0040FD34 ret=0x001AE708 a0=0x103 a1=0x40FD2C
+[ALLOC] size=45613056 (43.50 MB) align=4096 -> 0x00B52000 (bump=0x036D2000)
+[KCALL] k_107 esp=0x0040FC3C ebp=0x0040FC64 ret=0x002B1D49 a0=0x2BBB7C a1=0x2B5CF0
+[NV2A] Registered GPU ISR=0x002B5BD0 ctx=0x002BBAF8
+[KCALL] k_47 esp=0x0040FC3C ebp=0x0040FC64 ret=0x002B1DFE a0=0x2BBC5C a1=0x1
+[FS] Opened (0 bytes): ./saves/D/filelist.txt -> h=0x44
+[KCALL] k_301 esp=0x0040FD60 ebp=0x0040FD98 ret=0x001AF6EA a0=0xC0000034 a1=0x1B074E
+[KCALL] k_301 esp=0x0040FD34 ebp=0x0040FD6C ret=0x001AF6EA a0=0xC0000034 a1=0x1B074E
+[FS] Opened (27459204 bytes): /disc/textures.dat -> h=0x44
+[FS] Opened (0 bytes): ./saves/Z/textures.dat_confirm -> h=0x44
+[FS] Opened (27459584 bytes): ./saves/Z/textures.dat -> h=0x44
+[ALLOC] size=65536 (0.06 MB) align=4096 -> 0x036DA000 (bump=0x036EA000)
+[KRNL] PsCreateSystemThreadEx tid=2 routine=0x001B196B ctx1=0x001807E0 ctx2=0x0057A0F8 susp=1
+[KRNL] NtResumeThread tid=2 prev_susp=1 now_susp=0
+[WORKER] starting tid=2 routine=0x001B196B ctx1=0x001807E0 ctx2=0x0057A0F8
+[NODE] Post-boot frames=0 res=160x120
+[NODE] Wrote C:\Users\Admin\Desktop\projects\Juiced Static Web Port\build\wasm_frame.ppm (non-black pixels: 0/19200)
+[WORKER] tid=2 yielded on event 0x4C (start)
+[KCALL] k_113 esp=0x0040FD40 ebp=0x0040FDB8 ret=0x002BE5D3 a0=0x3370E0 a1=0x0
+[KCALL] k_113 esp=0x0040FDAC ebp=0x0040FE10 ret=0x002BE081 a0=0x334AB8 a1=0x0
+[KCALL] k_107 esp=0x0040FD98 ebp=0x0040FDB4 ret=0x002BDE45 a0=0x334994 a1=0x2C0709
+[KCALL] k_113 esp=0x0040FD9C ebp=0x0040FDB4 ret=0x002BDE50 a0=0x3349B0 a1=0x0
+[KCALL] k_107 esp=0x0040FD4C ebp=0x0040FD6C ret=0x002BDF03 a0=0x80000D04 a1=0x2C3400
+[KCALL] k_47 esp=0x0040FD50 ebp=0x0040FD6C ret=0x002BE009 a0=0x80000D84 a1=0x1
+[KCALL] k_113 esp=0x0040FD34 ebp=0x0040FD54 ret=0x002BE0A7 a0=0x80000D3C a1=0x0
+[KCALL] k_107 esp=0x0040FD30 ebp=0x0040FD54 ret=0x002BE0BA a0=0x80000D64 a1=0x2C27B6
+[FS] Opened (8444800 bytes): /disc/ui.dat -> h=0x50
+[FS] Opened (0 bytes): ./saves/Z/ui.dat_confirm -> h=0x50
+[FS] Opened (8445952 bytes): ./saves/Z/ui.dat -> h=0x50
+[ALLOC] size=65536 (0.06 MB) align=4096 -> 0x036F0000 (bump=0x03700000)
+[NV2A] Frame #1 presented! res=640x480 fb=0x00C54000 draws=38
+[NV2A] Frame #2 presented! res=640x480 fb=0x00D80000 draws=76
+[NV2A] Frame #3 presented! res=640x480 fb=0x00C54000 draws=114
+[FS] Opened (902688 bytes): /disc/scripts.dat -> h=0x50
+[FS] Opened (0 bytes): ./saves/Z/scripts.dat_confirm -> h=0x50
+[FS] Opened (903168 bytes): ./saves/Z/scripts.dat -> h=0x50
+[ALLOC] size=2097152 (2.00 MB) align=4096 -> 0x03700000 (bump=0x03900000)
+[FS] Opened (903168 bytes): ./saves/Z/scripts.dat -> h=0x50
+[FS] Opened (5565491 bytes): /disc/mesh.dat -> h=0x50
+[FS] Opened (0 bytes): ./saves/Z/mesh.dat_confirm -> h=0x50
+[FS] Opened (5566464 bytes): ./saves/Z/mesh.dat -> h=0x50
+[FS] Opened (47022 bytes): /disc/models.dat -> h=0x54
+[KCALL] k_301 esp=0x0040FD38 ebp=0x0040FD70 ret=0x001AF6EA a0=0xC0000034 a1=0x1B074E
+[FS] Opened (47022 bytes): /disc/models.dat -> h=0x54
+[FS] Opened (0 bytes): ./saves/D/filelist.txt -> h=0x58
+[KCALL] k_301 esp=0x0040FE20 ebp=0x0040FE58 ret=0x001AF6EA a0=0xC0000034 a1=0x1B074E
+[ALLOC] size=4194304 (4.00 MB) align=4096 -> 0x03900000 (bump=0x03D00000)
+[KCALL] k_301 esp=0x0040FE10 ebp=0x0040FE48 ret=0x001AF6EA a0=0xC0000034 a1=0x1B074E
+[KCALL] k_24 esp=0x0040FD98 ebp=0x0040FDB8 ret=0x001FDA29 a0=0x9 a1=0x40FDB0
+[ALLOC] size=65536 (0.06 MB) align=16384 -> 0x03D24000 (bump=0x03D34000)
+[ALLOC] size=77824 (0.07 MB) align=16384 -> 0x03D58000 (bump=0x03D6B000)
+[KCALL] k_47 esp=0x0040FD6C ebp=0x0040FD84 ret=0x00281212 a0=0x3D0011C a1=0x1
+[KCALL] k_107 esp=0x0040FDA0 ebp=0x03D000FC ret=0x0027B033 a0=0x3D005BC a1=0x27AE00
+[KCALL] k_113 esp=0x0040FDA4 ebp=0x03D000FC ret=0x0027B042 a0=0x3D005DC a1=0x0
+[KCALL] k_107 esp=0x0040FDA0 ebp=0x03D000FC ret=0x0027B051 a0=0x3D00604 a1=0x27AC91
+[KCALL] k_47 esp=0x0040FDA4 ebp=0x03D000FC ret=0x0027B0B5 a0=0x3D00620 a1=0x1
+[FS] Opened (18608 bytes): /disc/audio/dsstdfx.bin -> h=0x628
+[FS] Opened (18608 bytes): /disc/audio/dsstdfx.bin -> h=0x628
+[FS] Opened (12 bytes): ./saves/D/filelist.txt -> h=0x62C
+[ALLOC] size=393216 (0.38 MB) align=16 -> 0x03D78110 (bump=0x03DD8110)
+[KCALL] k_113 esp=0x0040FE08 ebp=0xFFF00115 ret=0x0029C55A a0=0x413030 a1=0x0
+[KCALL] k_107 esp=0x0040FE04 ebp=0xFFF00115 ret=0x0029C56D a0=0x413058 a1=0x2A68AA
+[FS] Opened (160 bytes): /disc/audio/XactSounds.xsb -> h=0x628
+[FS] Opened (160 bytes): /disc/audio/XactSounds.xsb -> h=0x628
+[FS] Opened (31 bytes): ./saves/D/filelist.txt -> h=0x62C
+[KCALL] k_301 esp=0x0040FBAC ebp=0x0040FDC4 ret=0x001C2AC5 a0=0xC0000034 a1=0x411EF0
+[KCALL] k_301 esp=0x0040FCF8 ebp=0x0040FD30 ret=0x001AF6EA a0=0xC0000034 a1=0x1B074E
+[FS] Opened (3747 bytes): /disc/audio/music/music.cfg -> h=0x628
+[FS] Opened (53 bytes): ./saves/D/filelist.txt -> h=0x62C
+[FS] Opened (4104 bytes): /disc/audio/music/music.dat -> h=0x62C
+[FS] Opened (4104 bytes): /disc/audio/music/music.dat -> h=0x62C
+[FS] Opened (76 bytes): ./saves/D/filelist.txt -> h=0x630
+[ALLOC] size=65536 (0.06 MB) align=4096 -> 0x03DD9000 (bump=0x03DE9000)
+[KRNL] PsCreateSystemThreadEx tid=3 routine=0x001B196B ctx1=0x0029FF33 ctx2=0x00413AD0 susp=0
+[WORKER] starting tid=3 routine=0x001B196B ctx1=0x0029FF33 ctx2=0x00413AD0
+[WORKER] tid=3 yielded on event 0x62C (start)
+[FS] Opened (2999610 bytes): /disc/audio/music/wma/track01.wma -> h=0x634
+[FS] Opened (4307916 bytes): /disc/audio/music/wma/track02.wma -> h=0x634
+[FS] Opened (3393894 bytes): /disc/audio/music/wma/track03.wma -> h=0x634
+[FS] Opened (3782204 bytes): /disc/audio/music/wma/track04.wma -> h=0x634
+[FS] Opened (7467398 bytes): /disc/audio/music/wma/track05.wma -> h=0x634
+[FS] Opened (1942212 bytes): /disc/audio/music/wma/track06.wma -> h=0x634
+[FS] Opened (3268440 bytes): /disc/audio/music/wma/track07.wma -> h=0x634
+[FS] Opened (4612590 bytes): /disc/audio/music/wma/track08.wma -> h=0x634
+[FS] Opened (3166882 bytes): /disc/audio/music/wma/track09.wma -> h=0x634
+[FS] Opened (3465582 bytes): /disc/audio/music/wma/track10.wma -> h=0x634
+[FS] Opened (4260124 bytes): /disc/audio/music/wma/track11.wma -> h=0x634
+[FS] Opened (5765572 bytes): /disc/audio/music/wma/track12.wma -> h=0x634
+[FS] Opened (6494400 bytes): /disc/audio/music/wma/track13.wma -> h=0x634
+[FS] Opened (5666816 bytes): /disc/audio/music/wma/track14.wma -> h=0x634
+[FS] Opened (3022772 bytes): /disc/audio/music/wma/track15.wma -> h=0x634
+[FS] Opened (4098826 bytes): /disc/audio/music/wma/track16.wma -> h=0x634
+[FS] Opened (3698568 bytes): /disc/audio/music/wma/track17.wma -> h=0x634
+[FS] Opened (3728438 bytes): /disc/audio/music/wma/track18.wma -> h=0x634
+[FS] Opened (4200384 bytes): /disc/audio/music/wma/track19.wma -> h=0x634
+[FS] Opened (3238178 bytes): /disc/audio/music/wma/track20.wma -> h=0x634
+[FS] Opened (3035454 bytes): /disc/audio/music/wma/track21.wma -> h=0x634
+[FS] Opened (3919606 bytes): /disc/audio/music/wma/track22.wma -> h=0x634
+[FS] Opened (6548166 bytes): /disc/audio/music/wma/track23.wma -> h=0x634
+[FS] Opened (3423764 bytes): /disc/audio/music/wma/track24.wma -> h=0x634
+[FS] Opened (5072588 bytes): /disc/audio/music/wma/track25.wma -> h=0x634
+[SLEEP #1] tid=1 frames=3 esp=0x0040FCE0 stack_rets: 0x001AE528 0x001AE580 0x001A718F 0x001A2DEF 0x001A05DE 0x0001CD07
+[WORKER] resuming tid=3 entry=0x001B196B
+[FS] Opened (2999610 bytes): /disc/audio/music/wma/track01.wma -> h=0x628
+[HB t=2.0s] tid=3 esp=0x03DE8CB4 ebp=0x03DE8CF0 ebp_ret=0x00286B63->0x00286556 frames=3
+[HB t=2.0s] tid=3 esp=0x03DE8CB4 ebp=0x03DE8CF0 ebp_ret=0x00286B63->0x00286556 frames=3
+[HB t=2.0s] tid=3 esp=0x07EADECC ebp=0xFD000000 ebp_ret=0x00000000->0x00000000 frames=3
+[WORKER] tid=3 yielded on event 0x62C (resume)
+[SLEEP #2] tid=1 frames=3 esp=0x0040FCE0 stack_rets: 0x001AE528 0x001AE580 0x001A718F 0x001A2DEF 0x001A05DE 0x0001CD07
+[SLEEP #3] tid=1 frames=3 esp=0x0040FCE0 stack_rets: 0x001AE528 0x001AE580 0x001A718F 0x001A2DEF 0x001A05DE 0x0001CD07
+[SLEEP #4] tid=1 frames=3 esp=0x0040FCE0 stack_rets: 0x001AE528 0x001AE580 0x001A718F 0x001A2DEF 0x001A05DE 0x0001CD07
+[SLEEP #5] tid=1 frames=3 esp=0x0040FCE0 stack_rets: 0x001AE528 0x001AE580 0x001A718F 0x001A2DEF 0x001A05DE 0x0001CD07
+[SLEEP #50] tid=1 frames=3 esp=0x0040FE14 stack_rets: 0x001AE528 0x001AE580 0x001A71F7 0x001A2F36 0x001A061E 0x0001ABC5 0x0001A822
+[FS] Opened (1271207 bytes): /disc/cartextures.dat -> h=0x634
+[FS] Opened (0 bytes): ./saves/Z/cartextures.dat_confirm -> h=0x634
+[FS] Opened (1271808 bytes): ./saves/Z/cartextures.dat -> h=0x634
+[FS] Opened (1271808 bytes): ./saves/Z/cartextures.dat -> h=0x634
+[FS] Opened (2673125 bytes): /disc/carmesh.dat -> h=0x634
+[FS] Opened (0 bytes): ./saves/Z/carmesh.dat_confirm -> h=0x634
+[FS] Opened (2674688 bytes): ./saves/Z/carmesh.dat -> h=0x634
+[FS] Opened (2674688 bytes): ./saves/Z/carmesh.dat -> h=0x634
+[FS] Opened (348 bytes): /disc/carmodels.dat -> h=0x634
+[FS] Opened (0 bytes): ./saves/Z/carmodels.dat_confirm -> h=0x634
+[FS] Opened (2048 bytes): ./saves/Z/carmodels.dat -> h=0x634
+[FS] Opened (2048 bytes): ./saves/Z/carmodels.dat -> h=0x634
+[FS] Opened (8444800 bytes): /disc/ui.dat -> h=0x634
+[FS] Opened (0 bytes): ./saves/Z/ui.dat_confirm -> h=0x634
+[FS] Opened (8445952 bytes): ./saves/Z/ui.dat -> h=0x634
+[FS] Opened (8445952 bytes): ./saves/Z/ui.dat -> h=0x634
+[KCALL] k_301 esp=0x0040FDD0 ebp=0x0040FE08 ret=0x001AF6EA a0=0xC0000034 a1=0x1B074E
+[KCALL] k_301 esp=0x0040FDAC ebp=0x0040FDE4 ret=0x001AF6EA a0=0xC0000034 a1=0x1B074E
+[KCALL] k_301 esp=0x0040FCE8 ebp=0x0040FD20 ret=0x001AF6EA a0=0xC0000034 a1=0x1B074E
+[FS] Opened (1661 bytes): /disc/audio/ui/ui/ui.cfg -> h=0x634
+[FS] Opened (99 bytes): ./saves/D/filelist.txt -> h=0x638
+[FS] Opened (148224 bytes): /disc/audio/ui/ui/ui.dat -> h=0x638
+[FS] Opened (148224 bytes): /disc/audio/ui/ui/ui.dat -> h=0x638
+[FS] Opened (119 bytes): ./saves/D/filelist.txt -> h=0x63C
+[KCALL] k_301 esp=0x0040FDD0 ebp=0x0040FE08 ret=0x001AF6EA a0=0xC0000034 a1=0x1B074E
+[NV2A] Frame #4 presented! res=640x480 fb=0x00D80000 draws=152
+[NV2A] Frame #5 presented! res=640x480 fb=0x00C54000 draws=190
+[KCALL] k_301 esp=0x0040FCDC ebp=0x0040FD14 ret=0x001AF6EA a0=0xC0000034 a1=0x1B074E
+[WORKER] resuming tid=2 entry=0x00180210
+[FS] Opened (27459584 bytes): ./saves/Z/textures.dat -> h=0x634
+[FS] Opened (0 bytes): ./saves/Z/textures.dat_confirm -> h=0x634
+[FS] Opened (27459204 bytes): /disc/textures.dat -> h=0x634
+[FS] Opened (5566464 bytes): ./saves/Z/mesh.dat -> h=0x634
+[FS] Opened (0 bytes): ./saves/Z/mesh.dat_confirm -> h=0x634
+[FS] Opened (5565491 bytes): /disc/mesh.dat -> h=0x634
+[FS] Opened (3184640 bytes): ./saves/Z/racee.xwb -> h=0x634
+[FS] Opened (0 bytes): ./saves/Z/racee.xwb_confirm -> h=0x634
+[FS] Opened (3184640 bytes): /disc/audio/speech/racee/racee.xwb -> h=0x634
+[FS] Opened (27459204 bytes): /disc/textures.dat -> h=0x634
+[FS] Opened (0 bytes): ./saves/Z/textures.dat_confirm -> h=0x634
+[FS] Opened (27459584 bytes): ./saves/Z/textures.dat -> h=0x634
+[FS] Opened (5565491 bytes): /disc/mesh.dat -> h=0x44
+[FS] Opened (0 bytes): ./saves/Z/mesh.dat_confirm -> h=0x44
+[FS] Opened (5566464 bytes): ./saves/Z/mesh.dat -> h=0x44
+[MEM] Unmapped read32 @ 0x3B10C397 (esp=0x036E9D80 ebp=0x00000001 eax=0x3B10C383)
+[MEM] Unmapped write32 @ 0x3B10C397 = 0x269EC3 (esp=0x036E9D80 ebp=0x00000001)
+[MEM] Unmapped read32 @ 0x3B10C397 (esp=0x036E9D80 ebp=0x00000001 eax=0x3B10C383)
+[MEM] Unmapped write32 @ 0x3B10C397 = 0x269EC3 (esp=0x036E9D80 ebp=0x00000001)
+[MEM] Unmapped read32 @ 0x3B10C397 (esp=0x036E9D80 ebp=0x00000001 eax=0x3B10C383)
+[MEM] Unmapped write32 @ 0x3B10C397 = 0x269EC3 (esp=0x036E9D80 ebp=0x00000001)
+[MEM] Unmapped read32 @ 0x3B10C397 (esp=0x036E9D80 ebp=0x00000001 eax=0x3B10C383)
+[MEM] Unmapped write32 @ 0x3B10C397 = 0x269EC3 (esp=0x036E9D80 ebp=0x00000001)
+[MEM] Unmapped read32 @ 0x3B10C397 (esp=0x036E9CBC ebp=0x00000001 eax=0x3B10C383)
+[MEM] Unmapped write32 @ 0x3B10C397 = 0x269EC3 (esp=0x036E9CBC ebp=0x00000001)
+[MEM] Unmapped read32 @ 0x3B10C397 (esp=0x036E9CBC ebp=0x00000001 eax=0x3B10C383)
+[MEM] Unmapped write32 @ 0x3B10C397 = 0x269EC3 (esp=0x036E9CBC ebp=0x00000001)
+[MEM] Unmapped read32 @ 0x3B10C397 (esp=0x036E9CBC ebp=0x00000001 eax=0x3B10C383)
+[MEM] Unmapped write32 @ 0x3B10C397 = 0x269EC3 (esp=0x036E9CBC ebp=0x00000001)
+[MEM] Unmapped read32 @ 0x3B10C397 (esp=0x036E9CBC ebp=0x00000001 eax=0x3B10C383)
+[MEM] Unmapped write32 @ 0x3B10C397 = 0x269EC3 (esp=0x036E9CBC ebp=0x00000001)
+[MEM] Unmapped read32 @ 0x3B10C397 (esp=0x036E9CBC ebp=0x00000001 eax=0x3B10C383)
+[MEM] Unmapped write32 @ 0x3B10C397 = 0x269EC3 (esp=0x036E9CBC ebp=0x00000001)
+[MEM] Unmapped read32 @ 0x3B10C397 (esp=0x036E9CBC ebp=0x00000001 eax=0x3B10C383)
+[MEM] Unmapped write32 @ 0x3B10C397 = 0x269EC3 (esp=0x036E9CBC ebp=0x00000001)
+[MEM] Unmapped read32 @ 0x3B10C397 (esp=0x036E9CBC ebp=0x00000001 eax=0x3B10C383)
+[MEM] Unmapped write32 @ 0x3B10C397 = 0x269EC3 (esp=0x036E9CBC ebp=0x00000001)
+[MEM] Unmapped read32 @ 0x3B10C397 (esp=0x036E9CBC ebp=0x00000001 eax=0x3B10C383)
+[MEM] Unmapped write32 @ 0x3B10C397 = 0x269EC3 (esp=0x036E9CBC ebp=0x00000001)
+[MEM] Unmapped read32 @ 0x3B10C397 (esp=0x036E9D80 ebp=0x00000001 eax=0x3B10C383)
+[MEM] Unmapped write32 @ 0x3B10C397 = 0x269EC3 (esp=0x036E9D80 ebp=0x00000001)
+[MEM] Unmapped read32 @ 0x3B10C397 (esp=0x036E9D80 ebp=0x00000001 eax=0x3B10C383)
+[MEM] Unmapped write32 @ 0x3B10C397 = 0x269EC3 (esp=0x036E9D80 ebp=0x00000001)
+[MEM] Unmapped read32 @ 0x3B10C397 (esp=0x036E9D80 ebp=0x00000001 eax=0x3B10C383)
+[MEM] Unmapped write32 @ 0x3B10C397 = 0x269EC3 (esp=0x036E9D80 ebp=0x00000001)
+[MEM] Unmapped read32 @ 0x3B10C397 (esp=0x036E9D80 ebp=0x00000001 eax=0x3B10C383)
+[MEM] Unmapped write32 @ 0x3B10C397 = 0x269EC3 (esp=0x036E9D80 ebp=0x00000001)
+[MEM] Unmapped read32 @ 0x3B10C397 (esp=0x036E9CBC ebp=0x00000001 eax=0x3B10C383)
+[MEM] Unmapped write32 @ 0x3B10C397 = 0x269EC3 (esp=0x036E9CBC ebp=0x00000001)
+[MEM] Unmapped read32 @ 0x3B10C397 (esp=0x036E9CBC ebp=0x00000001 eax=0x3B10C383)
+[MEM] Unmapped write32 @ 0x3B10C397 = 0x269EC3 (esp=0x036E9CBC ebp=0x00000001)
+[MEM] Unmapped read32 @ 0x3B10C397 (esp=0x036E9CBC ebp=0x00000001 eax=0x3B10C383)
+[MEM] Unmapped write32 @ 0x3B10C397 = 0x269EC3 (esp=0x036E9CBC ebp=0x00000001)
+[MEM] Unmapped read32 @ 0x3B10C397 (esp=0x036E9CBC ebp=0x00000001 eax=0x3B10C383)
+[MEM] Unmapped write32 @ 0x3B10C397 = 0x269EC3 (esp=0x036E9CBC ebp=0x00000001)
+[MEM] Unmapped read32 @ 0x3B10C397 (esp=0x036E9CBC ebp=0x00000001 eax=0x3B10C383)
+[MEM] Unmapped write32 @ 0x3B10C397 = 0x269EC3 (esp=0x036E9CBC ebp=0x00000001)
+[MEM] Unmapped read32 @ 0x3B10C397 (esp=0x036E9CBC ebp=0x00000001 eax=0x3B10C383)
+[MEM] Unmapped write32 @ 0x3B10C397 = 0x269EC3 (esp=0x036E9CBC ebp=0x00000001)
+[MEM] Unmapped read32 @ 0x3B10C397 (esp=0x036E9CBC ebp=0x00000001 eax=0x3B10C383)
+[MEM] Unmapped write32 @ 0x3B10C397 = 0x269EC3 (esp=0x036E9CBC ebp=0x00000001)
+[MEM] Unmapped read32 @ 0x3B10C397 (esp=0x036E9CBC ebp=0x00000001 eax=0x3B10C383)
+[MEM] Unmapped write32 @ 0x3B10C397 = 0x269EC3 (esp=0x036E9CBC ebp=0x00000001)
+[MEM] Unmapped read32 @ 0x3B10C397 (esp=0x036E9D80 ebp=0x00000001 eax=0x3B10C383)
+[MEM] Unmapped write32 @ 0x3B10C397 = 0x269EC3 (esp=0x036E9D80 ebp=0x00000001)
+[MEM] Unmapped read32 @ 0x3B10C397 (esp=0x036E9D80 ebp=0x00000001 eax=0x3B10C383)
+[MEM] Unmapped write32 @ 0x3B10C397 = 0x269EC3 (esp=0x036E9D80 ebp=0x00000001)
+[MEM] Unmapped read32 @ 0x3B10C397 (esp=0x036E9D80 ebp=0x00000001 eax=0x3B10C383)
+[MEM] Unmapped write32 @ 0x3B10C397 = 0x269EC3 (esp=0x036E9D80 ebp=0x00000001)
+[MEM] Unmapped read32 @ 0x3B10C397 (esp=0x036E9D80 ebp=0x00000001 eax=0x3B10C383)
+[MEM] Unmapped write32 @ 0x3B10C397 = 0x269EC3 (esp=0x036E9D80 ebp=0x00000001)
+[MEM] Unmapped read32 @ 0x3B10C397 (esp=0x036E9CBC ebp=0x00000001 eax=0x3B10C383)
+[MEM] Unmapped write32 @ 0x3B10C397 = 0x269EC3 (esp=0x036E9CBC ebp=0x00000001)
+[MEM] Unmapped write32 @ 0x3B10C397 = 0x269EC3 (esp=0x036E9CBC ebp=0x00000001)
+[MEM] Unmapped write32 @ 0x3B10C397 = 0x269EC3 (esp=0x036E9CBC ebp=0x00000001)
+[MEM] Unmapped write32 @ 0x3B10C397 = 0x269EC3 (esp=0x036E9CBC ebp=0x00000001)
+[WORKER] tid=2 yielded on event 0x4C (resume)
+[FS] Opened (8444800 bytes): /disc/ui.dat -> h=0x50
+[FS] Opened (0 bytes): ./saves/Z/ui.dat_confirm -> h=0x50
+[FS] Opened (8445952 bytes): ./saves/Z/ui.dat -> h=0x50
+[KCALL] k_301 esp=0x0040FCFC ebp=0x0040FD34 ret=0x001AF6EA a0=0xC0000034 a1=0x1B074E
+[KCALL] k_301 esp=0x0040FCD8 ebp=0x0040FD10 ret=0x001AF6EA a0=0xC0000034 a1=0x1B074E
+[FS] Opened (276 bytes): /disc/audio/ui/music1/music1.cfg -> h=0x638
+[FS] Opened (139 bytes): ./saves/D/filelist.txt -> h=0x63C
+[FS] Opened (239784 bytes): /disc/audio/ui/music1/music1.dat -> h=0x63C
+[FS] Opened (239784 bytes): /disc/audio/ui/music1/music1.dat -> h=0x63C
+[FS] Opened (167 bytes): ./saves/D/filelist.txt -> h=0x640
+[ALLOC] size=239584 (0.23 MB) align=16 -> 0x03E012D0 (bump=0x03E3BAB0)
+[KCALL] k_301 esp=0x0040FE10 ebp=0x0040FE48 ret=0x001AF6EA a0=0xC0000034 a1=0x1B074E
+[KCALL] k_301 esp=0x0040FDC4 ebp=0x0040FDFC ret=0x001AF6EA a0=0xC0000034 a1=0x1B074E
+[KCALL] k_301 esp=0x0040FD00 ebp=0x0040FD38 ret=0x001AF6EA a0=0xC0000034 a1=0x1B074E
+[FS] Opened (37230 bytes): /disc/audio/speech/uie/uie.cfg -> h=0x638
+[FS] Opened (195 bytes): ./saves/D/filelist.txt -> h=0x63C
+[FS] Opened (50844 bytes): /disc/audio/speech/uie/uie.dat -> h=0x63C
+[FS] Opened (50844 bytes): /disc/audio/speech/uie/uie.dat -> h=0x63C
+[FS] Opened (221 bytes): ./saves/D/filelist.txt -> h=0x640
+[KCALL] k_301 esp=0x0040FB0C ebp=0x0040FB44 ret=0x001AF6EA a0=0xC0000034 a1=0x1B074E
+[FS] Opened (13172736 bytes): /disc/audio/speech/uie/uie.xwb -> h=0x63C
+[FS] Opened (16500 bytes): /disc/audio/speech/uie/uie.xsb -> h=0x640
+[FS] Opened (16500 bytes): /disc/audio/speech/uie/uie.xsb -> h=0x640
+[FS] Opened (16500 bytes): /disc/audio/speech/uie/uie.xsb -> h=0x640
+[FS] Opened (247 bytes): ./saves/D/filelist.txt -> h=0x644
+[HB t=4.1s] tid=1 esp=0x0040FEB0 ebp=0x00000000 ebp_ret=0x00000000->0x00000000 frames=8
+[HB t=4.1s] tid=1 esp=0x0040F170 ebp=0x00000001 ebp_ret=0x00000000->0x00000000 frames=8
+[HB t=4.1s] tid=1 esp=0x0040F170 ebp=0x00000001 ebp_ret=0x00000000->0x00000000 frames=8
+[HB t=6.1s] tid=1 esp=0x0040F168 ebp=0x00551A4C ebp_ret=0x00730020->0x003D9581 frames=30
+[HB t=6.1s] tid=1 esp=0x0040F168 ebp=0x00551A4C ebp_ret=0x00730020->0x003D9581 frames=30
+[HB t=6.1s] tid=1 esp=0x07EADECC ebp=0xFD000000 ebp_ret=0x00000000->0x00000000 frames=30
+[HB t=8.1s] tid=1 esp=0x0040FEB0 ebp=0x00000000 ebp_ret=0x00000000->0x00000000 frames=53
+[HB t=8.1s] tid=1 esp=0x0040F168 ebp=0x00551A76 ebp_ret=0x006F0000->0xCCCCCCC3 frames=53
+[HB t=8.1s] tid=1 esp=0x0040F168 ebp=0x00551A76 ebp_ret=0x006F0000->0xCCCCCCC3 frames=53
+[NV2A] Frame #60 presented! res=640x480 fb=0x00D80000 draws=11276
+[KCALL] k_24 esp=0x0040F17C ebp=0x0040F19C ret=0x001AE731 a0=0x104 a1=0x40F194
+[HB t=10.1s] tid=1 esp=0x0040F168 ebp=0x00551A3C ebp_ret=0x004C0020->0x003D9581 frames=73
+[HB t=10.1s] tid=1 esp=0x0040F168 ebp=0x00551A3C ebp_ret=0x004C0020->0x003D9581 frames=73
+[HB t=10.2s] tid=1 esp=0x07EADECC ebp=0xFD000000 ebp_ret=0x00000000->0x00000000 frames=73
+[HB t=12.2s] tid=1 esp=0x0040F168 ebp=0x00551A58 ebp_ret=0x00620020->0x00000000 frames=93
+[HB t=12.2s] tid=1 esp=0x0040F168 ebp=0x00551A58 ebp_ret=0x00620020->0x00000000 frames=93
+[HB t=12.2s] tid=1 esp=0x07EADECC ebp=0xFD000000 ebp_ret=0x00000000->0x00000000 frames=93
+[HB t=14.2s] tid=1 esp=0x0040F168 ebp=0x00551254 ebp_ret=0x006F006C->0x656C706D frames=114
+[HB t=14.2s] tid=1 esp=0x0040F168 ebp=0x00551254 ebp_ret=0x006F006C->0x656C706D frames=114
+[HB t=14.2s] tid=1 esp=0x07EADECC ebp=0xFD000000 ebp_ret=0x00000000->0x00000000 frames=114
+[FS] Opened (2600496 bytes): /disc/movies/THQ.bik -> h=0x638
+[FS] Opened (273 bytes): ./saves/D/filelist.txt -> h=0x640
+[ALLOC] size=1048576 (1.00 MB) align=4096 -> 0x03E3C000 (bump=0x03F3C000)
+[ALLOC] size=2097152 (2.00 MB) align=4096 -> 0x03F3D000 (bump=0x0413D000)
+[ALLOC] size=65536 (0.06 MB) align=4096 -> 0x04200000 (bump=0x04210000)
+[KRNL] PsCreateSystemThreadEx tid=4 routine=0x001B196B ctx1=0x00247D90 ctx2=0x00445C60 susp=1
+[KRNL] NtResumeThread tid=4 prev_susp=1 now_susp=0
+[WORKER] starting tid=4 routine=0x001B196B ctx1=0x00247D90 ctx2=0x00445C60
+[WORKER] tid=4 yielded on event 0x648 (start)
+[ALLOC] size=65536 (0.06 MB) align=4096 -> 0x04210000 (bump=0x04220000)
+[KRNL] PsCreateSystemThreadEx tid=5 routine=0x001B196B ctx1=0x00247D90 ctx2=0x0046BC20 susp=1
+[KRNL] NtResumeThread tid=5 prev_susp=1 now_susp=0
+[WORKER] starting tid=5 routine=0x001B196B ctx1=0x00247D90 ctx2=0x0046BC20
+[WORKER] tid=5 yielded on event 0x658 (start)
+[WORKER] resuming tid=4 entry=0x001B196B
+[KRNL] PsTerminateSystemThread tid=4 status=0x0
+[CPU] Noreturn trap reached @ 0x001B19FC
+[WORKER] tid=4 finished (resume)
+[WORKER] resuming tid=5 entry=0x001B196B
+[KRNL] PsTerminateSystemThread tid=5 status=0x0
+[CPU] Noreturn trap reached @ 0x001B19FC
+[WORKER] tid=5 finished (resume)
+[FS] Opened (2600496 bytes): /disc/movies/THQ.bik -> h=0x638
+[FS] Opened (289 bytes): ./saves/D/filelist.txt -> h=0x640
+[KRNL] PsCreateSystemThreadEx tid=4 routine=0x001B196B ctx1=0x00247D90 ctx2=0x00445C60 susp=1
+[KRNL] NtResumeThread tid=4 prev_susp=1 now_susp=0
+[WORKER] starting tid=4 routine=0x001B196B ctx1=0x00247D90 ctx2=0x00445C60
+[WORKER] tid=4 yielded on event 0x648 (start)
+[KRNL] PsCreateSystemThreadEx tid=5 routine=0x001B196B ctx1=0x00247D90 ctx2=0x0046BC20 susp=1
+[KRNL] NtResumeThread tid=5 prev_susp=1 now_susp=0
+[WORKER] starting tid=5 routine=0x001B196B ctx1=0x00247D90 ctx2=0x0046BC20
+[WORKER] tid=5 yielded on event 0x658 (start)
+[NV2A] Frame #120 presented! res=640x480 fb=0x00D80000 draws=45412
+[WORKER] resuming tid=4 entry=0x001B196B
+[KRNL] PsTerminateSystemThread tid=4 status=0x0
+[CPU] Noreturn trap reached @ 0x001B19FC
+[WORKER] tid=4 finished (resume)
+[WORKER] resuming tid=5 entry=0x001B196B
+[KRNL] PsTerminateSystemThread tid=5 status=0x0
+[CPU] Noreturn trap reached @ 0x001B19FC
+[WORKER] tid=5 finished (resume)
+[FS] Opened (2345568 bytes): /disc/movies/juicegames.bik -> h=0x638
+[FS] Opened (305 bytes): ./saves/D/filelist.txt -> h=0x640
+[KRNL] PsCreateSystemThreadEx tid=4 routine=0x001B196B ctx1=0x00247D90 ctx2=0x00445C60 susp=1
+[KRNL] NtResumeThread tid=4 prev_susp=1 now_susp=0
+[WORKER] starting tid=4 routine=0x001B196B ctx1=0x00247D90 ctx2=0x00445C60
+[WORKER] tid=4 yielded on event 0x648 (start)
+[KRNL] PsCreateSystemThreadEx tid=5 routine=0x001B196B ctx1=0x00247D90 ctx2=0x0046BC20 susp=1
+[KRNL] NtResumeThread tid=5 prev_susp=1 now_susp=0
+[WORKER] starting tid=5 routine=0x001B196B ctx1=0x00247D90 ctx2=0x0046BC20
+[WORKER] tid=5 yielded on event 0x658 (start)
+[WORKER] resuming tid=4 entry=0x001B196B
+[KRNL] PsTerminateSystemThread tid=4 status=0x0
+[CPU] Noreturn trap reached @ 0x001B19FC
+[WORKER] tid=4 finished (resume)
+[WORKER] resuming tid=5 entry=0x001B196B
+[KRNL] PsTerminateSystemThread tid=5 status=0x0
+[CPU] Noreturn trap reached @ 0x001B19FC
+[WORKER] tid=5 finished (resume)
+[FS] Opened (2345568 bytes): /disc/movies/juicegames.bik -> h=0x638
+[FS] Opened (328 bytes): ./saves/D/filelist.txt -> h=0x640
+[KRNL] PsCreateSystemThreadEx tid=4 routine=0x001B196B ctx1=0x00247D90 ctx2=0x00445C60 susp=1
+[KRNL] NtResumeThread tid=4 prev_susp=1 now_susp=0
+[WORKER] starting tid=4 routine=0x001B196B ctx1=0x00247D90 ctx2=0x00445C60
+[WORKER] tid=4 yielded on event 0x648 (start)
+[KRNL] PsCreateSystemThreadEx tid=5 routine=0x001B196B ctx1=0x00247D90 ctx2=0x0046BC20 susp=1
+[KRNL] NtResumeThread tid=5 prev_susp=1 now_susp=0
+[WORKER] starting tid=5 routine=0x001B196B ctx1=0x00247D90 ctx2=0x0046BC20
+[WORKER] tid=5 yielded on event 0x658 (start)
+[KCALL] k_24 esp=0x0040F17C ebp=0x0040F19C ret=0x001AE708 a0=0x103 a1=0x40F194
+[WORKER] resuming tid=4 entry=0x001B196B
+[KRNL] PsTerminateSystemThread tid=4 status=0x0
+[CPU] Noreturn trap reached @ 0x001B19FC
+[WORKER] tid=4 finished (resume)
+[WORKER] resuming tid=5 entry=0x001B196B
+[KRNL] PsTerminateSystemThread tid=5 status=0x0
+[CPU] Noreturn trap reached @ 0x001B19FC
+[WORKER] tid=5 finished (resume)
+[HB t=16.2s] tid=1 esp=0x0040F0C0 ebp=0x0040F0D4 ebp_ret=0x0027DB74->0x00000000 frames=126
+[HB t=16.2s] tid=1 esp=0x0040F0DC ebp=0x00000000 ebp_ret=0x00000000->0x00000000 frames=126
+[HB t=16.2s] tid=1 esp=0x07EADECC ebp=0xFD000000 ebp_ret=0x00000000->0x00000000 frames=126
+[YIELD] Tight loop @ esp=0x0040F0DC ebp=0x00000000 ebp_ret=0x00000000->0x00000000 ret0=0x03F3C124 eax=0xF517D970
+[KCALL] k_24 esp=0x0040F1AC ebp=0x0040F1CC ret=0x001AE708 a0=0x103 a1=0x40F1C4
+[KCALL] k_24 esp=0x0040F1AC ebp=0x0040F1CC ret=0x001AE708 a0=0x103 a1=0x40F1C4
+[FS] Opened (38991056 bytes): /disc/movies/JuicedCGI_NTSC.bik -> h=0x638
+[FS] Opened (351 bytes): ./saves/D/filelist.txt -> h=0x640
+[KRNL] PsCreateSystemThreadEx tid=4 routine=0x001B196B ctx1=0x00247D90 ctx2=0x00445C60 susp=1
+[KRNL] NtResumeThread tid=4 prev_susp=1 now_susp=0
+[WORKER] starting tid=4 routine=0x001B196B ctx1=0x00247D90 ctx2=0x00445C60
+[WORKER] tid=4 yielded on event 0x648 (start)
+[KRNL] PsCreateSystemThreadEx tid=5 routine=0x001B196B ctx1=0x00247D90 ctx2=0x0046BC20 susp=1
+[KRNL] NtResumeThread tid=5 prev_susp=1 now_susp=0
+[WORKER] starting tid=5 routine=0x001B196B ctx1=0x00247D90 ctx2=0x0046BC20
+[WORKER] tid=5 yielded on event 0x658 (start)
+[WORKER] resuming tid=4 entry=0x001B196B
+[KRNL] PsTerminateSystemThread tid=4 status=0x0
+[CPU] Noreturn trap reached @ 0x001B19FC
+[WORKER] tid=4 finished (resume)
+[WORKER] resuming tid=5 entry=0x001B196B
+[KRNL] PsTerminateSystemThread tid=5 status=0x0
+[CPU] Noreturn trap reached @ 0x001B19FC
+[WORKER] tid=5 finished (resume)
+[FS] Opened (38991056 bytes): /disc/movies/JuicedCGI_NTSC.bik -> h=0x638
+[FS] Opened (378 bytes): ./saves/D/filelist.txt -> h=0x640
+[KRNL] PsCreateSystemThreadEx tid=4 routine=0x001B196B ctx1=0x00247D90 ctx2=0x00445C60 susp=1
+[KRNL] NtResumeThread tid=4 prev_susp=1 now_susp=0
+[WORKER] starting tid=4 routine=0x001B196B ctx1=0x00247D90 ctx2=0x00445C60
+[WORKER] tid=4 yielded on event 0x648 (start)
+[KRNL] PsCreateSystemThreadEx tid=5 routine=0x001B196B ctx1=0x00247D90 ctx2=0x0046BC20 susp=1
+[KRNL] NtResumeThread tid=5 prev_susp=1 now_susp=0
+[WORKER] starting tid=5 routine=0x001B196B ctx1=0x00247D90 ctx2=0x0046BC20
+[WORKER] tid=5 yielded on event 0x658 (start)
+[WORKER] resuming tid=4 entry=0x001B196B
+[KRNL] PsTerminateSystemThread tid=4 status=0x0
+[CPU] Noreturn trap reached @ 0x001B19FC
+[WORKER] tid=4 finished (resume)
+[WORKER] resuming tid=5 entry=0x001B196B
+[KRNL] PsTerminateSystemThread tid=5 status=0x0
+[CPU] Noreturn trap reached @ 0x001B19FC
+[WORKER] tid=5 finished (resume)
+[YIELD] Tight loop @ esp=0x0040F0EC ebp=0x00000000 ebp_ret=0x00000000->0x00000000 ret0=0x03F3C124 eax=0xF592FCE0
+[FS] Opened (28243112 bytes): /disc/movies/hub_01.bik -> h=0x638
+[FS] Opened (405 bytes): ./saves/D/filelist.txt -> h=0x640
+[KRNL] PsCreateSystemThreadEx tid=4 routine=0x001B196B ctx1=0x00247D90 ctx2=0x00445C60 susp=1
+[KRNL] NtResumeThread tid=4 prev_susp=1 now_susp=0
+[WORKER] starting tid=4 routine=0x001B196B ctx1=0x00247D90 ctx2=0x00445C60
+[WORKER] tid=4 yielded on event 0x648 (start)
+[KCALL] k_301 esp=0x0040E4E8 ebp=0x0040E52C ret=0x001AF6EA a0=0xC000003A a1=0x1AF7AB
+[KCALL] k_301 esp=0x0040DFB0 ebp=0x0040E134 ret=0x001AF6EA a0=0xC000003A a1=0x1B0EDF
+[HB t=18.2s] tid=1 esp=0x0040FEA8 ebp=0x00000000 ebp_ret=0x00000000->0x00000000 frames=135
+[HB t=18.3s] tid=1 esp=0x0040F168 ebp=0x0055125A ebp_ret=0x0000006F->0x00511180 frames=136
+[HB t=18.3s] tid=1 esp=0x0040F168 ebp=0x0055125A ebp_ret=0x0000006F->0x00511180 frames=136
+[KCALL] k_301 esp=0x0040DE0C ebp=0x0040DF90 ret=0x001AF6EA a0=0xC000003A a1=0x1B0EDF
+[D215 #1] prim=6 n=4 ex=6 st=0 sh=1 bl=1(1,0) cf0=FFFFFFFF t0=(f=9910C29 o=1881880 640x960) v0=(1,1 uv=0.00,0.00 a=1.00) v3=(641,961 uv=1.00,1.00)
+[D215 #2] prim=6 n=4 ex=6 st=0 sh=1 bl=1(1,0) cf0=FFFFFFFF t0=(f=6810B29 o=17FEC00 640x960) v0=(319,40 uv=1.00,1.00 a=1.00) v3=(642,172 uv=0.00,0.00)
+[D215 #3] prim=6 n=4 ex=6 st=0 sh=1 bl=1(1,0) cf0=FFFFFFFF t0=(f=6810B29 o=1803000 640x960) v0=(-1,40 uv=1.00,1.00 a=1.00) v3=(320,172 uv=0.00,0.00)
+[D215 #4] prim=6 n=4 ex=6 st=0 sh=0 bl=1(1,0) cf0=FFFFFFFF t0=(f=6810B29 o=1803000 640x960) v0=(61,660 uv=0.00,0.00 a=0.00) v3=(577,736 uv=0.00,0.00)
+[D215 #5] prim=6 n=4 ex=6 st=0 sh=0 bl=1(1,0) cf0=FFFFFFFF t0=(f=6810B29 o=1803000 640x960) v0=(2,821 uv=0.00,0.00 a=0.69) v3=(647,865 uv=0.00,0.00)
+[D215 #6] prim=6 n=4 ex=6 st=0 sh=1 bl=1(1,0) cf0=FFFFFFFF t0=(f=6810B29 o=17FEC00 640x960) v0=(321,826 uv=1.00,0.00 a=1.00) v3=(644,962 uv=0.00,1.00)
+[D215 #7] prim=6 n=4 ex=6 st=0 sh=1 bl=1(1,0) cf0=FFFFFFFF t0=(f=7910B29 o=1807400 640x960) v0=(1,1 uv=0.00,0.00 a=0.75) v3=(513,257 uv=1.00,1.00)
+[D215 #8] prim=6 n=4 ex=6 st=0 sh=1 bl=1(1,0) cf0=FFFFFFFF t0=(f=6810B29 o=1817800 640x960) v0=(4,54 uv=-6.82,0.00 a=0.00) v3=(642,168 uv=-5.82,1.00)
+[D215 #9] prim=6 n=4 ex=6 st=0 sh=0 bl=1(1,0) cf0=FFFFFFFF t0=(f=6810B29 o=1817800 640x960) v0=(1,-0 uv=0.00,0.00 a=1.00) v3=(641,41 uv=0.00,0.00)
+[D215 #10] prim=6 n=4 ex=6 st=0 sh=1 bl=1(1,0) cf0=FFFFFFFF t0=(f=6810B29 o=1803000 640x960) v0=(1,826 uv=1.00,0.00 a=1.00) v3=(322,962 uv=0.00,1.00)
+[D215 #11] prim=6 n=4 ex=6 st=0 sh=1 bl=1(1,0) cf0=FFFFFFFF t0=(f=7910B29 o=181BC00 640x960) v0=(130,709 uv=0.00,0.00 a=0.75) v3=(642,965 uv=1.00,1.00)
+[D215 #12] prim=6 n=4 ex=6 st=0 sh=1 bl=1(1,0) cf0=FFFFFFFF t0=(f=6810B29 o=1817800 640x960) v0=(-12,826 uv=-6.82,0.00 a=0.20) v3=(637,928 uv=-5.82,1.00)
+[D215 #13] prim=6 n=4 ex=6 st=0 sh=1 bl=1(1,0) cf0=FFFFFFFF t0=(f=4710B29 o=1845400 640x960) v0=(2,182 uv=0.00,0.00 a=1.00) v3=(642,190 uv=1.30,1.00)
+[D215 #14] prim=6 n=4 ex=6 st=0 sh=0 bl=1(1,0) cf0=FFFFFFFF t0=(f=4710B29 o=1845400 640x960) v0=(481,422 uv=0.00,0.00 a=0.00) v3=(580,486 uv=0.00,0.00)
+[D215 #15] prim=6 n=4 ex=6 st=0 sh=1 bl=1(1,0) cf0=00ECEC01 t0=(f=7710B29 o=179AE00 640x960) v0=(498,447 uv=0.52,0.01 a=1.00) v3=(515,465 uv=0.66,0.15)
+[D215 #16] prim=6 n=4 ex=6 st=0 sh=1 bl=1(1,0) cf0=00ECEC01 t0=(f=7710B29 o=179AE00 640x960) v0=(513,446 uv=0.37,0.30 a=1.00) v3=(533,465 uv=0.53,0.45)
+[D215 #17] prim=6 n=4 ex=6 st=0 sh=1 bl=1(1,0) cf0=00ECEC01 t0=(f=7710B29 o=179AE00 640x960) v0=(531,446 uv=0.22,0.30 a=1.00) v3=(548,465 uv=0.36,0.45)
+[D215 #18] prim=6 n=4 ex=6 st=0 sh=1 bl=1(1,0) cf0=00ECEC01 t0=(f=7710B29 o=179AE00 640x960) v0=(547,446 uv=0.66,0.01 a=1.00) v3=(562,465 uv=0.79,0.15)
+[D215 #19] prim=6 n=4 ex=6 st=0 sh=1 bl=1(1,0) cf0=00ECEC01 t0=(f=7710B29 o=179AE00 640x960) v0=(498,447 uv=0.52,0.01 a=1.00) v3=(515,465 uv=0.66,0.15)
+[D215 #20] prim=6 n=4 ex=6 st=0 sh=1 bl=1(1,0) cf0=00ECEC01 t0=(f=7710B29 o=179AE00 640x960) v0=(513,446 uv=0.37,0.30 a=1.00) v3=(533,465 uv=0.53,0.45)
+[D215 #21] prim=6 n=4 ex=6 st=0 sh=1 bl=1(1,0) cf0=00ECEC01 t0=(f=7710B29 o=179AE00 640x960) v0=(531,446 uv=0.22,0.30 a=1.00) v3=(548,465 uv=0.36,0.45)
+[D215 #22] prim=6 n=4 ex=6 st=0 sh=1 bl=1(1,0) cf0=00ECEC01 t0=(f=7710B29 o=179AE00 640x960) v0=(547,446 uv=0.66,0.01 a=1.00) v3=(562,465 uv=0.79,0.15)
+[D215 #23] prim=6 n=4 ex=6 st=0 sh=1 bl=1(1,0) cf0=00ECEC01 t0=(f=7710B29 o=179AE00 640x960) v0=(498,439 uv=0.52,0.01 a=1.00) v3=(515,473 uv=0.66,0.15)
+[D215 #24] prim=6 n=4 ex=6 st=0 sh=1 bl=1(1,0) cf0=00ECEC01 t0=(f=7710B29 o=179AE00 640x960) v0=(513,439 uv=0.37,0.30 a=1.00) v3=(533,473 uv=0.53,0.45)
+[D215 #25] prim=6 n=4 ex=6 st=0 sh=1 bl=1(1,0) cf0=00ECEC01 t0=(f=7710B29 o=179AE00 640x960) v0=(531,439 uv=0.22,0.30 a=1.00) v3=(548,473 uv=0.36,0.45)
+[D215 #26] prim=6 n=4 ex=6 st=0 sh=1 bl=1(1,0) cf0=00ECEC01 t0=(f=7710B29 o=179AE00 640x960) v0=(547,439 uv=0.66,0.01 a=1.00) v3=(562,473 uv=0.79,0.15)
+[D215 #27] prim=6 n=4 ex=6 st=0 sh=0 bl=1(1,0) cf0=00ECEC01 t0=(f=7710B29 o=179AE00 640x960) v0=(97,284 uv=0.00,0.00 a=0.00) v3=(129,348 uv=0.00,0.00)
+[D215 #28] prim=6 n=4 ex=6 st=0 sh=1 bl=1(1,0) cf0=0000B4FF t0=(f=7710B29 o=179F200 640x960) v0=(108,301 uv=0.58,0.32 a=1.00) v3=(117,335 uv=0.66,0.46)
+[D215 #29] prim=6 n=4 ex=6 st=0 sh=0 bl=1(1,0) cf0=0000B4FF t0=(f=7710B29 o=179F200 640x960) v0=(132,284 uv=0.00,0.00 a=0.00) v3=(164,348 uv=0.00,0.00)
+[D215 #30] prim=6 n=4 ex=6 st=0 sh=1 bl=1(1,0) cf0=0000B4FF t0=(f=7710B29 o=179F200 640x960) v0=(139,301 uv=0.66,0.32 a=1.00) v3=(157,335 uv=0.81,0.46)
+[D215 #31] prim=6 n=4 ex=6 st=0 sh=0 bl=1(1,0) cf0=0000B4FF t0=(f=7710B29 o=179F200 640x960) v0=(168,284 uv=0.00,0.00 a=0.00) v3=(200,348 uv=0.00,0.00)
+[D215 #32] prim=6 n=4 ex=6 st=0 sh=1 bl=1(1,0) cf0=0000B4FF t0=(f=7710B29 o=179F200 640x960) v0=(176,301 uv=0.82,0.32 a=1.00) v3=(194,335 uv=0.97,0.46)
+[D215 #33] prim=6 n=4 ex=6 st=0 sh=0 bl=1(1,0) cf0=0000B4FF t0=(f=7710B29 o=179F200 640x960) v0=(203,284 uv=0.00,0.00 a=0.00) v3=(235,348 uv=0.00,0.00)
+[D215 #34] prim=6 n=4 ex=6 st=0 sh=1 bl=1(1,0) cf0=0000B4FF t0=(f=7710B29 o=179F200 640x960) v0=(209,301 uv=0.01,0.48 a=1.00) v3=(228,335 uv=0.16,0.62)
+[D215 #35] prim=6 n=4 ex=6 st=0 sh=0 bl=1(1,0) cf0=0000B4FF t0=(f=7710B29 o=179F200 640x960) v0=(237,284 uv=0.00,0.00 a=0.00) v3=(269,348 uv=0.00,0.00)
+[D215 #36] prim=6 n=4 ex=6 st=0 sh=1 bl=1(1,0) cf0=0000B4FF t0=(f=7710B29 o=179F200 640x960) v0=(244,301 uv=0.17,0.48 a=1.00) v3=(262,335 uv=0.32,0.62)
+[D215 #37] prim=6 n=4 ex=6 st=0 sh=0 bl=1(1,0) cf0=0000B4FF t0=(f=7710B29 o=179F200 640x960) v0=(272,284 uv=0.00,0.00 a=0.00) v3=(304,348 uv=0.00,0.00)
+[D215 #38] prim=6 n=4 ex=6 st=0 sh=1 bl=1(1,0) cf0=0000B4FF t0=(f=7710B29 o=179F200 640x960) v0=(278,301 uv=0.33,0.48 a=1.00) v3=(297,335 uv=0.48,0.62)
+[D215 #39] prim=6 n=4 ex=6 st=0 sh=0 bl=1(1,0) cf0=0000B4FF t0=(f=7710B29 o=179F200 640x960) v0=(307,284 uv=0.00,0.00 a=0.00) v3=(339,348 uv=0.00,0.00)
+[D215 #40] prim=6 n=4 ex=6 st=0 sh=1 bl=1(1,0) cf0=0000B4FF t0=(f=7710B29 o=179F200 640x960) v0=(315,301 uv=0.49,0.48 a=1.00) v3=(332,335 uv=0.63,0.62)
+[D215 #41] prim=6 n=4 ex=6 st=0 sh=0 bl=1(1,0) cf0=0000B4FF t0=(f=7710B29 o=179F200 640x960) v0=(342,284 uv=0.00,0.00 a=0.00) v3=(374,348 uv=0.00,0.00)
+[D215 #42] prim=6 n=4 ex=6 st=0 sh=1 bl=1(1,0) cf0=0000B4FF t0=(f=7710B29 o=179F200 640x960) v0=(349,301 uv=0.64,0.48 a=1.00) v3=(368,335 uv=0.80,0.62)
+[D215 #43] prim=6 n=4 ex=6 st=0 sh=0 bl=1(1,0) cf0=0000B4FF t0=(f=7710B29 o=179F200 640x960) v0=(377,284 uv=0.00,0.00 a=0.00) v3=(409,348 uv=0.00,0.00)
+[D215 #44] prim=6 n=4 ex=6 st=0 sh=1 bl=1(1,0) cf0=0000B4FF t0=(f=7710B29 o=179F200 640x960) v0=(383,301 uv=0.80,0.48 a=1.00) v3=(402,335 uv=0.96,0.62)
+[D215 #45] prim=6 n=4 ex=6 st=0 sh=0 bl=1(1,0) cf0=0000B4FF t0=(f=7710B29 o=179F200 640x960) v0=(412,284 uv=0.00,0.00 a=0.00) v3=(444,348 uv=0.00,0.00)
+[D215 #46] prim=6 n=4 ex=6 st=0 sh=1 bl=1(1,0) cf0=0000B4FF t0=(f=7710B29 o=179F200 640x960) v0=(419,301 uv=0.42,0.32 a=1.00) v3=(437,335 uv=0.57,0.46)
+[D215 #47] prim=6 n=4 ex=6 st=0 sh=0 bl=1(1,0) cf0=0000B4FF t0=(f=7710B29 o=179F200 640x960) v0=(134,424 uv=0.00,0.00 a=0.00) v3=(166,488 uv=0.00,0.00)
+[D215 #48] prim=6 n=4 ex=6 st=0 sh=1 bl=1(1,0) cf0=0000B4FF t0=(f=7710B29 o=179AE00 640x960) v0=(142,447 uv=0.74,0.61 a=1.00) v3=(158,475 uv=0.88,0.73)
+[D215 #49] prim=6 n=4 ex=6 st=0 sh=0 bl=1(1,0) cf0=0000B4FF t0=(f=7710B29 o=179AE00 640x960) v0=(295,496 uv=0.00,0.00 a=0.00) v3=(327,560 uv=0.00,0.00)
+[D215 #50] prim=6 n=4 ex=6 st=0 sh=1 bl=1(1,0) cf0=0000B4FF t0=(f=7710B29 o=179AE00 640x960) v0=(302,513 uv=0.01,0.76 a=1.00) v3=(318,547 uv=0.14,0.90)
+[D215 #51] prim=6 n=4 ex=6 st=0 sh=0 bl=1(1,0) cf0=0000B4FF t0=(f=7710B29 o=179AE00 640x960) v0=(225,496 uv=0.00,0.00 a=0.00) v3=(257,560 uv=0.00,0.00)
+[D215 #52] prim=6 n=4 ex=6 st=0 sh=1 bl=1(1,0) cf0=0000B4FF t0=(f=7710B29 o=179AE00 640x960) v0=(233,519 uv=0.15,0.76 a=1.00) v3=(249,547 uv=0.28,0.88)
+[D215 #53] prim=6 n=4 ex=6 st=0 sh=0 bl=1(1,0) cf0=0000B4FF t0=(f=7710B29 o=179AE00 640x960) v0=(203,424 uv=0.00,0.00 a=0.00) v3=(235,488 uv=0.00,0.00)
+[D215 #54] prim=6 n=4 ex=6 st=0 sh=1 bl=1(1,0) cf0=0000B4FF t0=(f=7710B29 o=179AE00 640x960) v0=(211,441 uv=0.29,0.76 a=1.00) v3=(227,475 uv=0.42,0.90)
+[D215 #55] prim=6 n=4 ex=6 st=0 sh=0 bl=1(1,0) cf0=0000B4FF t0=(f=7710B29 o=179AE00 640x960) v0=(185,354 uv=0.00,0.00 a=0.00) v3=(217,418 uv=0.00,0.00)
+[D215 #56] prim=6 n=4 ex=6 st=0 sh=1 bl=1(1,0) cf0=0000B4FF t0=(f=7710B29 o=179AE00 640x960) v0=(192,377 uv=0.43,0.76 a=1.00) v3=(208,405 uv=0.56,0.88)
+[D215 #57] prim=6 n=4 ex=6 st=0 sh=0 bl=1(1,0) cf0=0000B4FF t0=(f=7710B29 o=179AE00 640x960) v0=(238,424 uv=0.00,0.00 a=0.00) v3=(270,488 uv=0.00,0.00)
+[D215 #58] prim=6 n=4 ex=6 st=0 sh=1 bl=1(1,0) cf0=0000B4FF t0=(f=7710B29 o=179AE00 640x960) v0=(248,441 uv=0.57,0.76 a=1.00) v3=(260,475 uv=0.67,0.90)
+[D215 #59] prim=6 n=4 ex=6 st=0 sh=0 bl=1(1,0) cf0=0000B4FF t0=(f=7710B29 o=179AE00 640x960) v0=(273,424 uv=0.00,0.00 a=0.00) v3=(305,488 uv=0.00,0.00)
+[D215 #60] prim=6 n=4 ex=6 st=0 sh=1 bl=1(1,0) cf0=0000B4FF t0=(f=7710B29 o=179AE00 640x960) v0=(281,447 uv=0.68,0.76 a=1.00) v3=(297,483 uv=0.81,0.91)
+[D215 #61] prim=6 n=4 ex=6 st=0 sh=0 bl=1(1,0) cf0=0000B4FF t0=(f=7710B29 o=179AE00 640x960) v0=(308,424 uv=0.00,0.00 a=0.00) v3=(340,488 uv=0.00,0.00)
+[D215 #62] prim=6 n=4 ex=6 st=0 sh=1 bl=1(1,0) cf0=0000B4FF t0=(f=7710B29 o=179AE00 640x960) v0=(316,441 uv=0.82,0.76 a=1.00) v3=(332,475 uv=0.95,0.90)
+[D215 #63] prim=6 n=4 ex=6 st=0 sh=0 bl=1(1,0) cf0=0000B4FF t0=(f=7710B29 o=179AE00 640x960) v0=(359,354 uv=0.00,0.00 a=0.00) v3=(391,418 uv=0.00,0.00)
+[D215 #64] prim=6 n=4 ex=6 st=0 sh=1 bl=1(1,0) cf0=0000B4FF t0=(f=7710B29 o=179F200 640x960) v0=(371,371 uv=0.01,0.01 a=1.00) v3=(377,405 uv=0.06,0.15)
+[D215 #65] prim=6 n=4 ex=6 st=0 sh=0 bl=1(1,0) cf0=0000B4FF t0=(f=7710B29 o=179F200 640x960) v0=(343,424 uv=0.00,0.00 a=0.00) v3=(375,488 uv=0.00,0.00)
+[D215 #66] prim=6 n=4 ex=6 st=0 sh=1 bl=1(1,0) cf0=0000B4FF t0=(f=7710B29 o=179F200 640x960) v0=(352,447 uv=0.07,0.01 a=1.00) v3=(364,483 uv=0.17,0.16)
+[D215 #67] prim=6 n=4 ex=6 st=0 sh=0 bl=1(1,0) cf0=0000B4FF t0=(f=7710B29 o=179F200 640x960) v0=(378,424 uv=0.00,0.00 a=0.00) v3=(410,488 uv=0.00,0.00)
+[D215 #68] prim=6 n=4 ex=6 st=0 sh=1 bl=1(1,0) cf0=0000B4FF t0=(f=7710B29 o=179F200 640x960) v0=(386,441 uv=0.18,0.01 a=1.00) v3=(402,475 uv=0.31,0.15)
+[D215 #69] prim=6 n=4 ex=6 st=0 sh=0 bl=1(1,0) cf0=0000B4FF t0=(f=7710B29 o=179F200 640x960) v0=(413,424 uv=0.00,0.00 a=0.00) v3=(445,488 uv=0.00,0.00)
+[D215 #70] prim=6 n=4 ex=6 st=0 sh=1 bl=1(1,0) cf0=0000B4FF t0=(f=7710B29 o=179F200 640x960) v0=(424,441 uv=0.32,0.01 a=1.00) v3=(434,475 uv=0.41,0.15)
+[D215 #71] prim=6 n=4 ex=6 st=0 sh=0 bl=1(1,0) cf0=0000B4FF t0=(f=7710B29 o=179F200 640x960) v0=(364,496 uv=0.00,0.00 a=0.00) v3=(396,560 uv=0.00,0.00)
+[D215 #72] prim=6 n=4 ex=6 st=0 sh=1 bl=1(1,0) cf0=0000B4FF t0=(f=7710B29 o=179F200 640x960) v0=(370,519 uv=0.41,0.01 a=1.00) v3=(389,547 uv=0.57,0.12)
+[D215 #73] prim=6 n=4 ex=6 st=0 sh=0 bl=1(1,0) cf0=0000B4FF t0=(f=7710B29 o=179F200 640x960) v0=(330,496 uv=0.00,0.00 a=0.00) v3=(362,560 uv=0.00,0.00)
+[D215 #74] prim=6 n=4 ex=6 st=0 sh=1 bl=1(1,0) cf0=0000B4FF t0=(f=7710B29 o=179F200 640x960) v0=(338,519 uv=0.58,0.01 a=1.00) v3=(354,547 uv=0.71,0.12)
+[D215 #75] prim=6 n=4 ex=6 st=0 sh=0 bl=1(1,0) cf0=0000B4FF t0=(f=7710B29 o=179F200 640x960) v0=(394,354 uv=0.00,0.00 a=0.00) v3=(426,418 uv=0.00,0.00)
+[D215 #76] prim=6 n=4 ex=6 st=0 sh=1 bl=1(1,0) cf0=0000B4FF t0=(f=7710B29 o=179F200 640x960) v0=(402,377 uv=0.72,0.01 a=1.00) v3=(418,405 uv=0.85,0.12)
+[D215 #77] prim=6 n=4 ex=6 st=0 sh=0 bl=1(1,0) cf0=0000B4FF t0=(f=7710B29 o=179F200 640x960) v0=(429,354 uv=0.00,0.00 a=0.00) v3=(461,418 uv=0.00,0.00)
+[D215 #78] prim=6 n=4 ex=6 st=0 sh=1 bl=1(1,0) cf0=0000B4FF t0=(f=7710B29 o=179F200 640x960) v0=(437,377 uv=0.86,0.01 a=1.00) v3=(453,413 uv=0.99,0.16)
+[D215 #79] prim=6 n=4 ex=6 st=0 sh=0 bl=1(1,0) cf0=0000B4FF t0=(f=7710B29 o=179F200 640x960) v0=(115,354 uv=0.00,0.00 a=0.00) v3=(147,418 uv=0.00,0.00)
+[D215 #80] prim=6 n=4 ex=6 st=0 sh=1 bl=1(1,0) cf0=0000B4FF t0=(f=7710B29 o=179F200 640x960) v0=(123,377 uv=0.01,0.16 a=1.00) v3=(139,413 uv=0.14,0.31)
+[HB t=20.3s] tid=1 esp=0x0040FEA8 ebp=0x00000000 ebp_ret=0x00000000->0x00000000 frames=150
+[HB t=20.4s] tid=1 esp=0x0040F0A4 ebp=0x00642D60 ebp_ret=0x00640000->0x06000F00 frames=151
+[HB t=20.4s] tid=1 esp=0x0040F0A4 ebp=0x00642D60 ebp_ret=0x00640000->0x06000F00 frames=151

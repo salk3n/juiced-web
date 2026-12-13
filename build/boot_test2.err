@@ -1,0 +1,16 @@
+wasm://wasm/1bd2222e:1
+
+
+SuspendError: trying to suspend JS frames
+    at wasm://wasm/1bd2222e:wasm-function[30]:0xd3a6
+    at wasm://wasm/1bd2222e:wasm-function[8637]:0x53f197f
+    at wasm://wasm/1bd2222e:wasm-function[8620]:0x53e79d7
+    at wasm://wasm/1bd2222e:wasm-function[8645]:0x53f5b11
+    at wasm://wasm/1bd2222e:wasm-function[16702]:0x6e19ac9
+    at wasm://wasm/1bd2222e:wasm-function[16732]:0x6e59536
+    at wasm://wasm/1bd2222e:wasm-function[6627]:0x4ae8954
+    at wasm://wasm/1bd2222e:wasm-function[6644]:0x4b16373
+    at wasm://wasm/1bd2222e:wasm-function[8492]:0x5374c24
+    at wasm://wasm/1bd2222e:wasm-function[25]:0xcf13
+
+Node.js v26.13.1

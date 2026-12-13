@@ -1,0 +1,984 @@
+[NODE] Mounted NODEFS /disc -> D:\Games\Juiced (USA, Europe) (En,Fr,De,Es,It)
+[KRNL] Loaded XBE '/disc/default.xbe': base=0x10000 size=0x3AACE0 entry=0x001AF14A
+[NODE] wasm_init returned 0
+[KRNL] Entering statically recompiled XBE entry f_001AF14A...
+[ALLOC] size=65536 (0.06 MB) align=4096 -> 0x00400000 (bump=0x00410000)
+[KRNL] PsCreateSystemThreadEx tid=1 routine=0x001B196B ctx1=0x001AF0D6 ctx2=0x00000000 susp=0
+[CALL] indirect -> 0x001B196B (esp=0x0040FFD4 ebp=0x00000000)
+[CALL] indirect -> 0x001AF0D6 (esp=0x0040FF94 ebp=0x0040FFD0)
+[MEM] Unmapped read16 @ 0x310081C8 (esp=0x0040FF90 ebp=0x0040FFD0 eax=0x00000000)
+[MEM] Unmapped read16 @ 0x310081D6 (esp=0x0040FF90 ebp=0x0040FFD0 eax=0x00000000)
+[MEM] Unmapped read32 @ 0x310081B2 (esp=0x0040FF90 ebp=0x0040FFD0 eax=0x00000000)
+[KCALL] k_47 esp=0x0040FF40 ebp=0x0040FF8C ret=0x001B14D1 a0=0x3153D8 a1=0x1
+[KCALL] k_107 esp=0x0040FF28 ebp=0x0040FF44 ret=0x001B47CA a0=0x390F20 a1=0x1B47A0
+[KCALL] k_113 esp=0x0040FF2C ebp=0x0040FF44 ret=0x001B47D7 a0=0x390F40 a1=0x0
+[KCALL] k_24 esp=0x0040FF04 ebp=0x0040FF1C ret=0x001B4D9E a0=0x11 a1=0x40FF38
+[KCALL] k_301 esp=0x0040FF14 ebp=0x0040FF1C ret=0x001B4DA5 a0=0x0 a1=0x40FF44
+[KCALL] k_149 esp=0x0040FF20 ebp=0x0040FF44 ret=0x001B479F a0=0x390F40 a1=0xB5659000
+[ALLOC] size=1048576 (1.00 MB) align=4096 -> 0x00410000 (bump=0x00510000)
+[CALL] indirect -> 0x0021D2FB (esp=0x0040F314 ebp=0x0040FF38)
+[KRNL] HalReturnToFirmware(2)
+[CPU] Noreturn trap reached @ 0x001AE6DC
+[CALL] indirect -> 0x001B7AD5 (esp=0x0040FF30 ebp=0x0040FF8C)
+[CALL] indirect -> 0x001BB7D5 (esp=0x0040FEDC ebp=0x0040FF14)
+[CALL] indirect -> 0x001BB7D5 (esp=0x0040FEDC ebp=0x0040FF14)
+[CALL] indirect -> 0x001BB7D5 (esp=0x0040FEDC ebp=0x0040FF14)
+[CALL] indirect -> 0x001BB7D5 (esp=0x0040FEDC ebp=0x0040FF14)
+[CALL] indirect -> 0x001BB7D5 (esp=0x0040FEDC ebp=0x0040FF14)
+[CALL] indirect -> 0x001BB7D5 (esp=0x0040FEDC ebp=0x0040FF14)
+[CALL] indirect -> 0x001BB7D5 (esp=0x0040FEDC ebp=0x0040FF14)
+[CALL] indirect -> 0x001BB7D5 (esp=0x0040FEDC ebp=0x0040FF14)
+[CALL] indirect -> 0x001BB7D5 (esp=0x0040FEDC ebp=0x0040FF14)
+[CALL] indirect -> 0x001BB7D5 (esp=0x0040FEDC ebp=0x0040FF14)
+[CALL] indirect -> 0x001BB7D5 (esp=0x0040FEDC ebp=0x0040FF14)
+[CALL] indirect -> 0x001BB7D5 (esp=0x0040FEDC ebp=0x0040FF14)
+[CALL] indirect -> 0x001BB7D5 (esp=0x0040FEDC ebp=0x0040FF14)
+[CALL] indirect -> 0x001BB7D5 (esp=0x0040FEDC ebp=0x0040FF14)
+[CALL] indirect -> 0x001BA52F (esp=0x0040FF30 ebp=0x0040FF8C)
+[CALL] indirect -> 0x001B8CAB (esp=0x0040FF38 ebp=0x0040FF8C)
+[CALL] indirect -> 0x0022E609 (esp=0x0040FF30 ebp=0x0040FF8C)
+[CALL] indirect -> 0x001B6124 (esp=0x0040FF30 ebp=0x0040FF8C)
+[CALL] indirect -> 0x001B7E2B (esp=0x0040FF30 ebp=0x0040FF8C)
+[CALL] indirect -> 0x001BA458 (esp=0x0040FF30 ebp=0x0040FF8C)
+[CALL] indirect -> 0x001FE1E8 (esp=0x0040FF30 ebp=0x0040FF8C)
+[CALL] indirect -> 0x002BEC0E (esp=0x0040FF30 ebp=0x0040FF8C)
+[CALL] indirect -> 0x00279908 (esp=0x0040FF30 ebp=0x0040FF8C)
+[CALL] indirect -> 0x00279913 (esp=0x0040FF30 ebp=0x0040FF8C)
+[CALL] indirect -> 0x0027C5FC (esp=0x0040FF30 ebp=0x0040FF8C)
+[CALL] indirect -> 0x0027C607 (esp=0x0040FF30 ebp=0x0040FF8C)
+[CALL] indirect -> 0x002C6380 (esp=0x0040FF30 ebp=0x0040FF8C)
+[CALL] indirect -> 0x002C63B0 (esp=0x0040FF30 ebp=0x0040FF8C)
+[CALL] indirect -> 0x001FE3D0 (esp=0x0040FF30 ebp=0x0040FF8C)
+[CALL] indirect -> 0x001814E0 (esp=0x0040FEE0 ebp=0x0040FF24)
+[ALLOC] size=262144 (0.25 MB) align=4096 -> 0x00511000 (bump=0x00551000)
+[CALL] indirect -> 0x001814E0 (esp=0x0040FEFC ebp=0x0040FF8C)
+[CALL] indirect -> 0x001FE3F0 (esp=0x0040FF30 ebp=0x0040FF8C)
+[CALL] indirect -> 0x001814E0 (esp=0x0040FEFC ebp=0x0040FF8C)
+[CALL] indirect -> 0x001FE410 (esp=0x0040FF30 ebp=0x0040FF8C)
+[CALL] indirect -> 0x001814E0 (esp=0x0040FEFC ebp=0x0040FF8C)
+[CALL] indirect -> 0x001FE430 (esp=0x0040FF30 ebp=0x0040FF8C)
+[ALLOC] size=1048576 (1.00 MB) align=4096 -> 0x00551000 (bump=0x00651000)
+[ALLOC] size=5246976 (5.00 MB) align=4096 -> 0x00651000 (bump=0x00B52000)
+[KCALL] k_24 esp=0x0040FE84 ebp=0x0040FEA4 ret=0x001C22EB a0=0x7 a1=0x40FE9C
+[KCALL] k_24 esp=0x0040FE84 ebp=0x0040FEA4 ret=0x001AE731 a0=0x104 a1=0x40FE9C
+[KCALL] k_24 esp=0x0040FD24 ebp=0x0040FD44 ret=0x001C27D8 a0=0x8 a1=0x40FD3C
+[KCALL] k_24 esp=0x0040FD14 ebp=0x0040FD34 ret=0x001AE708 a0=0x103 a1=0x40FD2C
+[KCALL] k_24 esp=0x0040FD24 ebp=0x0040FD44 ret=0x001C27D8 a0=0x8 a1=0x40FD3C
+[KCALL] k_24 esp=0x0040FD14 ebp=0x0040FD34 ret=0x001AE708 a0=0x103 a1=0x40FD2C
+[KCALL] k_24 esp=0x0040FD24 ebp=0x0040FD44 ret=0x001C27D8 a0=0x8 a1=0x40FD3C
+[KCALL] k_24 esp=0x0040FD14 ebp=0x0040FD34 ret=0x001AE708 a0=0x103 a1=0x40FD2C
+[ALLOC] size=45613056 (43.50 MB) align=4096 -> 0x00B52000 (bump=0x036D2000)
+[KCALL] k_107 esp=0x0040FC3C ebp=0x0040FC64 ret=0x002B1D49 a0=0x2BBB7C a1=0x2B5CF0
+[NV2A] Registered GPU ISR=0x002B5BD0 ctx=0x002BBAF8
+[KCALL] k_47 esp=0x0040FC3C ebp=0x0040FC64 ret=0x002B1DFE a0=0x2BBC5C a1=0x1
+[FS] Opened (0 bytes): ./saves/D/filelist.txt -> h=0x44
+[KCALL] k_301 esp=0x0040FD60 ebp=0x0040FD98 ret=0x001AF6EA a0=0xC0000034 a1=0x1B074E
+[KCALL] k_301 esp=0x0040FD34 ebp=0x0040FD6C ret=0x001AF6EA a0=0xC0000034 a1=0x1B074E
+[FS] Opened (27459204 bytes): /disc/textures.dat -> h=0x44
+[FS] Opened (0 bytes): ./saves/Z/textures.dat_confirm -> h=0x44
+[FS] Opened (27459584 bytes): ./saves/Z/textures.dat -> h=0x44
+[ALLOC] size=65536 (0.06 MB) align=4096 -> 0x036DA000 (bump=0x036EA000)
+[KRNL] PsCreateSystemThreadEx tid=2 routine=0x001B196B ctx1=0x001807E0 ctx2=0x0057A0F8 susp=1
+[KRNL] NtResumeThread tid=2 prev_susp=1 now_susp=0
+[WORKER] starting tid=2 routine=0x001B196B ctx1=0x001807E0 ctx2=0x0057A0F8
+[NODE] Post-boot frames=0 res=160x120
+[NODE] Wrote C:\Users\Admin\Desktop\projects\Juiced Static Web Port\build\wasm_frame.ppm (non-black pixels: 0/19200)
+[WORKER] tid=2 yielded on event 0x4C (start)
+[KCALL] k_113 esp=0x0040FD40 ebp=0x0040FDB8 ret=0x002BE5D3 a0=0x3370E0 a1=0x0
+[KCALL] k_113 esp=0x0040FDAC ebp=0x0040FE10 ret=0x002BE081 a0=0x334AB8 a1=0x0
+[KCALL] k_107 esp=0x0040FD98 ebp=0x0040FDB4 ret=0x002BDE45 a0=0x334994 a1=0x2C0709
+[KCALL] k_113 esp=0x0040FD9C ebp=0x0040FDB4 ret=0x002BDE50 a0=0x3349B0 a1=0x0
+[KCALL] k_107 esp=0x0040FD4C ebp=0x0040FD6C ret=0x002BDF03 a0=0x80000D04 a1=0x2C3400
+[KCALL] k_47 esp=0x0040FD50 ebp=0x0040FD6C ret=0x002BE009 a0=0x80000D84 a1=0x1
+[KCALL] k_113 esp=0x0040FD34 ebp=0x0040FD54 ret=0x002BE0A7 a0=0x80000D3C a1=0x0
+[KCALL] k_107 esp=0x0040FD30 ebp=0x0040FD54 ret=0x002BE0BA a0=0x80000D64 a1=0x2C27B6
+[FS] Opened (8444800 bytes): /disc/ui.dat -> h=0x50
+[FS] Opened (0 bytes): ./saves/Z/ui.dat_confirm -> h=0x50
+[FS] Opened (8445952 bytes): ./saves/Z/ui.dat -> h=0x50
+[ALLOC] size=65536 (0.06 MB) align=4096 -> 0x036F0000 (bump=0x03700000)
+[NV2A] Frame #1 presented! res=640x480 fb=0x00C54000 draws=38
+[NV2A] Frame #2 presented! res=640x480 fb=0x00D80000 draws=76
+[NV2A] Frame #3 presented! res=640x480 fb=0x00C54000 draws=114
+[FS] Opened (902688 bytes): /disc/scripts.dat -> h=0x50
+[FS] Opened (0 bytes): ./saves/Z/scripts.dat_confirm -> h=0x50
+[FS] Opened (903168 bytes): ./saves/Z/scripts.dat -> h=0x50
+[ALLOC] size=2097152 (2.00 MB) align=4096 -> 0x03700000 (bump=0x03900000)
+[FS] Opened (903168 bytes): ./saves/Z/scripts.dat -> h=0x50
+[FS] Opened (5565491 bytes): /disc/mesh.dat -> h=0x50
+[FS] Opened (0 bytes): ./saves/Z/mesh.dat_confirm -> h=0x50
+[FS] Opened (5566464 bytes): ./saves/Z/mesh.dat -> h=0x50
+[FS] Opened (47022 bytes): /disc/models.dat -> h=0x54
+[KCALL] k_301 esp=0x0040FD38 ebp=0x0040FD70 ret=0x001AF6EA a0=0xC0000034 a1=0x1B074E
+[FS] Opened (47022 bytes): /disc/models.dat -> h=0x54
+[FS] Opened (0 bytes): ./saves/D/filelist.txt -> h=0x58
+[KCALL] k_301 esp=0x0040FE20 ebp=0x0040FE58 ret=0x001AF6EA a0=0xC0000034 a1=0x1B074E
+[ALLOC] size=4194304 (4.00 MB) align=4096 -> 0x03900000 (bump=0x03D00000)
+[KCALL] k_301 esp=0x0040FE10 ebp=0x0040FE48 ret=0x001AF6EA a0=0xC0000034 a1=0x1B074E
+[KCALL] k_24 esp=0x0040FD98 ebp=0x0040FDB8 ret=0x001FDA29 a0=0x9 a1=0x40FDB0
+[ALLOC] size=65536 (0.06 MB) align=16384 -> 0x03D24000 (bump=0x03D34000)
+[ALLOC] size=77824 (0.07 MB) align=16384 -> 0x03D58000 (bump=0x03D6B000)
+[KCALL] k_47 esp=0x0040FD6C ebp=0x0040FD84 ret=0x00281212 a0=0x3D0011C a1=0x1
+[KCALL] k_107 esp=0x0040FDA0 ebp=0x03D000FC ret=0x0027B033 a0=0x3D005BC a1=0x27AE00
+[KCALL] k_113 esp=0x0040FDA4 ebp=0x03D000FC ret=0x0027B042 a0=0x3D005DC a1=0x0
+[KCALL] k_107 esp=0x0040FDA0 ebp=0x03D000FC ret=0x0027B051 a0=0x3D00604 a1=0x27AC91
+[KCALL] k_47 esp=0x0040FDA4 ebp=0x03D000FC ret=0x0027B0B5 a0=0x3D00620 a1=0x1
+[FS] Opened (18608 bytes): /disc/audio/dsstdfx.bin -> h=0x628
+[FS] Opened (18608 bytes): /disc/audio/dsstdfx.bin -> h=0x628
+[FS] Opened (12 bytes): ./saves/D/filelist.txt -> h=0x62C
+[ALLOC] size=393216 (0.38 MB) align=16 -> 0x03D78110 (bump=0x03DD8110)
+[KCALL] k_113 esp=0x0040FE08 ebp=0xFFF00115 ret=0x0029C55A a0=0x413030 a1=0x0
+[KCALL] k_107 esp=0x0040FE04 ebp=0xFFF00115 ret=0x0029C56D a0=0x413058 a1=0x2A68AA
+[FS] Opened (160 bytes): /disc/audio/XactSounds.xsb -> h=0x628
+[FS] Opened (160 bytes): /disc/audio/XactSounds.xsb -> h=0x628
+[FS] Opened (31 bytes): ./saves/D/filelist.txt -> h=0x62C
+[KCALL] k_301 esp=0x0040FBAC ebp=0x0040FDC4 ret=0x001C2AC5 a0=0xC0000034 a1=0x411EF0
+[KCALL] k_301 esp=0x0040FCF8 ebp=0x0040FD30 ret=0x001AF6EA a0=0xC0000034 a1=0x1B074E
+[FS] Opened (3747 bytes): /disc/audio/music/music.cfg -> h=0x628
+[FS] Opened (53 bytes): ./saves/D/filelist.txt -> h=0x62C
+[FS] Opened (4104 bytes): /disc/audio/music/music.dat -> h=0x62C
+[FS] Opened (4104 bytes): /disc/audio/music/music.dat -> h=0x62C
+[FS] Opened (76 bytes): ./saves/D/filelist.txt -> h=0x630
+[ALLOC] size=65536 (0.06 MB) align=4096 -> 0x03DD9000 (bump=0x03DE9000)
+[KRNL] PsCreateSystemThreadEx tid=3 routine=0x001B196B ctx1=0x0029FF33 ctx2=0x00413AD0 susp=0
+[WORKER] starting tid=3 routine=0x001B196B ctx1=0x0029FF33 ctx2=0x00413AD0
+[WORKER] tid=3 yielded on event 0x62C (start)
+[FS] Opened (2999610 bytes): /disc/audio/music/wma/track01.wma -> h=0x634
+[FS] Opened (4307916 bytes): /disc/audio/music/wma/track02.wma -> h=0x634
+[FS] Opened (3393894 bytes): /disc/audio/music/wma/track03.wma -> h=0x634
+[FS] Opened (3782204 bytes): /disc/audio/music/wma/track04.wma -> h=0x634
+[FS] Opened (7467398 bytes): /disc/audio/music/wma/track05.wma -> h=0x634
+[FS] Opened (1942212 bytes): /disc/audio/music/wma/track06.wma -> h=0x634
+[FS] Opened (3268440 bytes): /disc/audio/music/wma/track07.wma -> h=0x634
+[FS] Opened (4612590 bytes): /disc/audio/music/wma/track08.wma -> h=0x634
+[FS] Opened (3166882 bytes): /disc/audio/music/wma/track09.wma -> h=0x634
+[FS] Opened (3465582 bytes): /disc/audio/music/wma/track10.wma -> h=0x634
+[FS] Opened (4260124 bytes): /disc/audio/music/wma/track11.wma -> h=0x634
+[FS] Opened (5765572 bytes): /disc/audio/music/wma/track12.wma -> h=0x634
+[FS] Opened (6494400 bytes): /disc/audio/music/wma/track13.wma -> h=0x634
+[FS] Opened (5666816 bytes): /disc/audio/music/wma/track14.wma -> h=0x634
+[FS] Opened (3022772 bytes): /disc/audio/music/wma/track15.wma -> h=0x634
+[FS] Opened (4098826 bytes): /disc/audio/music/wma/track16.wma -> h=0x634
+[FS] Opened (3698568 bytes): /disc/audio/music/wma/track17.wma -> h=0x634
+[FS] Opened (3728438 bytes): /disc/audio/music/wma/track18.wma -> h=0x634
+[FS] Opened (4200384 bytes): /disc/audio/music/wma/track19.wma -> h=0x634
+[FS] Opened (3238178 bytes): /disc/audio/music/wma/track20.wma -> h=0x634
+[FS] Opened (3035454 bytes): /disc/audio/music/wma/track21.wma -> h=0x634
+[FS] Opened (3919606 bytes): /disc/audio/music/wma/track22.wma -> h=0x634
+[FS] Opened (6548166 bytes): /disc/audio/music/wma/track23.wma -> h=0x634
+[FS] Opened (3423764 bytes): /disc/audio/music/wma/track24.wma -> h=0x634
+[FS] Opened (5072588 bytes): /disc/audio/music/wma/track25.wma -> h=0x634
+[SLEEP #1] tid=1 frames=3 esp=0x0040FCE0 stack_rets: 0x001AE528 0x001AE580 0x001A718F 0x001A2DEF 0x001A05DE 0x0001CD07
+[WORKER] resuming tid=3 entry=0x001B196B
+[FS] Opened (2999610 bytes): /disc/audio/music/wma/track01.wma -> h=0x628
+[KCALL] k_149 esp=0x03DE8DE4 ebp=0x03DE8E0C ret=0x002A6898 a0=0x413030 a1=0xEBFAA0C2
+[WORKER] tid=3 yielded on event 0x62C (resume)
+[SLEEP #2] tid=1 frames=3 esp=0x0040FCE0 stack_rets: 0x001AE528 0x001AE580 0x001A718F 0x001A2DEF 0x001A05DE 0x0001CD07
+[SLEEP #3] tid=1 frames=3 esp=0x0040FCE0 stack_rets: 0x001AE528 0x001AE580 0x001A718F 0x001A2DEF 0x001A05DE 0x0001CD07
+[SLEEP #4] tid=1 frames=3 esp=0x0040FCE0 stack_rets: 0x001AE528 0x001AE580 0x001A718F 0x001A2DEF 0x001A05DE 0x0001CD07
+[SLEEP #5] tid=1 frames=3 esp=0x0040FCE0 stack_rets: 0x001AE528 0x001AE580 0x001A718F 0x001A2DEF 0x001A05DE 0x0001CD07
+[SLEEP #50] tid=1 frames=3 esp=0x0040FE14 stack_rets: 0x001AE528 0x001AE580 0x001A71F7 0x001A2F36 0x001A061E 0x0001ABC5 0x0001A822
+[FS] Opened (1271207 bytes): /disc/cartextures.dat -> h=0x634
+[FS] Opened (0 bytes): ./saves/Z/cartextures.dat_confirm -> h=0x634
+[FS] Opened (1271808 bytes): ./saves/Z/cartextures.dat -> h=0x634
+[FS] Opened (1271808 bytes): ./saves/Z/cartextures.dat -> h=0x634
+[FS] Opened (2673125 bytes): /disc/carmesh.dat -> h=0x634
+[FS] Opened (0 bytes): ./saves/Z/carmesh.dat_confirm -> h=0x634
+[FS] Opened (2674688 bytes): ./saves/Z/carmesh.dat -> h=0x634
+[FS] Opened (2674688 bytes): ./saves/Z/carmesh.dat -> h=0x634
+[FS] Opened (348 bytes): /disc/carmodels.dat -> h=0x634
+[FS] Opened (0 bytes): ./saves/Z/carmodels.dat_confirm -> h=0x634
+[FS] Opened (2048 bytes): ./saves/Z/carmodels.dat -> h=0x634
+[FS] Opened (2048 bytes): ./saves/Z/carmodels.dat -> h=0x634
+[FS] Opened (8444800 bytes): /disc/ui.dat -> h=0x634
+[FS] Opened (0 bytes): ./saves/Z/ui.dat_confirm -> h=0x634
+[FS] Opened (8445952 bytes): ./saves/Z/ui.dat -> h=0x634
+[FS] Opened (8445952 bytes): ./saves/Z/ui.dat -> h=0x634
+[KCALL] k_301 esp=0x0040FDD0 ebp=0x0040FE08 ret=0x001AF6EA a0=0xC0000034 a1=0x1B074E
+[KCALL] k_301 esp=0x0040FDAC ebp=0x0040FDE4 ret=0x001AF6EA a0=0xC0000034 a1=0x1B074E
+[KCALL] k_301 esp=0x0040FCE8 ebp=0x0040FD20 ret=0x001AF6EA a0=0xC0000034 a1=0x1B074E
+[FS] Opened (1661 bytes): /disc/audio/ui/ui/ui.cfg -> h=0x634
+[FS] Opened (99 bytes): ./saves/D/filelist.txt -> h=0x638
+[FS] Opened (148224 bytes): /disc/audio/ui/ui/ui.dat -> h=0x638
+[FS] Opened (148224 bytes): /disc/audio/ui/ui/ui.dat -> h=0x638
+[FS] Opened (119 bytes): ./saves/D/filelist.txt -> h=0x63C
+[KCALL] k_301 esp=0x0040FDD0 ebp=0x0040FE08 ret=0x001AF6EA a0=0xC0000034 a1=0x1B074E
+[NV2A] Frame #4 presented! res=640x480 fb=0x00D80000 draws=152
+[NV2A] Frame #5 presented! res=640x480 fb=0x00C54000 draws=190
+[KCALL] k_301 esp=0x0040FCDC ebp=0x0040FD14 ret=0x001AF6EA a0=0xC0000034 a1=0x1B074E
+[WORKER] resuming tid=2 entry=0x00180210
+[FS] Opened (27459584 bytes): ./saves/Z/textures.dat -> h=0x634
+[FS] Opened (0 bytes): ./saves/Z/textures.dat_confirm -> h=0x634
+[FS] Opened (27459204 bytes): /disc/textures.dat -> h=0x634
+[FS] Opened (5566464 bytes): ./saves/Z/mesh.dat -> h=0x634
+[FS] Opened (0 bytes): ./saves/Z/mesh.dat_confirm -> h=0x634
+[FS] Opened (5565491 bytes): /disc/mesh.dat -> h=0x634
+[FS] Opened (3184640 bytes): ./saves/Z/racee.xwb -> h=0x634
+[FS] Opened (0 bytes): ./saves/Z/racee.xwb_confirm -> h=0x634
+[FS] Opened (3184640 bytes): /disc/audio/speech/racee/racee.xwb -> h=0x634
+[FS] Opened (27459204 bytes): /disc/textures.dat -> h=0x634
+[FS] Opened (0 bytes): ./saves/Z/textures.dat_confirm -> h=0x634
+[FS] Opened (27459584 bytes): ./saves/Z/textures.dat -> h=0x634
+[FS] Opened (5565491 bytes): /disc/mesh.dat -> h=0x44
+[FS] Opened (0 bytes): ./saves/Z/mesh.dat_confirm -> h=0x44
+[FS] Opened (5566464 bytes): ./saves/Z/mesh.dat -> h=0x44
+[MEM] Unmapped read32 @ 0x3B10C397 (esp=0x036E9D80 ebp=0x00000001 eax=0x3B10C383)
+[MEM] Unmapped write32 @ 0x3B10C397 = 0x269EC3 (esp=0x036E9D80 ebp=0x00000001)
+[MEM] Unmapped read32 @ 0x3B10C397 (esp=0x036E9D80 ebp=0x00000001 eax=0x3B10C383)
+[MEM] Unmapped write32 @ 0x3B10C397 = 0x269EC3 (esp=0x036E9D80 ebp=0x00000001)
+[MEM] Unmapped read32 @ 0x3B10C397 (esp=0x036E9D80 ebp=0x00000001 eax=0x3B10C383)
+[MEM] Unmapped write32 @ 0x3B10C397 = 0x269EC3 (esp=0x036E9D80 ebp=0x00000001)
+[MEM] Unmapped read32 @ 0x3B10C397 (esp=0x036E9D80 ebp=0x00000001 eax=0x3B10C383)
+[MEM] Unmapped write32 @ 0x3B10C397 = 0x269EC3 (esp=0x036E9D80 ebp=0x00000001)
+[MEM] Unmapped read32 @ 0x3B10C397 (esp=0x036E9CBC ebp=0x00000001 eax=0x3B10C383)
+[MEM] Unmapped write32 @ 0x3B10C397 = 0x269EC3 (esp=0x036E9CBC ebp=0x00000001)
+[MEM] Unmapped read32 @ 0x3B10C397 (esp=0x036E9CBC ebp=0x00000001 eax=0x3B10C383)
+[MEM] Unmapped write32 @ 0x3B10C397 = 0x269EC3 (esp=0x036E9CBC ebp=0x00000001)
+[MEM] Unmapped read32 @ 0x3B10C397 (esp=0x036E9CBC ebp=0x00000001 eax=0x3B10C383)
+[MEM] Unmapped write32 @ 0x3B10C397 = 0x269EC3 (esp=0x036E9CBC ebp=0x00000001)
+[MEM] Unmapped read32 @ 0x3B10C397 (esp=0x036E9CBC ebp=0x00000001 eax=0x3B10C383)
+[MEM] Unmapped write32 @ 0x3B10C397 = 0x269EC3 (esp=0x036E9CBC ebp=0x00000001)
+[MEM] Unmapped read32 @ 0x3B10C397 (esp=0x036E9CBC ebp=0x00000001 eax=0x3B10C383)
+[MEM] Unmapped write32 @ 0x3B10C397 = 0x269EC3 (esp=0x036E9CBC ebp=0x00000001)
+[MEM] Unmapped read32 @ 0x3B10C397 (esp=0x036E9CBC ebp=0x00000001 eax=0x3B10C383)
+[MEM] Unmapped write32 @ 0x3B10C397 = 0x269EC3 (esp=0x036E9CBC ebp=0x00000001)
+[MEM] Unmapped read32 @ 0x3B10C397 (esp=0x036E9CBC ebp=0x00000001 eax=0x3B10C383)
+[MEM] Unmapped write32 @ 0x3B10C397 = 0x269EC3 (esp=0x036E9CBC ebp=0x00000001)
+[MEM] Unmapped read32 @ 0x3B10C397 (esp=0x036E9CBC ebp=0x00000001 eax=0x3B10C383)
+[MEM] Unmapped write32 @ 0x3B10C397 = 0x269EC3 (esp=0x036E9CBC ebp=0x00000001)
+[MEM] Unmapped read32 @ 0x3B10C397 (esp=0x036E9D80 ebp=0x00000001 eax=0x3B10C383)
+[MEM] Unmapped write32 @ 0x3B10C397 = 0x269EC3 (esp=0x036E9D80 ebp=0x00000001)
+[MEM] Unmapped read32 @ 0x3B10C397 (esp=0x036E9D80 ebp=0x00000001 eax=0x3B10C383)
+[MEM] Unmapped write32 @ 0x3B10C397 = 0x269EC3 (esp=0x036E9D80 ebp=0x00000001)
+[MEM] Unmapped read32 @ 0x3B10C397 (esp=0x036E9D80 ebp=0x00000001 eax=0x3B10C383)
+[MEM] Unmapped write32 @ 0x3B10C397 = 0x269EC3 (esp=0x036E9D80 ebp=0x00000001)
+[MEM] Unmapped read32 @ 0x3B10C397 (esp=0x036E9D80 ebp=0x00000001 eax=0x3B10C383)
+[MEM] Unmapped write32 @ 0x3B10C397 = 0x269EC3 (esp=0x036E9D80 ebp=0x00000001)
+[MEM] Unmapped read32 @ 0x3B10C397 (esp=0x036E9CBC ebp=0x00000001 eax=0x3B10C383)
+[MEM] Unmapped write32 @ 0x3B10C397 = 0x269EC3 (esp=0x036E9CBC ebp=0x00000001)
+[MEM] Unmapped read32 @ 0x3B10C397 (esp=0x036E9CBC ebp=0x00000001 eax=0x3B10C383)
+[MEM] Unmapped write32 @ 0x3B10C397 = 0x269EC3 (esp=0x036E9CBC ebp=0x00000001)
+[MEM] Unmapped read32 @ 0x3B10C397 (esp=0x036E9CBC ebp=0x00000001 eax=0x3B10C383)
+[MEM] Unmapped write32 @ 0x3B10C397 = 0x269EC3 (esp=0x036E9CBC ebp=0x00000001)
+[MEM] Unmapped read32 @ 0x3B10C397 (esp=0x036E9CBC ebp=0x00000001 eax=0x3B10C383)
+[MEM] Unmapped write32 @ 0x3B10C397 = 0x269EC3 (esp=0x036E9CBC ebp=0x00000001)
+[MEM] Unmapped read32 @ 0x3B10C397 (esp=0x036E9CBC ebp=0x00000001 eax=0x3B10C383)
+[MEM] Unmapped write32 @ 0x3B10C397 = 0x269EC3 (esp=0x036E9CBC ebp=0x00000001)
+[MEM] Unmapped read32 @ 0x3B10C397 (esp=0x036E9CBC ebp=0x00000001 eax=0x3B10C383)
+[MEM] Unmapped write32 @ 0x3B10C397 = 0x269EC3 (esp=0x036E9CBC ebp=0x00000001)
+[MEM] Unmapped read32 @ 0x3B10C397 (esp=0x036E9CBC ebp=0x00000001 eax=0x3B10C383)
+[MEM] Unmapped write32 @ 0x3B10C397 = 0x269EC3 (esp=0x036E9CBC ebp=0x00000001)
+[MEM] Unmapped read32 @ 0x3B10C397 (esp=0x036E9CBC ebp=0x00000001 eax=0x3B10C383)
+[MEM] Unmapped write32 @ 0x3B10C397 = 0x269EC3 (esp=0x036E9CBC ebp=0x00000001)
+[HB t=2.0s] tid=2 esp=0x036E9D7C ebp=0x00000000 ebp_ret=0x00000000->0x00000000 frames=6
+[HB t=2.0s] tid=2 esp=0x036E9D7C ebp=0x00000000 ebp_ret=0x00000000->0x00000000 frames=6
+[HB t=2.0s] tid=2 esp=0x07EADECC ebp=0xFD000000 ebp_ret=0x00000000->0x00000000 frames=6
+[MEM] Unmapped read32 @ 0x3B10C397 (esp=0x036E9D80 ebp=0x00000001 eax=0x3B10C383)
+[MEM] Unmapped write32 @ 0x3B10C397 = 0x269EC3 (esp=0x036E9D80 ebp=0x00000001)
+[MEM] Unmapped read32 @ 0x3B10C397 (esp=0x036E9D80 ebp=0x00000001 eax=0x3B10C383)
+[MEM] Unmapped write32 @ 0x3B10C397 = 0x269EC3 (esp=0x036E9D80 ebp=0x00000001)
+[MEM] Unmapped read32 @ 0x3B10C397 (esp=0x036E9D80 ebp=0x00000001 eax=0x3B10C383)
+[MEM] Unmapped write32 @ 0x3B10C397 = 0x269EC3 (esp=0x036E9D80 ebp=0x00000001)
+[MEM] Unmapped read32 @ 0x3B10C397 (esp=0x036E9D80 ebp=0x00000001 eax=0x3B10C383)
+[MEM] Unmapped write32 @ 0x3B10C397 = 0x269EC3 (esp=0x036E9D80 ebp=0x00000001)
+[MEM] Unmapped read32 @ 0x3B10C397 (esp=0x036E9CBC ebp=0x00000001 eax=0x3B10C383)
+[MEM] Unmapped write32 @ 0x3B10C397 = 0x269EC3 (esp=0x036E9CBC ebp=0x00000001)
+[MEM] Unmapped write32 @ 0x3B10C397 = 0x269EC3 (esp=0x036E9CBC ebp=0x00000001)
+[MEM] Unmapped write32 @ 0x3B10C397 = 0x269EC3 (esp=0x036E9CBC ebp=0x00000001)
+[MEM] Unmapped write32 @ 0x3B10C397 = 0x269EC3 (esp=0x036E9CBC ebp=0x00000001)
+[WORKER] tid=2 yielded on event 0x4C (resume)
+[FS] Opened (8444800 bytes): /disc/ui.dat -> h=0x50
+[FS] Opened (0 bytes): ./saves/Z/ui.dat_confirm -> h=0x50
+[FS] Opened (8445952 bytes): ./saves/Z/ui.dat -> h=0x50
+[KCALL] k_301 esp=0x0040FCFC ebp=0x0040FD34 ret=0x001AF6EA a0=0xC0000034 a1=0x1B074E
+[KCALL] k_301 esp=0x0040FCD8 ebp=0x0040FD10 ret=0x001AF6EA a0=0xC0000034 a1=0x1B074E
+[FS] Opened (276 bytes): /disc/audio/ui/music1/music1.cfg -> h=0x638
+[FS] Opened (139 bytes): ./saves/D/filelist.txt -> h=0x63C
+[FS] Opened (239784 bytes): /disc/audio/ui/music1/music1.dat -> h=0x63C
+[FS] Opened (239784 bytes): /disc/audio/ui/music1/music1.dat -> h=0x63C
+[FS] Opened (167 bytes): ./saves/D/filelist.txt -> h=0x640
+[ALLOC] size=239584 (0.23 MB) align=16 -> 0x03E012D0 (bump=0x03E3BAB0)
+[KCALL] k_301 esp=0x0040FE10 ebp=0x0040FE48 ret=0x001AF6EA a0=0xC0000034 a1=0x1B074E
+[KCALL] k_301 esp=0x0040FDC4 ebp=0x0040FDFC ret=0x001AF6EA a0=0xC0000034 a1=0x1B074E
+[KCALL] k_301 esp=0x0040FD00 ebp=0x0040FD38 ret=0x001AF6EA a0=0xC0000034 a1=0x1B074E
+[FS] Opened (37230 bytes): /disc/audio/speech/uie/uie.cfg -> h=0x638
+[FS] Opened (195 bytes): ./saves/D/filelist.txt -> h=0x63C
+[FS] Opened (50844 bytes): /disc/audio/speech/uie/uie.dat -> h=0x63C
+[FS] Opened (50844 bytes): /disc/audio/speech/uie/uie.dat -> h=0x63C
+[FS] Opened (221 bytes): ./saves/D/filelist.txt -> h=0x640
+[KCALL] k_301 esp=0x0040FB0C ebp=0x0040FB44 ret=0x001AF6EA a0=0xC0000034 a1=0x1B074E
+[FS] Opened (13172736 bytes): /disc/audio/speech/uie/uie.xwb -> h=0x63C
+[FS] Opened (16500 bytes): /disc/audio/speech/uie/uie.xsb -> h=0x640
+[FS] Opened (16500 bytes): /disc/audio/speech/uie/uie.xsb -> h=0x640
+[FS] Opened (16500 bytes): /disc/audio/speech/uie/uie.xsb -> h=0x640
+[FS] Opened (247 bytes): ./saves/D/filelist.txt -> h=0x644
+[VSH f=15 d=1781 k=0] start=0 in=(0.0,0.0) -> out=(0.53,0.53,0.00,1.00) c76=(0.0031,-0.0042) c77=(-1.00,1.00) cB8=(74.0,348.0)
+[VSH f=15 d=1781 k=1] start=0 in=(640.0,0.0) -> out=(640.53,0.53,0.00,1.00) c76=(0.0031,-0.0042) c77=(-1.00,1.00) cB8=(74.0,348.0)
+[VSH f=15 d=1781 k=2] start=0 in=(0.0,480.0) -> out=(0.53,960.53,0.00,1.00) c76=(0.0031,-0.0042) c77=(-1.00,1.00) cB8=(74.0,348.0)
+[VSH f=15 d=1781 k=3] start=0 in=(640.0,480.0) -> out=(640.53,960.53,0.00,1.00) c76=(0.0031,-0.0042) c77=(-1.00,1.00) cB8=(74.0,348.0)
+[VSH f=15 d=1782 k=0] start=0 in=(60.2,61.9) -> out=(60.69,124.37,0.00,1.00) c76=(0.0031,-0.0042) c77=(-1.00,1.00) cB8=(74.0,348.0)
+[VSH f=15 d=1782 k=1] start=0 in=(580.5,61.9) -> out=(581.01,124.37,0.00,1.00) c76=(0.0031,-0.0042) c77=(-1.00,1.00) cB8=(74.0,348.0)
+[VSH f=15 d=1782 k=2] start=0 in=(60.2,99.8) -> out=(60.69,200.21,0.00,1.00) c76=(0.0031,-0.0042) c77=(-1.00,1.00) cB8=(74.0,348.0)
+[VSH f=15 d=1782 k=3] start=0 in=(580.5,99.8) -> out=(581.01,200.21,0.00,1.00) c76=(0.0031,-0.0042) c77=(-1.00,1.00) cB8=(74.0,348.0)
+[NV2A] Frame #30 presented! res=640x480 fb=0x00D80000 draws=4946
+[HB t=4.0s] tid=1 esp=0x0040F168 ebp=0x00551346 ebp_ret=0x00720064->0x374BA0BE frames=40
+[HB t=4.0s] tid=1 esp=0x0040F168 ebp=0x00551346 ebp_ret=0x00720064->0x374BA0BE frames=40
+[HB t=4.0s] tid=1 esp=0x07EADECC ebp=0xFD000000 ebp_ret=0x00000000->0x00000000 frames=40
+[NV2A] Frame #60 presented! res=640x480 fb=0x00D80000 draws=11276
+[HB t=6.0s] tid=1 esp=0x0040F168 ebp=0x00551A3C ebp_ret=0x00730073->0x6500C800 frames=81
+[HB t=6.0s] tid=1 esp=0x0040F168 ebp=0x00551A3C ebp_ret=0x00730073->0x6500C800 frames=81
+[HB t=6.0s] tid=1 esp=0x07EADECC ebp=0xFD000000 ebp_ret=0x00000000->0x00000000 frames=81
+[NV2A] Frame #90 presented! res=640x480 fb=0x00D80000 draws=17606
+[KCALL] k_24 esp=0x0040F17C ebp=0x0040F19C ret=0x001AE731 a0=0x104 a1=0x40F194
+[NV2A] Frame #120 presented! res=640x480 fb=0x00D80000 draws=29718
+[HB t=8.0s] tid=1 esp=0x0040F168 ebp=0x00551AA4 ebp_ret=0x00690072->0xA0BE5756 frames=120
+[HB t=8.0s] tid=1 esp=0x0040F168 ebp=0x00551354 ebp_ret=0x004A0020->0x00000000 frames=120
+[HB t=8.0s] tid=1 esp=0x0040FEA8 ebp=0x00000000 ebp_ret=0x00000000->0x00000000 frames=120
+[NV2A] Frame #150 presented! res=640x480 fb=0x00D80000 draws=48438
+[HB t=10.0s] tid=1 esp=0x0040F168 ebp=0x00551258 ebp_ret=0x006E0061->0xE8002464 frames=158
+[HB t=10.0s] tid=1 esp=0x0040F168 ebp=0x00551258 ebp_ret=0x006E0061->0xE8002464 frames=158
+[HB t=10.0s] tid=1 esp=0x07EADECC ebp=0xFD000000 ebp_ret=0x00000000->0x00000000 frames=158
+[NV2A] Frame #180 presented! res=640x480 fb=0x00D80000 draws=67158
+[HB t=12.0s] tid=1 esp=0x0040F168 ebp=0x00551A3C ebp_ret=0x006E0020->0x0B840F02 frames=185
+[HB t=12.0s] tid=1 esp=0x0040F168 ebp=0x00551A3C ebp_ret=0x006E0020->0x0B840F02 frames=185
+[HB t=12.1s] tid=1 esp=0x07EADECC ebp=0xFD000000 ebp_ret=0x00000000->0x00000000 frames=185
+[NV2A] Frame #210 presented! res=640x480 fb=0x00D80000 draws=85878
+[HB t=14.0s] tid=1 esp=0x0040F168 ebp=0x00551A90 ebp_ret=0x00640061->0xFFFFFFF7 frames=210
+[HB t=14.0s] tid=1 esp=0x0040F168 ebp=0x00551A90 ebp_ret=0x00640061->0xFFFFFFF7 frames=210
+[HB t=14.1s] tid=1 esp=0x0040FEB0 ebp=0x00000000 ebp_ret=0x00000000->0x00000000 frames=211
+[LEGAL_DIAG f=220] esp=0x0040FE98 rets: 0x0012BAAF 0x0001E99D 0x00029DB4 0x00188669 0x00186B01 0x001B1495 0x0020AB89 0x001AF137 0x001AF0E0 0x001B19DD
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x0 tex0=(ctl=0x0 off=0x1104000) v0=(490.5,225.5 a=1.00) v1=(640.5,0.5 a=1.00) v2=(0.5,960.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x0 tex0=(ctl=0x0 off=0x1104000) v0=(50.5,131.1 a=0.00) v1=(590.6,131.1 a=0.00) v2=(50.5,258.8 a=0.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(61.5,144.5 a=1.00) v1=(73.5,144.5 a=1.00) v2=(61.5,166.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(73.5,144.5 a=1.00) v1=(75.5,144.5 a=1.00) v2=(73.5,166.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(77.5,144.5 a=1.00) v1=(79.5,144.5 a=1.00) v2=(77.5,166.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(85.5,150.5 a=1.00) v1=(97.5,150.5 a=1.00) v2=(85.5,166.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(98.5,150.5 a=1.00) v1=(107.5,150.5 a=1.00) v2=(98.5,166.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(108.5,150.5 a=1.00) v1=(115.5,150.5 a=1.00) v2=(108.5,166.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(117.5,150.5 a=1.00) v1=(124.5,150.5 a=1.00) v2=(117.5,166.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(125.5,144.5 a=1.00) v1=(130.5,144.5 a=1.00) v2=(125.5,166.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(130.5,150.5 a=1.00) v1=(139.5,150.5 a=1.00) v2=(130.5,166.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(139.5,150.5 a=1.00) v1=(147.5,150.5 a=1.00) v2=(139.5,166.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(146.5,146.5 a=1.00) v1=(150.5,146.5 a=1.00) v2=(146.5,166.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(152.5,150.5 a=1.00) v1=(159.5,150.5 a=1.00) v2=(152.5,166.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(161.5,150.5 a=1.00) v1=(165.5,150.5 a=1.00) v2=(161.5,166.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(165.5,150.5 a=1.00) v1=(173.5,150.5 a=1.00) v2=(165.5,166.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(174.5,150.5 a=1.00) v1=(178.5,150.5 a=1.00) v2=(174.5,166.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(179.5,150.5 a=1.00) v1=(184.5,150.5 a=1.00) v2=(179.5,166.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(186.5,162.5 a=1.00) v1=(188.5,162.5 a=1.00) v2=(186.5,170.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(193.5,150.5 a=1.00) v1=(201.5,150.5 a=1.00) v2=(193.5,166.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(200.5,150.5 a=1.00) v1=(209.5,150.5 a=1.00) v2=(200.5,166.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(210.5,150.5 a=1.00) v1=(214.5,150.5 a=1.00) v2=(210.5,166.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(215.5,150.5 a=1.00) v1=(220.5,150.5 a=1.00) v2=(215.5,166.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(222.5,162.5 a=1.00) v1=(224.5,162.5 a=1.00) v2=(222.5,170.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(230.5,150.5 a=1.00) v1=(237.5,150.5 a=1.00) v2=(230.5,166.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(238.5,150.5 a=1.00) v1=(247.5,150.5 a=1.00) v2=(238.5,166.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(248.5,150.5 a=1.00) v1=(260.5,150.5 a=1.00) v2=(248.5,166.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(261.5,150.5 a=1.00) v1=(269.5,150.5 a=1.00) v2=(261.5,166.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(270.5,150.5 a=1.00) v1=(275.5,150.5 a=1.00) v2=(270.5,166.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(277.5,162.5 a=1.00) v1=(279.5,162.5 a=1.00) v2=(277.5,170.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(285.5,144.5 a=1.00) v1=(293.5,144.5 a=1.00) v2=(285.5,166.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(294.5,150.5 a=1.00) v1=(298.5,150.5 a=1.00) v2=(294.5,166.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(298.5,150.5 a=1.00) v1=(307.5,150.5 a=1.00) v2=(298.5,166.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(308.5,150.5 a=1.00) v1=(315.5,150.5 a=1.00) v2=(308.5,166.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(316.5,144.5 a=1.00) v1=(324.5,144.5 a=1.00) v2=(316.5,166.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(326.5,150.5 a=1.00) v1=(331.5,150.5 a=1.00) v2=(326.5,166.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(336.5,150.5 a=1.00) v1=(345.5,150.5 a=1.00) v2=(336.5,166.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(346.5,150.5 a=1.00) v1=(353.5,150.5 a=1.00) v2=(346.5,166.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(354.5,144.5 a=1.00) v1=(362.5,144.5 a=1.00) v2=(354.5,166.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(367.5,150.5 a=1.00) v1=(376.5,150.5 a=1.00) v2=(367.5,166.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(377.5,150.5 a=1.00) v1=(382.5,150.5 a=1.00) v2=(377.5,166.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(384.5,150.5 a=1.00) v1=(389.5,150.5 a=1.00) v2=(384.5,166.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(390.5,150.5 a=1.00) v1=(398.5,150.5 a=1.00) v2=(390.5,166.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(398.5,150.5 a=1.00) v1=(406.5,150.5 a=1.00) v2=(398.5,166.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(406.5,144.5 a=1.00) v1=(408.5,144.5 a=1.00) v2=(406.5,166.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(409.5,150.5 a=1.00) v1=(418.5,150.5 a=1.00) v2=(409.5,166.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(418.5,146.5 a=1.00) v1=(422.5,146.5 a=1.00) v2=(418.5,166.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(423.5,150.5 a=1.00) v1=(431.5,150.5 a=1.00) v2=(423.5,166.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(431.5,144.5 a=1.00) v1=(439.5,144.5 a=1.00) v2=(431.5,166.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(445.5,144.5 a=1.00) v1=(447.5,144.5 a=1.00) v2=(445.5,166.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(449.5,150.5 a=1.00) v1=(461.5,150.5 a=1.00) v2=(449.5,166.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(462.5,150.5 a=1.00) v1=(471.5,150.5 a=1.00) v2=(462.5,166.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(471.5,148.5 a=1.00) v1=(479.5,148.5 a=1.00) v2=(471.5,172.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(479.5,150.5 a=1.00) v1=(487.5,150.5 a=1.00) v2=(479.5,166.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(488.5,150.5 a=1.00) v1=(492.5,150.5 a=1.00) v2=(488.5,166.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(491.5,150.5 a=1.00) v1=(500.5,150.5 a=1.00) v2=(491.5,172.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(503.5,144.5 a=1.00) v1=(508.5,144.5 a=1.00) v2=(503.5,166.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(508.5,150.5 a=1.00) v1=(516.5,150.5 a=1.00) v2=(508.5,166.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(516.5,150.5 a=1.00) v1=(525.5,150.5 a=1.00) v2=(516.5,166.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(525.5,146.5 a=1.00) v1=(529.5,146.5 a=1.00) v2=(525.5,166.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(531.5,150.5 a=1.00) v1=(538.5,150.5 a=1.00) v2=(531.5,166.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(540.5,150.5 a=1.00) v1=(544.5,150.5 a=1.00) v2=(540.5,166.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(544.5,150.5 a=1.00) v1=(552.5,150.5 a=1.00) v2=(544.5,166.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(552.5,144.5 a=1.00) v1=(560.5,144.5 a=1.00) v2=(552.5,166.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(566.5,144.5 a=1.00) v1=(568.5,144.5 a=1.00) v2=(566.5,166.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(570.5,150.5 a=1.00) v1=(577.5,150.5 a=1.00) v2=(570.5,166.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(67.5,182.5 a=1.00) v1=(71.5,182.5 a=1.00) v2=(67.5,202.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(73.5,180.5 a=1.00) v1=(80.5,180.5 a=1.00) v2=(73.5,202.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(82.5,180.5 a=1.00) v1=(84.5,180.5 a=1.00) v2=(82.5,202.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(86.5,186.5 a=1.00) v1=(91.5,186.5 a=1.00) v2=(86.5,202.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(96.5,184.5 a=1.00) v1=(104.5,184.5 a=1.00) v2=(96.5,208.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(104.5,186.5 a=1.00) v1=(113.5,186.5 a=1.00) v2=(104.5,202.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(114.5,186.5 a=1.00) v1=(126.5,186.5 a=1.00) v2=(114.5,202.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(127.5,186.5 a=1.00) v1=(135.5,186.5 a=1.00) v2=(127.5,202.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(139.5,186.5 a=1.00) v1=(148.5,186.5 a=1.00) v2=(139.5,202.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(149.5,186.5 a=1.00) v1=(153.5,186.5 a=1.00) v2=(149.5,202.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(153.5,186.5 a=1.00) v1=(161.5,186.5 a=1.00) v2=(153.5,202.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(165.5,182.5 a=1.00) v1=(169.5,182.5 a=1.00) v2=(165.5,202.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(171.5,186.5 a=1.00) v1=(175.5,186.5 a=1.00) v2=(171.5,202.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(175.5,186.5 a=1.00) v1=(184.5,186.5 a=1.00) v2=(175.5,202.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(184.5,180.5 a=1.00) v1=(192.5,180.5 a=1.00) v2=(184.5,202.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(193.5,186.5 a=1.00) v1=(201.5,186.5 a=1.00) v2=(193.5,202.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(202.5,186.5 a=1.00) v1=(214.5,186.5 a=1.00) v2=(202.5,202.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(215.5,186.5 a=1.00) v1=(224.5,186.5 a=1.00) v2=(215.5,202.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(225.5,186.5 a=1.00) v1=(229.5,186.5 a=1.00) v2=(225.5,202.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(230.5,180.5 a=1.00) v1=(238.5,180.5 a=1.00) v2=(230.5,202.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(239.5,186.5 a=1.00) v1=(244.5,186.5 a=1.00) v2=(239.5,202.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(249.5,186.5 a=1.00) v1=(258.5,186.5 a=1.00) v2=(249.5,202.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(259.5,186.5 a=1.00) v1=(266.5,186.5 a=1.00) v2=(259.5,202.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(267.5,180.5 a=1.00) v1=(275.5,180.5 a=1.00) v2=(267.5,202.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(274.5,180.5 a=1.00) v1=(283.5,180.5 a=1.00) v2=(274.5,208.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(284.5,186.5 a=1.00) v1=(292.5,186.5 a=1.00) v2=(284.5,202.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(293.5,186.5 a=1.00) v1=(297.5,186.5 a=1.00) v2=(293.5,202.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(301.5,186.5 a=1.00) v1=(309.5,186.5 a=1.00) v2=(301.5,202.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(308.5,186.5 a=1.00) v1=(316.5,186.5 a=1.00) v2=(308.5,202.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(317.5,186.5 a=1.00) v1=(325.5,186.5 a=1.00) v2=(317.5,208.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(324.5,186.5 a=1.00) v1=(333.5,186.5 a=1.00) v2=(324.5,208.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(333.5,186.5 a=1.00) v1=(337.5,186.5 a=1.00) v2=(333.5,202.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(338.5,180.5 a=1.00) v1=(340.5,180.5 a=1.00) v2=(338.5,202.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(341.5,184.5 a=1.00) v1=(349.5,184.5 a=1.00) v2=(341.5,208.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(350.5,180.5 a=1.00) v1=(357.5,180.5 a=1.00) v2=(350.5,202.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(358.5,182.5 a=1.00) v1=(362.5,182.5 a=1.00) v2=(358.5,202.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(363.5,186.5 a=1.00) v1=(371.5,186.5 a=1.00) v2=(363.5,202.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(371.5,180.5 a=1.00) v1=(379.5,180.5 a=1.00) v2=(371.5,202.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(385.5,186.5 a=1.00) v1=(397.5,186.5 a=1.00) v2=(385.5,202.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(398.5,186.5 a=1.00) v1=(407.5,186.5 a=1.00) v2=(398.5,202.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(407.5,182.5 a=1.00) v1=(411.5,182.5 a=1.00) v2=(407.5,202.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(412.5,186.5 a=1.00) v1=(420.5,186.5 a=1.00) v2=(412.5,202.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(421.5,186.5 a=1.00) v1=(425.5,186.5 a=1.00) v2=(421.5,202.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(426.5,180.5 a=1.00) v1=(428.5,180.5 a=1.00) v2=(426.5,202.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(429.5,186.5 a=1.00) v1=(438.5,186.5 a=1.00) v2=(429.5,202.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(439.5,180.5 a=1.00) v1=(441.5,180.5 a=1.00) v2=(439.5,202.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(443.5,186.5 a=1.00) v1=(448.5,186.5 a=1.00) v2=(443.5,202.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(453.5,186.5 a=1.00) v1=(461.5,186.5 a=1.00) v2=(453.5,202.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(461.5,180.5 a=1.00) v1=(466.5,180.5 a=1.00) v2=(461.5,202.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(470.5,182.5 a=1.00) v1=(474.5,182.5 a=1.00) v2=(470.5,202.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(476.5,180.5 a=1.00) v1=(483.5,180.5 a=1.00) v2=(476.5,202.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(484.5,186.5 a=1.00) v1=(492.5,186.5 a=1.00) v2=(484.5,202.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(493.5,180.5 a=1.00) v1=(495.5,180.5 a=1.00) v2=(493.5,202.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(497.5,186.5 a=1.00) v1=(501.5,186.5 a=1.00) v2=(497.5,202.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(506.5,186.5 a=1.00) v1=(510.5,186.5 a=1.00) v2=(506.5,202.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(510.5,186.5 a=1.00) v1=(518.5,186.5 a=1.00) v2=(510.5,202.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(519.5,186.5 a=1.00) v1=(524.5,186.5 a=1.00) v2=(519.5,202.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(526.5,186.5 a=1.00) v1=(534.5,186.5 a=1.00) v2=(526.5,208.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(534.5,186.5 a=1.00) v1=(542.5,186.5 a=1.00) v2=(534.5,202.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(542.5,186.5 a=1.00) v1=(550.5,186.5 a=1.00) v2=(542.5,202.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(549.5,182.5 a=1.00) v1=(553.5,182.5 a=1.00) v2=(549.5,202.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(555.5,180.5 a=1.00) v1=(557.5,180.5 a=1.00) v2=(555.5,202.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(557.5,186.5 a=1.00) v1=(566.5,186.5 a=1.00) v2=(557.5,202.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(565.5,186.5 a=1.00) v1=(573.5,186.5 a=1.00) v2=(565.5,202.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(225.5,222.5 a=1.00) v1=(233.5,222.5 a=1.00) v2=(225.5,238.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(233.5,222.5 a=1.00) v1=(244.5,222.5 a=1.00) v2=(233.5,238.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(245.5,222.5 a=1.00) v1=(252.5,222.5 a=1.00) v2=(245.5,238.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(253.5,222.5 a=1.00) v1=(261.5,222.5 a=1.00) v2=(253.5,238.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(262.5,222.5 a=1.00) v1=(266.5,222.5 a=1.00) v2=(262.5,238.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(267.5,222.5 a=1.00) v1=(272.5,222.5 a=1.00) v2=(267.5,238.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(274.5,234.5 a=1.00) v1=(276.5,234.5 a=1.00) v2=(274.5,238.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(280.5,216.5 a=1.00) v1=(292.5,216.5 a=1.00) v2=(280.5,238.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(292.5,216.5 a=1.00) v1=(294.5,216.5 a=1.00) v2=(292.5,238.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(296.5,216.5 a=1.00) v1=(298.5,216.5 a=1.00) v2=(296.5,238.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(304.5,222.5 a=1.00) v1=(308.5,222.5 a=1.00) v2=(304.5,238.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(309.5,216.5 a=1.00) v1=(311.5,216.5 a=1.00) v2=(309.5,238.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(312.5,220.5 a=1.00) v1=(320.5,220.5 a=1.00) v2=(312.5,244.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(321.5,216.5 a=1.00) v1=(328.5,216.5 a=1.00) v2=(321.5,238.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(329.5,218.5 a=1.00) v1=(333.5,218.5 a=1.00) v2=(329.5,238.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(335.5,222.5 a=1.00) v1=(340.5,222.5 a=1.00) v2=(335.5,238.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(346.5,222.5 a=1.00) v1=(350.5,222.5 a=1.00) v2=(346.5,238.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(350.5,222.5 a=1.00) v1=(358.5,222.5 a=1.00) v2=(350.5,238.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(359.5,222.5 a=1.00) v1=(364.5,222.5 a=1.00) v2=(359.5,238.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(365.5,222.5 a=1.00) v1=(373.5,222.5 a=1.00) v2=(365.5,238.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(374.5,222.5 a=1.00) v1=(378.5,222.5 a=1.00) v2=(374.5,238.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(377.5,222.5 a=1.00) v1=(386.5,222.5 a=1.00) v2=(377.5,238.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(385.5,222.5 a=1.00) v1=(393.5,222.5 a=1.00) v2=(385.5,238.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(393.5,216.5 a=1.00) v1=(401.5,216.5 a=1.00) v2=(393.5,238.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(403.5,234.5 a=1.00) v1=(405.5,234.5 a=1.00) v2=(403.5,238.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x0 tex0=(ctl=0x0 off=0x1EC8E00) v0=(61.3,310.6 a=0.72) v1=(113.2,310.6 a=0.72) v2=(61.3,414.3 a=0.72)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x0 tex0=(ctl=0x0 off=0x1EC8E00) v0=(125.3,333.7 a=0.00) v1=(590.6,333.7 a=0.00) v2=(125.3,415.3 a=0.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(127.5,346.5 a=1.00) v1=(135.5,346.5 a=1.00) v2=(127.5,368.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(137.5,352.5 a=1.00) v1=(142.5,352.5 a=1.00) v2=(137.5,368.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(143.5,352.5 a=1.00) v1=(151.5,352.5 a=1.00) v2=(143.5,368.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(152.5,352.5 a=1.00) v1=(157.5,352.5 a=1.00) v2=(152.5,368.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(163.5,346.5 a=1.00) v1=(171.5,346.5 a=1.00) v2=(163.5,368.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(173.5,346.5 a=1.00) v1=(175.5,346.5 a=1.00) v2=(173.5,368.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(177.5,352.5 a=1.00) v1=(184.5,352.5 a=1.00) v2=(177.5,368.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(186.5,346.5 a=1.00) v1=(194.5,346.5 a=1.00) v2=(186.5,368.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(197.5,346.5 a=1.00) v1=(208.5,346.5 a=1.00) v2=(197.5,368.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(208.5,346.5 a=1.00) v1=(210.5,346.5 a=1.00) v2=(208.5,368.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(211.5,346.5 a=1.00) v1=(219.5,346.5 a=1.00) v2=(211.5,368.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(220.5,352.5 a=1.00) v1=(228.5,352.5 a=1.00) v2=(220.5,368.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(228.5,352.5 a=1.00) v1=(236.5,352.5 a=1.00) v2=(228.5,368.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(237.5,364.5 a=1.00) v1=(239.5,364.5 a=1.00) v2=(237.5,368.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(245.5,346.5 a=1.00) v1=(253.5,346.5 a=1.00) v2=(245.5,368.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(253.5,352.5 a=1.00) v1=(261.5,352.5 a=1.00) v2=(253.5,368.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(262.5,352.5 a=1.00) v1=(270.5,352.5 a=1.00) v2=(262.5,374.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(269.5,352.5 a=1.00) v1=(278.5,352.5 a=1.00) v2=(269.5,374.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(278.5,352.5 a=1.00) v1=(282.5,352.5 a=1.00) v2=(278.5,368.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(283.5,346.5 a=1.00) v1=(285.5,346.5 a=1.00) v2=(283.5,368.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(286.5,350.5 a=1.00) v1=(294.5,350.5 a=1.00) v2=(286.5,374.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(295.5,346.5 a=1.00) v1=(302.5,346.5 a=1.00) v2=(295.5,368.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(303.5,348.5 a=1.00) v1=(307.5,348.5 a=1.00) v2=(303.5,368.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(313.5,346.5 a=1.00) v1=(324.5,346.5 a=1.00) v2=(313.5,368.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(329.5,346.5 a=1.00) v1=(336.5,346.5 a=1.00) v2=(329.5,368.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(338.5,346.5 a=1.00) v1=(346.5,346.5 a=1.00) v2=(338.5,368.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(347.5,346.5 a=1.00) v1=(355.5,346.5 a=1.00) v2=(347.5,368.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(356.5,346.5 a=1.00) v1=(363.5,346.5 a=1.00) v2=(356.5,368.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(364.5,360.5 a=1.00) v1=(368.5,360.5 a=1.00) v2=(364.5,362.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(369.5,346.5 a=1.00) v1=(376.5,346.5 a=1.00) v2=(369.5,368.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(378.5,346.5 a=1.00) v1=(385.5,346.5 a=1.00) v2=(378.5,368.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(387.5,346.5 a=1.00) v1=(394.5,346.5 a=1.00) v2=(387.5,368.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(395.5,346.5 a=1.00) v1=(403.5,346.5 a=1.00) v2=(395.5,368.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(409.5,346.5 a=1.00) v1=(417.5,346.5 a=1.00) v2=(409.5,368.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(416.5,352.5 a=1.00) v1=(425.5,352.5 a=1.00) v2=(416.5,374.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(429.5,346.5 a=1.00) v1=(437.5,346.5 a=1.00) v2=(429.5,368.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(437.5,346.5 a=1.00) v1=(449.5,346.5 a=1.00) v2=(437.5,368.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(449.5,346.5 a=1.00) v1=(457.5,346.5 a=1.00) v2=(449.5,368.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(462.5,346.5 a=1.00) v1=(471.5,346.5 a=1.00) v2=(462.5,368.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(472.5,352.5 a=1.00) v1=(481.5,352.5 a=1.00) v2=(472.5,368.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(482.5,352.5 a=1.00) v1=(494.5,352.5 a=1.00) v2=(482.5,368.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(495.5,352.5 a=1.00) v1=(503.5,352.5 a=1.00) v2=(495.5,368.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(507.5,346.5 a=1.00) v1=(515.5,346.5 a=1.00) v2=(507.5,368.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(515.5,352.5 a=1.00) v1=(523.5,352.5 a=1.00) v2=(515.5,368.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(523.5,352.5 a=1.00) v1=(531.5,352.5 a=1.00) v2=(523.5,368.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(532.5,346.5 a=1.00) v1=(534.5,346.5 a=1.00) v2=(532.5,368.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(536.5,352.5 a=1.00) v1=(541.5,352.5 a=1.00) v2=(536.5,368.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(543.5,364.5 a=1.00) v1=(545.5,364.5 a=1.00) v2=(543.5,372.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(551.5,346.5 a=1.00) v1=(553.5,346.5 a=1.00) v2=(551.5,368.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(555.5,352.5 a=1.00) v1=(562.5,352.5 a=1.00) v2=(555.5,368.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(563.5,352.5 a=1.00) v1=(571.5,352.5 a=1.00) v2=(563.5,368.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(571.5,364.5 a=1.00) v1=(573.5,364.5 a=1.00) v2=(571.5,368.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x2034680) v0=(63.9,313.5 a=0.72) v1=(111.9,313.5 a=0.72) v2=(63.9,409.5 a=0.72)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x0 tex0=(ctl=0x0 off=0x2034680) v0=(124.7,237.7 a=0.00) v1=(588.7,237.7 a=0.00) v2=(124.7,324.1 a=0.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(127.5,250.5 a=1.00) v1=(135.5,250.5 a=1.00) v2=(127.5,272.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(136.5,256.5 a=1.00) v1=(144.5,256.5 a=1.00) v2=(136.5,272.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(145.5,250.5 a=1.00) v1=(147.5,250.5 a=1.00) v2=(145.5,272.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(149.5,250.5 a=1.00) v1=(157.5,250.5 a=1.00) v2=(149.5,272.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(156.5,256.5 a=1.00) v1=(165.5,256.5 a=1.00) v2=(156.5,278.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(168.5,256.5 a=1.00) v1=(177.5,256.5 a=1.00) v2=(168.5,272.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(178.5,256.5 a=1.00) v1=(185.5,256.5 a=1.00) v2=(178.5,272.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(186.5,250.5 a=1.00) v1=(194.5,250.5 a=1.00) v2=(186.5,272.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(199.5,252.5 a=1.00) v1=(203.5,252.5 a=1.00) v2=(199.5,272.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(205.5,250.5 a=1.00) v1=(212.5,250.5 a=1.00) v2=(205.5,272.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(213.5,256.5 a=1.00) v1=(221.5,256.5 a=1.00) v2=(213.5,272.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(225.5,250.5 a=1.00) v1=(233.5,250.5 a=1.00) v2=(225.5,272.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(234.5,256.5 a=1.00) v1=(242.5,256.5 a=1.00) v2=(234.5,272.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(243.5,256.5 a=1.00) v1=(250.5,256.5 a=1.00) v2=(243.5,272.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(252.5,250.5 a=1.00) v1=(260.5,250.5 a=1.00) v2=(252.5,272.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(261.5,250.5 a=1.00) v1=(263.5,250.5 a=1.00) v2=(261.5,272.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(264.5,256.5 a=1.00) v1=(272.5,256.5 a=1.00) v2=(264.5,272.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(272.5,264.5 a=1.00) v1=(276.5,264.5 a=1.00) v2=(272.5,266.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(277.5,250.5 a=1.00) v1=(285.5,250.5 a=1.00) v2=(277.5,272.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(291.5,256.5 a=1.00) v1=(296.5,256.5 a=1.00) v2=(291.5,272.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(296.5,256.5 a=1.00) v1=(305.5,256.5 a=1.00) v2=(296.5,278.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(305.5,256.5 a=1.00) v1=(317.5,256.5 a=1.00) v2=(305.5,272.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(319.5,250.5 a=1.00) v1=(327.5,250.5 a=1.00) v2=(319.5,272.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(327.5,256.5 a=1.00) v1=(335.5,256.5 a=1.00) v2=(327.5,272.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(336.5,250.5 a=1.00) v1=(338.5,250.5 a=1.00) v2=(336.5,272.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(343.5,256.5 a=1.00) v1=(352.5,256.5 a=1.00) v2=(343.5,272.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(353.5,256.5 a=1.00) v1=(357.5,256.5 a=1.00) v2=(353.5,272.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(357.5,256.5 a=1.00) v1=(365.5,256.5 a=1.00) v2=(357.5,272.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(370.5,256.5 a=1.00) v1=(374.5,256.5 a=1.00) v2=(370.5,272.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(374.5,256.5 a=1.00) v1=(382.5,256.5 a=1.00) v2=(374.5,272.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(382.5,254.5 a=1.00) v1=(390.5,254.5 a=1.00) v2=(382.5,278.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(391.5,250.5 a=1.00) v1=(393.5,250.5 a=1.00) v2=(391.5,272.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(395.5,256.5 a=1.00) v1=(400.5,256.5 a=1.00) v2=(395.5,272.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(401.5,252.5 a=1.00) v1=(405.5,252.5 a=1.00) v2=(401.5,272.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(406.5,256.5 a=1.00) v1=(414.5,256.5 a=1.00) v2=(406.5,272.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(415.5,256.5 a=1.00) v1=(419.5,256.5 a=1.00) v2=(415.5,272.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(419.5,256.5 a=1.00) v1=(427.5,256.5 a=1.00) v2=(419.5,272.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(427.5,250.5 a=1.00) v1=(435.5,250.5 a=1.00) v2=(427.5,272.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(440.5,252.5 a=1.00) v1=(444.5,252.5 a=1.00) v2=(440.5,272.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(446.5,256.5 a=1.00) v1=(450.5,256.5 a=1.00) v2=(446.5,272.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(450.5,256.5 a=1.00) v1=(459.5,256.5 a=1.00) v2=(450.5,272.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(459.5,250.5 a=1.00) v1=(467.5,250.5 a=1.00) v2=(459.5,272.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(468.5,256.5 a=1.00) v1=(476.5,256.5 a=1.00) v2=(468.5,272.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(477.5,256.5 a=1.00) v1=(489.5,256.5 a=1.00) v2=(477.5,272.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(490.5,256.5 a=1.00) v1=(499.5,256.5 a=1.00) v2=(490.5,272.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(500.5,256.5 a=1.00) v1=(504.5,256.5 a=1.00) v2=(500.5,272.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(505.5,250.5 a=1.00) v1=(513.5,250.5 a=1.00) v2=(505.5,272.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(514.5,256.5 a=1.00) v1=(519.5,256.5 a=1.00) v2=(514.5,272.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(524.5,256.5 a=1.00) v1=(532.5,256.5 a=1.00) v2=(524.5,272.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(532.5,250.5 a=1.00) v1=(537.5,250.5 a=1.00) v2=(532.5,272.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(542.5,250.5 a=1.00) v1=(550.5,250.5 a=1.00) v2=(542.5,272.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(551.5,256.5 a=1.00) v1=(559.5,256.5 a=1.00) v2=(551.5,272.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(560.5,250.5 a=1.00) v1=(562.5,250.5 a=1.00) v2=(560.5,272.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(564.5,250.5 a=1.00) v1=(572.5,250.5 a=1.00) v2=(564.5,272.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(571.5,256.5 a=1.00) v1=(580.5,256.5 a=1.00) v2=(571.5,278.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(127.5,286.5 a=1.00) v1=(134.5,286.5 a=1.00) v2=(127.5,308.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(134.5,292.5 a=1.00) v1=(143.5,292.5 a=1.00) v2=(134.5,308.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(144.5,286.5 a=1.00) v1=(152.5,286.5 a=1.00) v2=(144.5,308.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(152.5,292.5 a=1.00) v1=(160.5,292.5 a=1.00) v2=(152.5,308.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(161.5,292.5 a=1.00) v1=(165.5,292.5 a=1.00) v2=(161.5,308.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(165.5,292.5 a=1.00) v1=(174.5,292.5 a=1.00) v2=(165.5,308.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(174.5,288.5 a=1.00) v1=(178.5,288.5 a=1.00) v2=(174.5,308.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(179.5,292.5 a=1.00) v1=(187.5,292.5 a=1.00) v2=(179.5,308.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(188.5,292.5 a=1.00) v1=(192.5,292.5 a=1.00) v2=(188.5,308.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(193.5,286.5 a=1.00) v1=(195.5,286.5 a=1.00) v2=(193.5,308.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(196.5,292.5 a=1.00) v1=(204.5,292.5 a=1.00) v2=(196.5,308.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(205.5,292.5 a=1.00) v1=(210.5,292.5 a=1.00) v2=(205.5,308.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(212.5,304.5 a=1.00) v1=(214.5,304.5 a=1.00) v2=(212.5,308.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x2038A80) v0=(55.6,239.6 a=0.72) v1=(119.6,239.6 a=0.72) v2=(55.6,303.9 a=0.72)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x0 tex0=(ctl=0x0 off=0x2038A80) v0=(50.5,408.5 a=0.00) v1=(590.6,408.5 a=0.00) v2=(50.5,486.3 a=0.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(67.5,422.5 a=1.00) v1=(75.5,422.5 a=1.00) v2=(67.5,444.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(76.5,428.5 a=1.00) v1=(84.5,428.5 a=1.00) v2=(76.5,444.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(83.5,428.5 a=1.00) v1=(92.5,428.5 a=1.00) v2=(83.5,444.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(91.5,428.5 a=1.00) v1=(99.5,428.5 a=1.00) v2=(91.5,444.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(100.5,422.5 a=1.00) v1=(102.5,422.5 a=1.00) v2=(100.5,444.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(103.5,428.5 a=1.00) v1=(111.5,428.5 a=1.00) v2=(103.5,444.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(112.5,428.5 a=1.00) v1=(120.5,428.5 a=1.00) v2=(112.5,450.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(120.5,428.5 a=1.00) v1=(128.5,428.5 a=1.00) v2=(120.5,444.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(128.5,422.5 a=1.00) v1=(136.5,422.5 a=1.00) v2=(128.5,444.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(142.5,422.5 a=1.00) v1=(150.5,422.5 a=1.00) v2=(142.5,444.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(149.5,428.5 a=1.00) v1=(158.5,428.5 a=1.00) v2=(149.5,450.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(161.5,422.5 a=1.00) v1=(166.5,422.5 a=1.00) v2=(161.5,444.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(168.5,428.5 a=1.00) v1=(175.5,428.5 a=1.00) v2=(168.5,444.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(177.5,422.5 a=1.00) v1=(179.5,422.5 a=1.00) v2=(177.5,444.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(180.5,428.5 a=1.00) v1=(188.5,428.5 a=1.00) v2=(180.5,444.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(187.5,428.5 a=1.00) v1=(195.5,428.5 a=1.00) v2=(187.5,444.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(199.5,422.5 a=1.00) v1=(208.5,422.5 a=1.00) v2=(199.5,444.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(209.5,428.5 a=1.00) v1=(218.5,428.5 a=1.00) v2=(209.5,444.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(219.5,428.5 a=1.00) v1=(231.5,428.5 a=1.00) v2=(219.5,444.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(232.5,428.5 a=1.00) v1=(240.5,428.5 a=1.00) v2=(232.5,444.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(241.5,428.5 a=1.00) v1=(246.5,428.5 a=1.00) v2=(241.5,444.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(252.5,422.5 a=1.00) v1=(259.5,422.5 a=1.00) v2=(252.5,444.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(259.5,424.5 a=1.00) v1=(263.5,424.5 a=1.00) v2=(259.5,444.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(264.5,422.5 a=1.00) v1=(272.5,422.5 a=1.00) v2=(264.5,444.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(274.5,440.5 a=1.00) v1=(276.5,440.5 a=1.00) v2=(274.5,444.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(277.5,422.5 a=1.00) v1=(282.5,422.5 a=1.00) v2=(277.5,444.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(284.5,428.5 a=1.00) v1=(291.5,428.5 a=1.00) v2=(284.5,444.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(293.5,422.5 a=1.00) v1=(295.5,422.5 a=1.00) v2=(293.5,444.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(296.5,428.5 a=1.00) v1=(304.5,428.5 a=1.00) v2=(296.5,444.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(303.5,428.5 a=1.00) v1=(311.5,428.5 a=1.00) v2=(303.5,444.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(315.5,422.5 a=1.00) v1=(324.5,422.5 a=1.00) v2=(315.5,444.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(325.5,428.5 a=1.00) v1=(334.5,428.5 a=1.00) v2=(325.5,444.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(335.5,428.5 a=1.00) v1=(347.5,428.5 a=1.00) v2=(335.5,444.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(348.5,428.5 a=1.00) v1=(356.5,428.5 a=1.00) v2=(348.5,444.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(357.5,428.5 a=1.00) v1=(362.5,428.5 a=1.00) v2=(357.5,444.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(367.5,428.5 a=1.00) v1=(376.5,428.5 a=1.00) v2=(367.5,444.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(377.5,428.5 a=1.00) v1=(384.5,428.5 a=1.00) v2=(377.5,444.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(385.5,422.5 a=1.00) v1=(393.5,422.5 a=1.00) v2=(385.5,444.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(399.5,422.5 a=1.00) v1=(401.5,422.5 a=1.00) v2=(399.5,444.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(402.5,424.5 a=1.00) v1=(406.5,424.5 a=1.00) v2=(402.5,444.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(408.5,428.5 a=1.00) v1=(413.5,428.5 a=1.00) v2=(408.5,444.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(419.5,422.5 a=1.00) v1=(421.5,422.5 a=1.00) v2=(419.5,444.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(422.5,428.5 a=1.00) v1=(430.5,428.5 a=1.00) v2=(422.5,444.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(430.5,426.5 a=1.00) v1=(438.5,426.5 a=1.00) v2=(430.5,450.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(438.5,428.5 a=1.00) v1=(446.5,428.5 a=1.00) v2=(438.5,444.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(450.5,428.5 a=1.00) v1=(459.5,428.5 a=1.00) v2=(450.5,444.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(460.5,428.5 a=1.00) v1=(464.5,428.5 a=1.00) v2=(460.5,444.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(464.5,428.5 a=1.00) v1=(472.5,428.5 a=1.00) v2=(464.5,444.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(476.5,424.5 a=1.00) v1=(480.5,424.5 a=1.00) v2=(476.5,444.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(482.5,428.5 a=1.00) v1=(486.5,428.5 a=1.00) v2=(482.5,444.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(486.5,428.5 a=1.00) v1=(495.5,428.5 a=1.00) v2=(486.5,444.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(495.5,422.5 a=1.00) v1=(503.5,422.5 a=1.00) v2=(495.5,444.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(504.5,428.5 a=1.00) v1=(512.5,428.5 a=1.00) v2=(504.5,444.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(513.5,428.5 a=1.00) v1=(525.5,428.5 a=1.00) v2=(513.5,444.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(526.5,428.5 a=1.00) v1=(535.5,428.5 a=1.00) v2=(526.5,444.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(536.5,428.5 a=1.00) v1=(540.5,428.5 a=1.00) v2=(536.5,444.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(541.5,422.5 a=1.00) v1=(549.5,422.5 a=1.00) v2=(541.5,444.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(550.5,428.5 a=1.00) v1=(555.5,428.5 a=1.00) v2=(550.5,444.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(560.5,428.5 a=1.00) v1=(568.5,428.5 a=1.00) v2=(560.5,444.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(568.5,422.5 a=1.00) v1=(573.5,422.5 a=1.00) v2=(568.5,444.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(195.5,458.5 a=1.00) v1=(200.5,458.5 a=1.00) v2=(195.5,480.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(202.5,464.5 a=1.00) v1=(209.5,464.5 a=1.00) v2=(202.5,480.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(211.5,458.5 a=1.00) v1=(213.5,458.5 a=1.00) v2=(211.5,480.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(214.5,464.5 a=1.00) v1=(222.5,464.5 a=1.00) v2=(214.5,480.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(221.5,464.5 a=1.00) v1=(229.5,464.5 a=1.00) v2=(221.5,480.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(233.5,458.5 a=1.00) v1=(242.5,458.5 a=1.00) v2=(233.5,480.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(243.5,464.5 a=1.00) v1=(252.5,464.5 a=1.00) v2=(243.5,480.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(253.5,464.5 a=1.00) v1=(265.5,464.5 a=1.00) v2=(253.5,480.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(266.5,464.5 a=1.00) v1=(274.5,464.5 a=1.00) v2=(266.5,480.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(275.5,464.5 a=1.00) v1=(280.5,464.5 a=1.00) v2=(275.5,480.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(286.5,458.5 a=1.00) v1=(293.5,458.5 a=1.00) v2=(286.5,480.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(293.5,460.5 a=1.00) v1=(297.5,460.5 a=1.00) v2=(293.5,480.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(298.5,458.5 a=1.00) v1=(306.5,458.5 a=1.00) v2=(298.5,480.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(308.5,476.5 a=1.00) v1=(310.5,476.5 a=1.00) v2=(308.5,480.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(314.5,458.5 a=1.00) v1=(326.5,458.5 a=1.00) v2=(314.5,480.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(326.5,458.5 a=1.00) v1=(328.5,458.5 a=1.00) v2=(326.5,480.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(330.5,458.5 a=1.00) v1=(332.5,458.5 a=1.00) v2=(330.5,480.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(338.5,464.5 a=1.00) v1=(342.5,464.5 a=1.00) v2=(338.5,480.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(343.5,458.5 a=1.00) v1=(345.5,458.5 a=1.00) v2=(343.5,480.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(346.5,462.5 a=1.00) v1=(354.5,462.5 a=1.00) v2=(346.5,486.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(355.5,458.5 a=1.00) v1=(362.5,458.5 a=1.00) v2=(355.5,480.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(363.5,460.5 a=1.00) v1=(367.5,460.5 a=1.00) v2=(363.5,480.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(369.5,464.5 a=1.00) v1=(374.5,464.5 a=1.00) v2=(369.5,480.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(380.5,464.5 a=1.00) v1=(384.5,464.5 a=1.00) v2=(380.5,480.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(384.5,464.5 a=1.00) v1=(392.5,464.5 a=1.00) v2=(384.5,480.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(393.5,464.5 a=1.00) v1=(398.5,464.5 a=1.00) v2=(393.5,480.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(399.5,464.5 a=1.00) v1=(407.5,464.5 a=1.00) v2=(399.5,480.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(408.5,464.5 a=1.00) v1=(412.5,464.5 a=1.00) v2=(408.5,480.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(411.5,464.5 a=1.00) v1=(420.5,464.5 a=1.00) v2=(411.5,480.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(419.5,464.5 a=1.00) v1=(427.5,464.5 a=1.00) v2=(419.5,480.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(427.5,458.5 a=1.00) v1=(435.5,458.5 a=1.00) v2=(427.5,480.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(437.5,476.5 a=1.00) v1=(439.5,476.5 a=1.00) v2=(437.5,480.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x2030280) v0=(50.5,76.4 a=0.72) v1=(178.5,76.4 a=0.72) v2=(50.5,140.7 a=0.72)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x0 tex0=(ctl=0x0 off=0x2030280) v0=(50.5,485.3 a=0.00) v1=(590.6,485.3 a=0.00) v2=(50.5,596.7 a=0.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(48.5,498.5 a=1.00) v1=(53.5,498.5 a=1.00) v2=(48.5,520.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(55.5,504.5 a=1.00) v1=(62.5,504.5 a=1.00) v2=(55.5,520.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(64.5,498.5 a=1.00) v1=(66.5,498.5 a=1.00) v2=(64.5,520.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(67.5,504.5 a=1.00) v1=(75.5,504.5 a=1.00) v2=(67.5,520.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(74.5,504.5 a=1.00) v1=(82.5,504.5 a=1.00) v2=(74.5,520.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(82.5,498.5 a=1.00) v1=(90.5,498.5 a=1.00) v2=(82.5,520.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(95.5,504.5 a=1.00) v1=(104.5,504.5 a=1.00) v2=(95.5,520.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(105.5,504.5 a=1.00) v1=(112.5,504.5 a=1.00) v2=(105.5,520.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(113.5,498.5 a=1.00) v1=(121.5,498.5 a=1.00) v2=(113.5,520.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(127.5,498.5 a=1.00) v1=(129.5,498.5 a=1.00) v2=(127.5,520.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(130.5,500.5 a=1.00) v1=(134.5,500.5 a=1.00) v2=(130.5,520.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(136.5,504.5 a=1.00) v1=(141.5,504.5 a=1.00) v2=(136.5,520.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(147.5,504.5 a=1.00) v1=(151.5,504.5 a=1.00) v2=(147.5,520.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(151.5,504.5 a=1.00) v1=(159.5,504.5 a=1.00) v2=(151.5,520.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(160.5,504.5 a=1.00) v1=(165.5,504.5 a=1.00) v2=(160.5,520.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(167.5,504.5 a=1.00) v1=(175.5,504.5 a=1.00) v2=(167.5,526.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(175.5,504.5 a=1.00) v1=(183.5,504.5 a=1.00) v2=(175.5,520.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(183.5,504.5 a=1.00) v1=(191.5,504.5 a=1.00) v2=(183.5,520.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(190.5,500.5 a=1.00) v1=(194.5,500.5 a=1.00) v2=(190.5,520.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(196.5,498.5 a=1.00) v1=(198.5,498.5 a=1.00) v2=(196.5,520.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(198.5,504.5 a=1.00) v1=(207.5,504.5 a=1.00) v2=(198.5,520.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(206.5,504.5 a=1.00) v1=(214.5,504.5 a=1.00) v2=(206.5,520.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(219.5,498.5 a=1.00) v1=(221.5,498.5 a=1.00) v2=(219.5,520.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(222.5,504.5 a=1.00) v1=(230.5,504.5 a=1.00) v2=(222.5,520.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(230.5,502.5 a=1.00) v1=(238.5,502.5 a=1.00) v2=(230.5,526.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(238.5,504.5 a=1.00) v1=(246.5,504.5 a=1.00) v2=(238.5,520.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(247.5,504.5 a=1.00) v1=(252.5,504.5 a=1.00) v2=(247.5,520.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(257.5,504.5 a=1.00) v1=(266.5,504.5 a=1.00) v2=(257.5,520.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(267.5,504.5 a=1.00) v1=(274.5,504.5 a=1.00) v2=(267.5,520.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(275.5,498.5 a=1.00) v1=(283.5,498.5 a=1.00) v2=(275.5,520.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(288.5,498.5 a=1.00) v1=(296.5,498.5 a=1.00) v2=(288.5,520.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(297.5,498.5 a=1.00) v1=(305.5,498.5 a=1.00) v2=(297.5,520.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(307.5,498.5 a=1.00) v1=(315.5,498.5 a=1.00) v2=(307.5,524.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(320.5,504.5 a=1.00) v1=(329.5,504.5 a=1.00) v2=(320.5,520.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(330.5,504.5 a=1.00) v1=(337.5,504.5 a=1.00) v2=(330.5,520.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(338.5,498.5 a=1.00) v1=(346.5,498.5 a=1.00) v2=(338.5,520.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(352.5,498.5 a=1.00) v1=(354.5,498.5 a=1.00) v2=(352.5,520.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(355.5,500.5 a=1.00) v1=(359.5,500.5 a=1.00) v2=(355.5,520.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(361.5,504.5 a=1.00) v1=(366.5,504.5 a=1.00) v2=(361.5,520.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(372.5,504.5 a=1.00) v1=(376.5,504.5 a=1.00) v2=(372.5,520.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(376.5,504.5 a=1.00) v1=(384.5,504.5 a=1.00) v2=(376.5,520.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(385.5,504.5 a=1.00) v1=(390.5,504.5 a=1.00) v2=(385.5,520.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(392.5,504.5 a=1.00) v1=(400.5,504.5 a=1.00) v2=(392.5,526.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(400.5,504.5 a=1.00) v1=(408.5,504.5 a=1.00) v2=(400.5,520.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(408.5,504.5 a=1.00) v1=(416.5,504.5 a=1.00) v2=(408.5,520.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(415.5,500.5 a=1.00) v1=(419.5,500.5 a=1.00) v2=(415.5,520.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(421.5,498.5 a=1.00) v1=(423.5,498.5 a=1.00) v2=(421.5,520.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(423.5,504.5 a=1.00) v1=(432.5,504.5 a=1.00) v2=(423.5,520.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(431.5,504.5 a=1.00) v1=(439.5,504.5 a=1.00) v2=(431.5,520.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(444.5,498.5 a=1.00) v1=(446.5,498.5 a=1.00) v2=(444.5,520.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(447.5,504.5 a=1.00) v1=(455.5,504.5 a=1.00) v2=(447.5,520.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(455.5,502.5 a=1.00) v1=(463.5,502.5 a=1.00) v2=(455.5,526.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(463.5,504.5 a=1.00) v1=(471.5,504.5 a=1.00) v2=(463.5,520.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(472.5,504.5 a=1.00) v1=(477.5,504.5 a=1.00) v2=(472.5,520.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(482.5,504.5 a=1.00) v1=(491.5,504.5 a=1.00) v2=(482.5,520.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(492.5,504.5 a=1.00) v1=(496.5,504.5 a=1.00) v2=(492.5,520.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(496.5,504.5 a=1.00) v1=(504.5,504.5 a=1.00) v2=(496.5,520.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(508.5,500.5 a=1.00) v1=(512.5,500.5 a=1.00) v2=(508.5,520.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(514.5,504.5 a=1.00) v1=(518.5,504.5 a=1.00) v2=(514.5,520.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(518.5,504.5 a=1.00) v1=(527.5,504.5 a=1.00) v2=(518.5,520.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(527.5,498.5 a=1.00) v1=(535.5,498.5 a=1.00) v2=(527.5,520.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(536.5,504.5 a=1.00) v1=(544.5,504.5 a=1.00) v2=(536.5,520.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(545.5,504.5 a=1.00) v1=(557.5,504.5 a=1.00) v2=(545.5,520.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(558.5,504.5 a=1.00) v1=(567.5,504.5 a=1.00) v2=(558.5,520.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(568.5,504.5 a=1.00) v1=(572.5,504.5 a=1.00) v2=(568.5,520.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(573.5,498.5 a=1.00) v1=(581.5,498.5 a=1.00) v2=(573.5,520.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(582.5,504.5 a=1.00) v1=(587.5,504.5 a=1.00) v2=(582.5,520.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(83.5,540.5 a=1.00) v1=(92.5,540.5 a=1.00) v2=(83.5,556.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(93.5,540.5 a=1.00) v1=(100.5,540.5 a=1.00) v2=(93.5,556.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(101.5,534.5 a=1.00) v1=(109.5,534.5 a=1.00) v2=(101.5,556.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(108.5,534.5 a=1.00) v1=(117.5,534.5 a=1.00) v2=(108.5,562.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(118.5,540.5 a=1.00) v1=(126.5,540.5 a=1.00) v2=(118.5,556.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(127.5,540.5 a=1.00) v1=(131.5,540.5 a=1.00) v2=(127.5,556.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(136.5,540.5 a=1.00) v1=(140.5,540.5 a=1.00) v2=(136.5,556.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(140.5,540.5 a=1.00) v1=(148.5,540.5 a=1.00) v2=(140.5,556.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(148.5,538.5 a=1.00) v1=(156.5,538.5 a=1.00) v2=(148.5,562.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(157.5,534.5 a=1.00) v1=(159.5,534.5 a=1.00) v2=(157.5,556.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(161.5,540.5 a=1.00) v1=(166.5,540.5 a=1.00) v2=(161.5,556.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(167.5,536.5 a=1.00) v1=(171.5,536.5 a=1.00) v2=(167.5,556.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(172.5,540.5 a=1.00) v1=(180.5,540.5 a=1.00) v2=(172.5,556.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(181.5,540.5 a=1.00) v1=(185.5,540.5 a=1.00) v2=(181.5,556.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(185.5,540.5 a=1.00) v1=(193.5,540.5 a=1.00) v2=(185.5,556.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(193.5,534.5 a=1.00) v1=(201.5,534.5 a=1.00) v2=(193.5,556.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(206.5,536.5 a=1.00) v1=(210.5,536.5 a=1.00) v2=(206.5,556.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(212.5,540.5 a=1.00) v1=(216.5,540.5 a=1.00) v2=(212.5,556.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(216.5,540.5 a=1.00) v1=(225.5,540.5 a=1.00) v2=(216.5,556.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(225.5,534.5 a=1.00) v1=(233.5,534.5 a=1.00) v2=(225.5,556.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(234.5,540.5 a=1.00) v1=(242.5,540.5 a=1.00) v2=(234.5,556.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(243.5,540.5 a=1.00) v1=(255.5,540.5 a=1.00) v2=(243.5,556.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(256.5,540.5 a=1.00) v1=(265.5,540.5 a=1.00) v2=(256.5,556.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(266.5,540.5 a=1.00) v1=(270.5,540.5 a=1.00) v2=(266.5,556.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(271.5,534.5 a=1.00) v1=(279.5,534.5 a=1.00) v2=(271.5,556.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(280.5,540.5 a=1.00) v1=(285.5,540.5 a=1.00) v2=(280.5,556.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(290.5,540.5 a=1.00) v1=(298.5,540.5 a=1.00) v2=(290.5,556.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(298.5,534.5 a=1.00) v1=(303.5,534.5 a=1.00) v2=(298.5,556.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(307.5,534.5 a=1.00) v1=(315.5,534.5 a=1.00) v2=(307.5,556.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(316.5,534.5 a=1.00) v1=(324.5,534.5 a=1.00) v2=(316.5,556.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(326.5,534.5 a=1.00) v1=(334.5,534.5 a=1.00) v2=(326.5,560.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(340.5,534.5 a=1.00) v1=(342.5,534.5 a=1.00) v2=(340.5,556.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(344.5,540.5 a=1.00) v1=(351.5,540.5 a=1.00) v2=(344.5,556.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(352.5,540.5 a=1.00) v1=(360.5,540.5 a=1.00) v2=(352.5,556.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(360.5,552.5 a=1.00) v1=(362.5,552.5 a=1.00) v2=(360.5,556.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(370.5,534.5 a=1.00) v1=(382.5,534.5 a=1.00) v2=(370.5,556.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(382.5,534.5 a=1.00) v1=(384.5,534.5 a=1.00) v2=(382.5,556.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(386.5,534.5 a=1.00) v1=(388.5,534.5 a=1.00) v2=(386.5,556.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(394.5,540.5 a=1.00) v1=(398.5,540.5 a=1.00) v2=(394.5,556.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(399.5,534.5 a=1.00) v1=(401.5,534.5 a=1.00) v2=(399.5,556.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(402.5,538.5 a=1.00) v1=(410.5,538.5 a=1.00) v2=(402.5,562.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(411.5,534.5 a=1.00) v1=(418.5,534.5 a=1.00) v2=(411.5,556.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(419.5,536.5 a=1.00) v1=(423.5,536.5 a=1.00) v2=(419.5,556.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(425.5,540.5 a=1.00) v1=(430.5,540.5 a=1.00) v2=(425.5,556.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(436.5,540.5 a=1.00) v1=(440.5,540.5 a=1.00) v2=(436.5,556.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(440.5,540.5 a=1.00) v1=(448.5,540.5 a=1.00) v2=(440.5,556.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(449.5,540.5 a=1.00) v1=(454.5,540.5 a=1.00) v2=(449.5,556.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(455.5,540.5 a=1.00) v1=(463.5,540.5 a=1.00) v2=(455.5,556.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(464.5,540.5 a=1.00) v1=(468.5,540.5 a=1.00) v2=(464.5,556.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(467.5,540.5 a=1.00) v1=(476.5,540.5 a=1.00) v2=(467.5,556.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(475.5,540.5 a=1.00) v1=(483.5,540.5 a=1.00) v2=(475.5,556.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(483.5,534.5 a=1.00) v1=(491.5,534.5 a=1.00) v2=(483.5,556.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(493.5,552.5 a=1.00) v1=(495.5,552.5 a=1.00) v2=(493.5,556.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(499.5,534.5 a=1.00) v1=(511.5,534.5 a=1.00) v2=(499.5,556.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(511.5,534.5 a=1.00) v1=(513.5,534.5 a=1.00) v2=(511.5,556.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(515.5,534.5 a=1.00) v1=(517.5,534.5 a=1.00) v2=(515.5,556.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(522.5,540.5 a=1.00) v1=(530.5,540.5 a=1.00) v2=(522.5,556.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(530.5,536.5 a=1.00) v1=(534.5,536.5 a=1.00) v2=(530.5,556.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(536.5,534.5 a=1.00) v1=(543.5,534.5 a=1.00) v2=(536.5,556.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(544.5,540.5 a=1.00) v1=(552.5,540.5 a=1.00) v2=(544.5,556.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(553.5,540.5 a=1.00) v1=(557.5,540.5 a=1.00) v2=(553.5,556.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(73.5,572.5 a=1.00) v1=(77.5,572.5 a=1.00) v2=(73.5,592.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(79.5,576.5 a=1.00) v1=(83.5,576.5 a=1.00) v2=(79.5,592.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(83.5,576.5 a=1.00) v1=(92.5,576.5 a=1.00) v2=(83.5,592.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(92.5,570.5 a=1.00) v1=(100.5,570.5 a=1.00) v2=(92.5,592.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(101.5,576.5 a=1.00) v1=(109.5,576.5 a=1.00) v2=(101.5,592.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(110.5,576.5 a=1.00) v1=(122.5,576.5 a=1.00) v2=(110.5,592.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(123.5,576.5 a=1.00) v1=(132.5,576.5 a=1.00) v2=(123.5,592.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(133.5,576.5 a=1.00) v1=(137.5,576.5 a=1.00) v2=(133.5,592.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(138.5,570.5 a=1.00) v1=(146.5,570.5 a=1.00) v2=(138.5,592.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(147.5,576.5 a=1.00) v1=(152.5,576.5 a=1.00) v2=(147.5,592.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(154.5,588.5 a=1.00) v1=(156.5,588.5 a=1.00) v2=(154.5,596.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(162.5,570.5 a=1.00) v1=(164.5,570.5 a=1.00) v2=(162.5,592.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(165.5,576.5 a=1.00) v1=(173.5,576.5 a=1.00) v2=(165.5,592.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(173.5,574.5 a=1.00) v1=(181.5,574.5 a=1.00) v2=(173.5,598.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(181.5,576.5 a=1.00) v1=(189.5,576.5 a=1.00) v2=(181.5,592.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(190.5,576.5 a=1.00) v1=(195.5,576.5 a=1.00) v2=(190.5,592.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(200.5,576.5 a=1.00) v1=(209.5,576.5 a=1.00) v2=(200.5,592.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(210.5,576.5 a=1.00) v1=(217.5,576.5 a=1.00) v2=(210.5,592.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(218.5,570.5 a=1.00) v1=(226.5,570.5 a=1.00) v2=(218.5,592.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(231.5,576.5 a=1.00) v1=(239.5,576.5 a=1.00) v2=(231.5,592.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(238.5,576.5 a=1.00) v1=(246.5,576.5 a=1.00) v2=(238.5,592.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(247.5,576.5 a=1.00) v1=(255.5,576.5 a=1.00) v2=(247.5,598.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(254.5,576.5 a=1.00) v1=(263.5,576.5 a=1.00) v2=(254.5,598.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(263.5,576.5 a=1.00) v1=(267.5,576.5 a=1.00) v2=(263.5,592.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(268.5,570.5 a=1.00) v1=(270.5,570.5 a=1.00) v2=(268.5,592.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(271.5,574.5 a=1.00) v1=(279.5,574.5 a=1.00) v2=(271.5,598.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(280.5,570.5 a=1.00) v1=(287.5,570.5 a=1.00) v2=(280.5,592.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(288.5,572.5 a=1.00) v1=(292.5,572.5 a=1.00) v2=(288.5,592.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(294.5,576.5 a=1.00) v1=(299.5,576.5 a=1.00) v2=(294.5,592.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(304.5,576.5 a=1.00) v1=(313.5,576.5 a=1.00) v2=(304.5,592.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(314.5,576.5 a=1.00) v1=(318.5,576.5 a=1.00) v2=(314.5,592.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(318.5,576.5 a=1.00) v1=(326.5,576.5 a=1.00) v2=(318.5,592.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(331.5,576.5 a=1.00) v1=(339.5,576.5 a=1.00) v2=(331.5,598.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(340.5,576.5 a=1.00) v1=(344.5,576.5 a=1.00) v2=(340.5,592.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(344.5,576.5 a=1.00) v1=(352.5,576.5 a=1.00) v2=(344.5,592.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(353.5,576.5 a=1.00) v1=(361.5,576.5 a=1.00) v2=(353.5,598.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(361.5,576.5 a=1.00) v1=(369.5,576.5 a=1.00) v2=(361.5,592.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(370.5,576.5 a=1.00) v1=(374.5,576.5 a=1.00) v2=(370.5,592.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(374.5,572.5 a=1.00) v1=(378.5,572.5 a=1.00) v2=(374.5,592.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(378.5,576.5 a=1.00) v1=(387.5,576.5 a=1.00) v2=(378.5,598.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(390.5,576.5 a=1.00) v1=(398.5,576.5 a=1.00) v2=(390.5,592.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(398.5,570.5 a=1.00) v1=(403.5,570.5 a=1.00) v2=(398.5,592.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(407.5,572.5 a=1.00) v1=(411.5,572.5 a=1.00) v2=(407.5,592.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(413.5,570.5 a=1.00) v1=(420.5,570.5 a=1.00) v2=(413.5,592.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(421.5,576.5 a=1.00) v1=(429.5,576.5 a=1.00) v2=(421.5,592.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(430.5,570.5 a=1.00) v1=(432.5,570.5 a=1.00) v2=(430.5,592.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(434.5,576.5 a=1.00) v1=(438.5,576.5 a=1.00) v2=(434.5,592.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(443.5,576.5 a=1.00) v1=(447.5,576.5 a=1.00) v2=(443.5,592.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(447.5,576.5 a=1.00) v1=(455.5,576.5 a=1.00) v2=(447.5,592.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(456.5,576.5 a=1.00) v1=(461.5,576.5 a=1.00) v2=(456.5,592.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(463.5,576.5 a=1.00) v1=(471.5,576.5 a=1.00) v2=(463.5,598.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(471.5,576.5 a=1.00) v1=(479.5,576.5 a=1.00) v2=(471.5,592.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(479.5,576.5 a=1.00) v1=(487.5,576.5 a=1.00) v2=(479.5,592.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(486.5,572.5 a=1.00) v1=(490.5,572.5 a=1.00) v2=(486.5,592.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(492.5,570.5 a=1.00) v1=(494.5,570.5 a=1.00) v2=(492.5,592.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(494.5,576.5 a=1.00) v1=(503.5,576.5 a=1.00) v2=(494.5,592.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(502.5,576.5 a=1.00) v1=(510.5,576.5 a=1.00) v2=(502.5,592.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(514.5,576.5 a=1.00) v1=(522.5,576.5 a=1.00) v2=(514.5,592.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(522.5,576.5 a=1.00) v1=(533.5,576.5 a=1.00) v2=(522.5,592.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(534.5,576.5 a=1.00) v1=(541.5,576.5 a=1.00) v2=(534.5,592.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(542.5,576.5 a=1.00) v1=(550.5,576.5 a=1.00) v2=(542.5,592.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(551.5,576.5 a=1.00) v1=(555.5,576.5 a=1.00) v2=(551.5,592.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(556.5,576.5 a=1.00) v1=(561.5,576.5 a=1.00) v2=(556.5,592.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(563.5,588.5 a=1.00) v1=(565.5,588.5 a=1.00) v2=(563.5,592.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x0 tex0=(ctl=0x0 off=0x1EC8E00) v0=(50.5,827.1 a=0.00) v1=(590.6,827.1 a=0.00) v2=(50.5,865.5 a=0.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(125.5,840.5 a=1.00) v1=(134.5,840.5 a=1.00) v2=(125.5,862.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(134.5,840.5 a=1.00) v1=(146.5,840.5 a=1.00) v2=(134.5,862.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(146.5,840.5 a=1.00) v1=(157.5,840.5 a=1.00) v2=(146.5,862.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(159.5,840.5 a=1.00) v1=(166.5,840.5 a=1.00) v2=(159.5,862.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(172.5,840.5 a=1.00) v1=(179.5,840.5 a=1.00) v2=(172.5,862.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(179.5,840.5 a=1.00) v1=(190.5,840.5 a=1.00) v2=(179.5,862.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(190.5,840.5 a=1.00) v1=(198.5,840.5 a=1.00) v2=(190.5,862.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(200.5,840.5 a=1.00) v1=(207.5,840.5 a=1.00) v2=(200.5,862.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(209.5,840.5 a=1.00) v1=(217.5,840.5 a=1.00) v2=(209.5,862.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(219.5,840.5 a=1.00) v1=(221.5,840.5 a=1.00) v2=(219.5,862.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(223.5,840.5 a=1.00) v1=(230.5,840.5 a=1.00) v2=(223.5,862.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(232.5,840.5 a=1.00) v1=(240.5,840.5 a=1.00) v2=(232.5,862.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(242.5,840.5 a=1.00) v1=(250.5,840.5 a=1.00) v2=(242.5,862.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(251.5,840.5 a=1.00) v1=(258.5,840.5 a=1.00) v2=(251.5,862.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(264.5,840.5 a=1.00) v1=(275.5,840.5 a=1.00) v2=(264.5,862.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(275.5,840.5 a=1.00) v1=(287.5,840.5 a=1.00) v2=(275.5,862.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(286.5,840.5 a=1.00) v1=(295.5,840.5 a=1.00) v2=(286.5,862.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(300.5,840.5 a=1.00) v1=(308.5,840.5 a=1.00) v2=(300.5,862.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(309.5,840.5 a=1.00) v1=(317.5,840.5 a=1.00) v2=(309.5,862.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(317.5,840.5 a=1.00) v1=(329.5,840.5 a=1.00) v2=(317.5,862.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(329.5,840.5 a=1.00) v1=(337.5,840.5 a=1.00) v2=(329.5,862.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(338.5,840.5 a=1.00) v1=(347.5,840.5 a=1.00) v2=(338.5,862.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(349.5,840.5 a=1.00) v1=(356.5,840.5 a=1.00) v2=(349.5,862.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(362.5,840.5 a=1.00) v1=(370.5,840.5 a=1.00) v2=(362.5,862.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(372.5,840.5 a=1.00) v1=(380.5,840.5 a=1.00) v2=(372.5,862.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(382.5,840.5 a=1.00) v1=(390.5,840.5 a=1.00) v2=(382.5,862.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(392.5,840.5 a=1.00) v1=(394.5,840.5 a=1.00) v2=(392.5,862.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(396.5,840.5 a=1.00) v1=(404.5,840.5 a=1.00) v2=(396.5,862.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(405.5,840.5 a=1.00) v1=(414.5,840.5 a=1.00) v2=(405.5,862.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(420.5,840.5 a=1.00) v1=(428.5,840.5 a=1.00) v2=(420.5,862.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(430.5,840.5 a=1.00) v1=(438.5,840.5 a=1.00) v2=(430.5,862.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(440.5,840.5 a=1.00) v1=(447.5,840.5 a=1.00) v2=(440.5,862.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(448.5,840.5 a=1.00) v1=(450.5,840.5 a=1.00) v2=(448.5,862.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(452.5,840.5 a=1.00) v1=(460.5,840.5 a=1.00) v2=(452.5,862.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(462.5,840.5 a=1.00) v1=(469.5,840.5 a=1.00) v2=(462.5,862.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(475.5,840.5 a=1.00) v1=(483.5,840.5 a=1.00) v2=(475.5,862.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(485.5,840.5 a=1.00) v1=(492.5,840.5 a=1.00) v2=(485.5,862.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(491.5,840.5 a=1.00) v1=(503.5,840.5 a=1.00) v2=(491.5,862.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(502.5,840.5 a=1.00) v1=(511.5,840.5 a=1.00) v2=(502.5,862.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(512.5,858.5 a=1.00) v1=(514.5,858.5 a=1.00) v2=(512.5,862.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x203AE80) v0=(460.7,74.5 a=0.72) v1=(588.7,74.5 a=0.72) v2=(460.7,138.8 a=0.72)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x203F280) v0=(50.5,782.0 a=0.72) v1=(90.8,782.0 a=0.72) v2=(50.5,889.5 a=0.72)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x0 tex0=(ctl=0x0 off=0x203F280) v0=(242.5,79.3 a=0.00) v1=(392.2,79.3 a=0.00) v2=(242.5,121.5 a=0.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(261.5,88.5 a=1.00) v1=(272.5,88.5 a=1.00) v2=(261.5,110.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(277.5,88.5 a=1.00) v1=(284.5,88.5 a=1.00) v2=(277.5,110.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(286.5,88.5 a=1.00) v1=(293.5,88.5 a=1.00) v2=(286.5,110.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(295.5,88.5 a=1.00) v1=(302.5,88.5 a=1.00) v2=(295.5,110.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(303.5,88.5 a=1.00) v1=(311.5,88.5 a=1.00) v2=(303.5,110.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(316.5,88.5 a=1.00) v1=(324.5,88.5 a=1.00) v2=(316.5,110.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(325.5,88.5 a=1.00) v1=(333.5,88.5 a=1.00) v2=(325.5,110.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(335.5,88.5 a=1.00) v1=(343.5,88.5 a=1.00) v2=(335.5,114.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(349.5,88.5 a=1.00) v1=(351.5,88.5 a=1.00) v2=(349.5,110.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(353.5,94.5 a=1.00) v1=(360.5,94.5 a=1.00) v2=(353.5,110.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(361.5,94.5 a=1.00) v1=(369.5,94.5 a=1.00) v2=(361.5,110.5 a=1.00)
+[DRAW f=220] prim=6 n=4 fb=0x1104000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1EC8E00) v0=(369.5,106.5 a=1.00) v1=(371.5,106.5 a=1.00) v2=(369.5,110.5 a=1.00)
+[DRAW f=220] prim=5 n=3 fb=0xC54000 sh_stg=0x1 tex0=(ctl=0x4003FFC0 off=0x1104000) v0=(-640.0,0.0 a=0.00) v1=(640.0,0.0 a=0.00) v2=(640.0,960.0 a=0.00)
+[HB t=16.0s] tid=1 esp=0x0040F168 ebp=0x00551AD6 ebp_ret=0x00670069->0x00000000 frames=233
+[HB t=16.0s] tid=1 esp=0x0040F168 ebp=0x00551AD6 ebp_ret=0x00670069->0x00000000 frames=233
+[HB t=16.1s] tid=1 esp=0x0040FEB0 ebp=0x00000000 ebp_ret=0x00000000->0x00000000 frames=234
+[FS] Skipping movie /disc/movies/THQ.bik
+[KCALL] k_301 esp=0x0040EE50 ebp=0x0040EE88 ret=0x001AF6EA a0=0xC0000034 a1=0x1B074E
+[NV2A] Frame #240 presented! res=640x480 fb=0x00D80000 draws=100878
+[HB t=18.1s] tid=1 esp=0x0040FEB0 ebp=0x00000000 ebp_ret=0x00000000->0x00000000 frames=265
+[NV2A] Frame #270 presented! res=640x480 fb=0x00D80000 draws=100998
+[HB t=20.1s] tid=1 esp=0x0040FEB0 ebp=0x00000000 ebp_ret=0x00000000->0x00000000 frames=296
+[NV2A] Frame #300 presented! res=640x480 fb=0x00D80000 draws=101118
+[HB t=20.9s] tid=1 esp=0x0040F1C8 ebp=0x00651038 ebp_ret=0x03987FFC->0xFEFEFEFE frames=308
+[HB t=20.9s] tid=1 esp=0x0040F1C8 ebp=0x00651038 ebp_ret=0x03987FFC->0xFEFEFEFE frames=308

@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Juiced (2005) — Xbox Static WebAssembly Port</title>
+  <style>
+    :root {
+      --bg: #0b0d12;
+      --panel: #141821;
+      --border: #252c3d;
+      --accent: #ff6a00;
+      --accent2: #ffb347;
+      --text: #e7ecf5;
+      --muted: #8b95ab;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: radial-gradient(circle at 50% 0%, #1b2130 0%, var(--bg) 70%);
+      color: var(--text);
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 18px;
+      gap: 14px;
+    }
+    header {
+      width: 100%;
+      max-width: 1060px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 12px 18px;
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+    }
+    .brand { display: flex; align-items: baseline; gap: 12px; }
+    .brand h1 {
+      font-size: 1.3rem;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      background: linear-gradient(90deg, var(--accent), var(--accent2));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .badge {
+      font-size: 0.75rem;
+      padding: 3px 8px;
+      border-radius: 999px;
+      background: rgba(255, 106, 0, 0.14);
+      color: var(--accent2);
+      border: 1px solid rgba(255, 106, 0, 0.35);
+    }
+    .controls { display: flex; gap: 10px; align-items: center; }
+    button {
+      background: linear-gradient(135deg, var(--accent), #e04e00);
+      color: #fff;
+      border: none;
+      padding: 9px 18px;
+      border-radius: 7px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: opacity 0.15s, transform 0.1s;
+    }
+    button:hover:not(:disabled) { opacity: 0.92; transform: translateY(-1px); }
+    button:disabled { opacity: 0.45; cursor: not-allowed; }
+    button.secondary {
+      background: #1f2636;
+      border: 1px solid var(--border);
+      color: var(--text);
+    }
+    main {
+      width: 100%;
+      max-width: 1060px;
+      display: grid;
+      grid-template-columns: 1fr 320px;
+      gap: 14px;
+    }
+    @media (max-width: 900px) { main { grid-template-columns: 1fr; } }
+    .viewport-card {
+      background: #050608;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      overflow: hidden;
+      position: relative;
+      aspect-ratio: 4 / 3;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    canvas {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      image-rendering: auto;
+    }
+    .overlay {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      background: rgba(8, 10, 15, 0.82);
+      text-align: center;
+      padding: 24px;
+    }
+    .overlay.hidden { display: none; }
+    .progress-wrap {
+      width: 280px;
+      height: 8px;
+      background: #1c2230;
+      border-radius: 999px;
+      overflow: hidden;
+    }
+    .progress-bar {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, var(--accent), var(--accent2));
+      transition: width 0.2s;
+    }
+    .sidebar {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .card {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px;
+    }
+    .card h2 {
+      font-size: 0.82rem;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      color: var(--muted);
+      margin-bottom: 10px;
+    }
+    .stats {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      font-size: 0.85rem;
+    }
+    .stat-box {
+      background: #0e1118;
+      padding: 8px 10px;
+      border-radius: 6px;
+      border: 1px solid #1d2331;
+    }
+    .stat-box span { display: block; font-size: 0.72rem; color: var(--muted); }
+    .stat-box strong { font-family: ui-monospace, Consolas, monospace; font-size: 0.95rem; }
+    .keymap { font-size: 0.8rem; color: var(--muted); line-height: 1.65; }
+    .keymap code {
+      background: #0e1118;
+      color: var(--text);
+      padding: 1px 6px;
+      border-radius: 4px;
+      border: 1px solid #22293a;
+    }
+    #log {
+      height: 250px;
+      overflow-y: auto;
+      background: #090b10;
+      border: 1px solid #1d2331;
+      border-radius: 6px;
+      padding: 8px;
+      font-family: ui-monospace, Consolas, monospace;
+      font-size: 0.74rem;
+      line-height: 1.45;
+      color: #b9c4da;
+      white-space: pre-wrap;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <h1>Juiced</h1>
+      <span class="badge">Static x86 &rarr; C &rarr; WebAssembly Recomp</span>
+    </div>
+    <div class="controls">
+      <button id="btnStart" disabled>Boot Game</button>
+      <button id="btnMute" class="secondary">Audio: On</button>
+      <button id="btnFs" class="secondary">Fullscreen</button>
+    </div>
+  </header>
+
+  <main>
+    <div class="viewport-card" id="vpWrap">
+      <canvas id="screen" width="640" height="480"></canvas>
+      <div class="overlay" id="overlay">
+        <div id="statusText">Loading WebAssembly binary &amp; disc manifest...</div>
+        <div class="progress-wrap"><div class="progress-bar" id="progBar"></div></div>
+      </div>
+    </div>
+
+    <div class="sidebar">
+      <div class="card">
+        <h2>Runtime Telemetry</h2>
+        <div class="stats">
+          <div class="stat-box"><span>State</span><strong id="stState">Init</strong></div>
+          <div class="stat-box"><span>NV2A Frames</span><strong id="stFrames">0</strong></div>
+          <div class="stat-box"><span>Resolution</span><strong id="stRes">640x480</strong></div>
+          <div class="stat-box"><span>VFS Loaded</span><strong id="stVfs">0 MB</strong></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>Controls (Gamepad or Keyboard)</h2>
+        <div class="keymap">
+          <div><code>Enter</code> Start &nbsp; <code>Backspace</code> Back</div>
+          <div><code>Z</code> / <code>Space</code> A &nbsp; <code>X</code> B &nbsp; <code>C</code> X &nbsp; <code>V</code> Y</div>
+          <div><code>Arrows</code> D-Pad / Steer &nbsp; <code>Q</code>/<code>E</code> L/R Triggers</div>
+          <div>Xbox / DualShock USB gamepads auto-detected.</div>
+        </div>
+      </div>
+
+      <div class="card" style="flex:1; display:flex; flex-direction:column;">
+        <h2>Kernel &amp; Recomp Console</h2>
+        <div id="log"></div>
+      </div>
+    </div>
+  </main>
+
+  <script>
+    const logEl = document.getElementById('log');
+    const statusText = document.getElementById('statusText');
+    const progBar = document.getElementById('progBar');
+    const overlay = document.getElementById('overlay');
+    const btnStart = document.getElementById('btnStart');
+    const stState = document.getElementById('stState');
+    const stFrames = document.getElementById('stFrames');
+    const stRes = document.getElementById('stRes');
+    const stVfs = document.getElementById('stVfs');
+    const canvas = document.getElementById('screen');
+
+    function appendLog(msg) {
+      const line = msg + '\n';
+      logEl.textContent += line;
+      if (logEl.textContent.length > 24000) {
+        logEl.textContent = logEl.textContent.slice(-18000);
+      }
+      logEl.scrollTop = logEl.scrollHeight;
+    }
+
+    // WebGL2 presenter for the NV2A RGBA8 output surface
+    const gl = canvas.getContext('webgl2', { alpha: false, antialias: false });
+    let glTex = null, glProg = null, glVao = null;
+    if (gl) {
+      const vs = `#version 300 es
+        const vec2 pos[4] = vec2[](vec2(-1,-1), vec2(1,-1), vec2(-1,1), vec2(1,1));
+        const vec2 uv[4]  = vec2[](vec2(0,1),   vec2(1,1),  vec2(0,0),  vec2(1,0));
+        out vec2 vUv;
+        void main() { vUv = uv[gl_VertexID]; gl_Position = vec4(pos[gl_VertexID], 0.0, 1.0); }`;
+      const fs = `#version 300 es
+        precision mediump float;
+        in vec2 vUv;
+        uniform sampler2D uTex;
+        out vec4 oCol;
+        void main() { oCol = texture(uTex, vUv); }`;
+      const compile = (type, src) => {
+        const s = gl.createShader(type);
+        gl.shaderSource(s, src);
+        gl.compileShader(s);
+        return s;
+      };
+      glProg = gl.createProgram();
+      gl.attachShader(glProg, compile(gl.VERTEX_SHADER, vs));
+      gl.attachShader(glProg, compile(gl.FRAGMENT_SHADER, fs));
+      gl.linkProgram(glProg);
+      glVao = gl.createVertexArray();
+      glTex = gl.createTexture();
+      gl.bindTexture(gl.TEXTURE_2D, glTex);
+      gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR);
+      gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.LINEAR);
+      gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE);
+      gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
+    }
+
+    function presentFrame() {
+      if (!window.Module || !Module._wasm_get_frame_ptr) return;
+      const w = Module._wasm_get_frame_width();
+      const h = Module._wasm_get_frame_height();
+      const ptr = Module._wasm_get_frame_ptr();
+      if (!ptr || !w || !h) return;
+      if (canvas.width !== w || canvas.height !== h) {
+        canvas.width = w; canvas.height = h;
+        stRes.textContent = `${w}x${h}`;
+      }
+      const pixels = Module.HEAPU8.subarray(ptr, ptr + w * h * 4);
+      if (gl) {
+        gl.viewport(0, 0, w, h);
+        gl.useProgram(glProg);
+        gl.bindVertexArray(glVao);
+        gl.bindTexture(gl.TEXTURE_2D, glTex);
+        gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, w, h, 0, gl.RGBA, gl.UNSIGNED_BYTE, pixels);
+        gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+      }
+      stFrames.textContent = String(Module._wasm_get_frame_count());
+    }
+
+    // Keyboard & Gamepad -> Xbox Controller Port 0
+    const keys = new Set();
+    const gameKeys = new Set(['ArrowUp','ArrowDown','ArrowLeft','ArrowRight','Space','Enter','Backspace']);
+    window.addEventListener('keydown', e => {
+      if (gameKeys.has(e.code)) e.preventDefault();
+      keys.add(e.code);
+    }, { capture: true });
+    window.addEventListener('keyup', e => keys.delete(e.code));
+
+    function pollInput() {
+      if (!window.Module || !Module._wasm_set_pad) return;
+      // Xbox wButtons: DPAD_UP=1, DOWN=2, LEFT=4, RIGHT=8, START=0x10, BACK=0x20, LS=0x40, RS=0x80
+      // Analog buttons (A,B,X,Y,Black,White) or digital bitmask passed to shim:
+      let btn = 0, lt = 0, rt = 0, lx = 0, ly = 0, rx = 0, ry = 0;
+      if (keys.has('ArrowUp'))    { btn |= 0x01; ly = 32767; }
+      if (keys.has('ArrowDown'))  { btn |= 0x02; ly = -32767; }
+      if (keys.has('ArrowLeft'))  { btn |= 0x04; lx = -32767; }
+      if (keys.has('ArrowRight')) { btn |= 0x08; lx = 32767; }
+      if (keys.has('Enter'))      btn |= 0x10;
+      if (keys.has('Backspace'))  btn |= 0x20;
+      if (keys.has('KeyZ') || keys.has('Space')) btn |= 0x100; // A
+      if (keys.has('KeyX'))       btn |= 0x200; // B
+      if (keys.has('KeyC'))       btn |= 0x400; // X
+      if (keys.has('KeyV'))       btn |= 0x800; // Y
+      if (keys.has('KeyQ'))       lt = 255;
+      if (keys.has('KeyE'))       rt = 255;
+
+      const pads = navigator.getGamepads ? navigator.getGamepads() : [];
+      const gp = pads[0];
+      if (gp) {
+        if (gp.buttons[12]?.pressed) btn |= 0x01;
+        if (gp.buttons[13]?.pressed) btn |= 0x02;
+        if (gp.buttons[14]?.pressed) btn |= 0x04;
+        if (gp.buttons[15]?.pressed) btn |= 0x08;
+        if (gp.buttons[9]?.pressed)  btn |= 0x10;
+        if (gp.buttons[8]?.pressed)  btn |= 0x20;
+        if (gp.buttons[0]?.pressed)  btn |= 0x100;
+        if (gp.buttons[1]?.pressed)  btn |= 0x200;
+        if (gp.buttons[2]?.pressed)  btn |= 0x400;
+        if (gp.buttons[3]?.pressed)  btn |= 0x800;
+        lt = Math.max(lt, Math.round((gp.buttons[6]?.value || 0) * 255));
+        rt = Math.max(rt, Math.round((gp.buttons[7]?.value || 0) * 255));
+        if (Math.abs(gp.axes[0] || 0) > 0.12) lx = Math.round(gp.axes[0] * 32767);
+        if (Math.abs(gp.axes[1] || 0) > 0.12) ly = Math.round(-gp.axes[1] * 32767);
+      }
+      Module._wasm_set_pad(0, btn, lt, rt, lx, ly, rx, ry);
+    }
+
+    function ensureDir(fs, path) {
+      const parts = path.split('/').filter(Boolean);
+      let cur = '';
+      for (const p of parts) {
+        cur += '/' + p;
+        try { fs.mkdir(cur); } catch (_) {}
+      }
+    }
+
+    async function mountDiscFiles() {
+      const FS = Module.FS;
+      ensureDir(FS, '/disc');
+      ensureDir(FS, '/saves');
+      statusText.textContent = 'Fetching shipped game asset manifest...';
+      const res = await fetch('/api/manifest');
+      const manifest = await res.json();
+
+      // Synchronous file reads inside the lifted game cannot wait for an async HTTP
+      // request in a browser. Preload every shipped file into MEMFS instead of
+      // creating lazy XHR-backed stubs, which modern browsers reject on the main thread.
+      for (const dir of manifest.dirs) {
+        ensureDir(FS, '/disc/' + dir);
+      }
+
+      // Preload boot/menu assets + intro & animated main menu background videos (~235 MB)
+      // instead of all 2 GB (which includes 1.2 GB of other FMV movies & track archives).
+      const bootFiles = manifest.files.filter(f => {
+        const p = f.path.toLowerCase();
+        if (p === 'default.xbe') return true;
+        if (!p.includes('/') && p.endsWith('.dat')) return true;
+        if (p.startsWith('audio/dsstdfx.bin') || p.startsWith('audio/xactsounds.xsb')) return true;
+        if (p.startsWith('audio/music/') || p.startsWith('audio/ui/')) return true;
+        if (p.startsWith('audio/speech/uie/') || p === 'audio/speech/racee/racee.xwb') return true;
+        if (p === 'movies/thq.bik' || p === 'movies/juicegames.bik' ||
+            p === 'movies/juicedcgi_ntsc.bik' || p === 'movies/hub_01.bik' || p === 'movies/hub_02.bik') return true;
+        if (p.startsWith('cars/')) return true;
+        return false;
+      });
+
+      let loadedBytes = 0;
+      const totalBytes = bootFiles.reduce((acc, f) => acc + f.size, 0);
+      const batchSize = 8;
+      for (let i = 0; i < bootFiles.length; i += batchSize) {
+        const batch = bootFiles.slice(i, i + batchSize);
+        await Promise.all(batch.map(async (f) => {
+          const r = await fetch('/disc/' + encodeURI(f.path));
+          if (!r.ok) throw new Error(`Failed to load ${f.path}: HTTP ${r.status}`);
+          const buf = new Uint8Array(await r.arrayBuffer());
+          FS.writeFile('/disc/' + f.path, buf);
+          loadedBytes += buf.byteLength;
+        }));
+
+        const done = Math.min(i + batchSize, bootFiles.length);
+        const current = bootFiles[done - 1];
+        statusText.textContent = `Preloading boot assets (${(loadedBytes / 1048576).toFixed(1)} / ${(totalBytes / 1048576).toFixed(1)} MB)`;
+        progBar.style.width = `${Math.min(100, Math.round((loadedBytes / Math.max(1, totalBytes)) * 100))}%`;
+        stVfs.textContent = `${(loadedBytes / 1048576).toFixed(1)} MB`;
+        appendLog(`[VFS] ${done}/${bootFiles.length}: ${current.path}`);
+      }
+      appendLog(`[VFS] Mounted ${bootFiles.length} boot/menu game files in MEMFS.`);
+    }
+
+    document.getElementById('btnFs').onclick = () => {
+      document.getElementById('vpWrap').requestFullscreen?.();
+    };
+
+    // Web Audio API bridge for MCPX APU voice mixer
+    let audioCtx = null, audioNode = null, audioMuted = false;
+    const btnMute = document.getElementById('btnMute');
+    btnMute.onclick = () => {
+      audioMuted = !audioMuted;
+      btnMute.textContent = audioMuted ? 'Audio: Muted' : 'Audio: On';
+      if (audioCtx && !audioMuted && audioCtx.state === 'suspended') {
+        audioCtx.resume().catch(() => {});
+      }
+    };
+
+    function startWebAudio() {
+      if (audioCtx || !window.Module || !Module._wasm_mix_audio || !Module._wasm_get_audio_buf) return;
+      try {
+        const AC = window.AudioContext || window.webkitAudioContext;
+        if (!AC) return;
+        audioCtx = new AC({ sampleRate: 48000 });
+        const bufFrames = 4096;
+        const audioPtr = Module._wasm_get_audio_buf();
+        audioNode = audioCtx.createScriptProcessor(bufFrames, 0, 2);
+        audioNode.onaudioprocess = (ev) => {
+          const outL = ev.outputBuffer.getChannelData(0);
+          const outR = ev.outputBuffer.getChannelData(1);
+          if (audioMuted || !window.Module || !Module._wasm_mix_audio) {
+            outL.fill(0);
+            outR.fill(0);
+            return;
+          }
+          Module._wasm_mix_audio(audioPtr, bufFrames);
+          const f32 = Module.HEAPF32;
+          const base = audioPtr >> 2;
+          for (let i = 0; i < bufFrames; i++) {
+            outL[i] = f32[base + i * 2];
+            outR[i] = f32[base + i * 2 + 1];
+          }
+        };
+        audioNode.connect(audioCtx.destination);
+        if (audioCtx.state === 'suspended') audioCtx.resume().catch(() => {});
+        appendLog(`[AUDIO] Web Audio initialized (${audioCtx.sampleRate} Hz stereo).`);
+      } catch (e) {
+        appendLog('[AUDIO] Init warning: ' + e.message);
+      }
+    }
+
+    window.Module = {
+      print: (t) => appendLog(t),
+      printErr: (t) => appendLog('[ERR] ' + t),
+      onRuntimeInitialized: async () => {
+        try {
+          appendLog('[HOST] WebAssembly runtime initialized.');
+          await mountDiscFiles();
+          statusText.textContent = 'Ready — Click "Boot Game"';
+          stState.textContent = 'Ready';
+          btnStart.disabled = false;
+        } catch (err) {
+          appendLog('[ERR] VFS setup failed: ' + err.message);
+          statusText.textContent = 'Asset load error: ' + err.message;
+        }
+      }
+    };
+
+    btnStart.onclick = () => {
+      btnStart.disabled = true;
+      overlay.classList.add('hidden');
+      stState.textContent = 'Running';
+      const rc = Module.ccall('wasm_init', 'number', ['string', 'string'], ['/disc/default.xbe', '/disc']);
+      if (rc !== 0) {
+        stState.textContent = 'Init Failed';
+        return;
+      }
+      startWebAudio();
+      // Present frames and poll input on rAF while wasm_boot() runs via JSPI.
+      // Do NOT call _wasm_step_frame() concurrently while wasm_boot() is suspended in JSPI.
+      const loop = () => {
+        pollInput();
+        presentFrame();
+        requestAnimationFrame(loop);
+      };
+      requestAnimationFrame(loop);
+      setTimeout(() => {
+        try {
+          Module.ccall('wasm_boot', null, [], [], { async: true }).catch(e => {
+            appendLog('[HOST] Boot exit/trap: ' + e);
+            stState.textContent = 'Boot Failed';
+          });
+        } catch (e) {
+          appendLog('[HOST] Boot exit/trap: ' + e);
+          stState.textContent = 'Boot Failed';
+        }
+      }, 30);
+    };
+  </script>
+  <script src="juiced.js"></script>
+</body>
+</html>

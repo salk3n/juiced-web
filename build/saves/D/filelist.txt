@@ -1,0 +1,28 @@
+models.dat
+audio\dsstdfx.bin
+audio\XactSounds.xsb
+audio\music\music.cfg
+audio\music\music.dat
+audio\ui\ui\ui.cfg
+audio\ui\ui\ui.dat
+audio\ui\music1\music1.cfg
+audio\ui\music1\music1.dat
+audio\speech\uie\uie.cfg
+audio\speech\uie\uie.dat
+audio\speech\uie\uie.xsb
+movies\THQ.bik
+movies\THQ.bik
+movies\juicegames.bik
+movies\juicegames.bik
+movies\JuicedCGI_NTSC.bik
+movies\JuicedCGI_NTSC.bik
+movies\hub_01.bik
+audio\speech\racee\racee.cfg
+audio\speech\racee\racee.dat
+audio\speech\racee\racee.xsb
+audio\3d\3d.cfg
+audio\3d\3d.dat
+tracks\Engstrom District.dat
+tracks\Engstrom District\Engstrom District.xbt
+tracks\Engstrom District\Engstrom District_shadowMaps.txb
+tracks\Engstrom District.dat

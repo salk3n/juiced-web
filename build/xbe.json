@@ -1,0 +1,988 @@
+{
+ "path": "D:\\Games\\Juiced (USA, Europe) (En,Fr,De,Es,It)\\default.xbe",
+ "sha256": "90912de89f5a105d15568d38a0b5901962ec4df9d41d99b6551a99fe947462a2",
+ "base": 65536,
+ "image_size": 3845344,
+ "headers_size": 4116,
+ "entry": 1765706,
+ "retail": true,
+ "built": "2005-03-25T08:40:58+00:00",
+ "init_flags": 5,
+ "stack_commit": 65536,
+ "heap_reserve": 1048576,
+ "heap_commit": 4096,
+ "title": "Juiced",
+ "title_id": 1414594799,
+ "region": 7,
+ "tls": {
+  "data_start": 0,
+  "data_end": 0,
+  "index_addr": 3361352,
+  "callback_addr": 0,
+  "zero_fill": 144
+ },
+ "thunk_addr": 2909216,
+ "sections": [
+  {
+   "name": ".text",
+   "flags": 54,
+   "va": 73728,
+   "vsize": 2085856,
+   "raw": 8192,
+   "rsize": 2085856
+  },
+  {
+   "name": "XONLINE",
+   "flags": 54,
+   "va": 2159584,
+   "vsize": 139584,
+   "raw": 2097152,
+   "rsize": 139584
+  },
+  {
+   "name": "XNET",
+   "flags": 54,
+   "va": 2299168,
+   "vsize": 77376,
+   "raw": 2240512,
+   "rsize": 77376
+  },
+  {
+   "name": "BINK",
+   "flags": 54,
+   "va": 2376544,
+   "vsize": 54348,
+   "raw": 2318336,
+   "rsize": 54348
+  },
+  {
+   "name": "BINK32",
+   "flags": 54,
+   "va": 2430912,
+   "vsize": 4469,
+   "raw": 2375680,
+   "rsize": 4468
+  },
+  {
+   "name": "BINK32A",
+   "flags": 54,
+   "va": 2435392,
+   "vsize": 5257,
+   "raw": 2383872,
+   "rsize": 5256
+  },
+  {
+   "name": "BINK16",
+   "flags": 54,
+   "va": 2440672,
+   "vsize": 4668,
+   "raw": 2392064,
+   "rsize": 4668
+  },
+  {
+   "name": "BINK4444",
+   "flags": 54,
+   "va": 2445344,
+   "vsize": 5312,
+   "raw": 2400256,
+   "rsize": 5312
+  },
+  {
+   "name": "BINK5551",
+   "flags": 54,
+   "va": 2450656,
+   "vsize": 4276,
+   "raw": 2408448,
+   "rsize": 4276
+  },
+  {
+   "name": "BINKYUY2",
+   "flags": 54,
+   "va": 2454944,
+   "vsize": 3244,
+   "raw": 2416640,
+   "rsize": 3244
+  },
+  {
+   "name": "BINKYUY2",
+   "flags": 54,
+   "va": 2458208,
+   "vsize": 156,
+   "raw": 2420736,
+   "rsize": 156
+  },
+  {
+   "name": "BINKYUY2",
+   "flags": 54,
+   "va": 2458368,
+   "vsize": 184,
+   "raw": 2424832,
+   "rsize": 184
+  },
+  {
+   "name": "BINKYUY2",
+   "flags": 54,
+   "va": 2458560,
+   "vsize": 136,
+   "raw": 2428928,
+   "rsize": 136
+  },
+  {
+   "name": "BINK16MX",
+   "flags": 54,
+   "va": 2458720,
+   "vsize": 304,
+   "raw": 2433024,
+   "rsize": 304
+  },
+  {
+   "name": "BINK16X2",
+   "flags": 54,
+   "va": 2459040,
+   "vsize": 1368,
+   "raw": 2437120,
+   "rsize": 1368
+  },
+  {
+   "name": "BINK16M",
+   "flags": 54,
+   "va": 2460416,
+   "vsize": 504,
+   "raw": 2441216,
+   "rsize": 504
+  },
+  {
+   "name": "BINK32MX",
+   "flags": 54,
+   "va": 2460928,
+   "vsize": 444,
+   "raw": 2445312,
+   "rsize": 444
+  },
+  {
+   "name": "BINK32X2",
+   "flags": 22,
+   "va": 2461376,
+   "vsize": 1420,
+   "raw": 2449408,
+   "rsize": 1420
+  },
+  {
+   "name": "BINK32M",
+   "flags": 6,
+   "va": 2462816,
+   "vsize": 332,
+   "raw": 2453504,
+   "rsize": 332
+  },
+  {
+   "name": "D3DX",
+   "flags": 7,
+   "va": 2463168,
+   "vsize": 115568,
+   "raw": 2457600,
+   "rsize": 115560
+  },
+  {
+   "name": "DSOUND",
+   "flags": 7,
+   "va": 2578752,
+   "vsize": 55764,
+   "raw": 2576384,
+   "rsize": 55140
+  },
+  {
+   "name": "WMADEC",
+   "flags": 7,
+   "va": 2634528,
+   "vsize": 102524,
+   "raw": 2633728,
+   "rsize": 102524
+  },
+  {
+   "name": "XACTENG",
+   "flags": 7,
+   "va": 2737056,
+   "vsize": 43624,
+   "raw": 2740224,
+   "rsize": 43540
+  },
+  {
+   "name": "XGRPH",
+   "flags": 7,
+   "va": 2780704,
+   "vsize": 9017,
+   "raw": 2785280,
+   "rsize": 9016
+  },
+  {
+   "name": "D3D",
+   "flags": 7,
+   "va": 2789728,
+   "vsize": 82992,
+   "raw": 2797568,
+   "rsize": 68436
+  },
+  {
+   "name": "XPP",
+   "flags": 7,
+   "va": 2872736,
+   "vsize": 36480,
+   "raw": 2867200,
+   "rsize": 36480
+  },
+  {
+   "name": ".rdata",
+   "flags": 6,
+   "va": 2909216,
+   "vsize": 318020,
+   "raw": 2904064,
+   "rsize": 318020
+  },
+  {
+   "name": ".data",
+   "flags": 7,
+   "va": 3227264,
+   "vsize": 531360,
+   "raw": 3223552,
+   "rsize": 121520
+  },
+  {
+   "name": "XON_RD",
+   "flags": 6,
+   "va": 3758624,
+   "vsize": 5896,
+   "raw": 3346432,
+   "rsize": 5896
+  },
+  {
+   "name": "BINKDATA",
+   "flags": 7,
+   "va": 3764544,
+   "vsize": 62944,
+   "raw": 3354624,
+   "rsize": 62932
+  },
+  {
+   "name": "DOLBY",
+   "flags": 6,
+   "va": 3827488,
+   "vsize": 29056,
+   "raw": 3420160,
+   "rsize": 29036
+  },
+  {
+   "name": ".data1",
+   "flags": 7,
+   "va": 3856544,
+   "vsize": 224,
+   "raw": 3452928,
+   "rsize": 176
+  },
+  {
+   "name": "$$XTIMAGE",
+   "flags": 8,
+   "va": 3856768,
+   "vsize": 10240,
+   "raw": 3502080,
+   "rsize": 10240
+  },
+  {
+   "name": "DEBUGFONT",
+   "flags": 11,
+   "va": 3867008,
+   "vsize": 41408,
+   "raw": 3457024,
+   "rsize": 41408
+  },
+  {
+   "name": ".XTLID",
+   "flags": 8,
+   "va": 3908416,
+   "vsize": 2456,
+   "raw": 3514368,
+   "rsize": 2456
+  }
+ ],
+ "libraries": [
+  {
+   "name": "XAPILIB",
+   "version": "1.0.5849",
+   "qfe": 1,
+   "approved": 2,
+   "debug": false
+  },
+  {
+   "name": "XBOXKRNL",
+   "version": "1.0.5849",
+   "qfe": 1,
+   "approved": 2,
+   "debug": false
+  },
+  {
+   "name": "XONLINES",
+   "version": "1.0.5849",
+   "qfe": 15,
+   "approved": 1,
+   "debug": false
+  },
+  {
+   "name": "LIBCMT",
+   "version": "1.0.5849",
+   "qfe": 1,
+   "approved": 2,
+   "debug": false
+  },
+  {
+   "name": "D3DX8",
+   "version": "1.0.5849",
+   "qfe": 1,
+   "approved": 2,
+   "debug": false
+  },
+  {
+   "name": "DSOUND",
+   "version": "1.0.5849",
+   "qfe": 11,
+   "approved": 2,
+   "debug": false
+  },
+  {
+   "name": "XVOICE",
+   "version": "1.0.5849",
+   "qfe": 4,
+   "approved": 2,
+   "debug": false
+  },
+  {
+   "name": "VOICMAIL",
+   "version": "1.0.5849",
+   "qfe": 2052,
+   "approved": 2,
+   "debug": false
+  },
+  {
+   "name": "D3D8LTCG",
+   "version": "1.0.5849",
+   "qfe": 15,
+   "approved": 2,
+   "debug": false
+  },
+  {
+   "name": "XGRAPHCL",
+   "version": "1.0.5849",
+   "qfe": 9,
+   "approved": 2,
+   "debug": false
+  },
+  {
+   "name": "XACTENLT",
+   "version": "1.0.5849",
+   "qfe": 6,
+   "approved": 2,
+   "debug": false
+  }
+ ],
+ "kernel_imports": [
+  {
+   "slot": 2909216,
+   "ordinal": 180
+  },
+  {
+   "slot": 2909220,
+   "ordinal": 178
+  },
+  {
+   "slot": 2909224,
+   "ordinal": 171
+  },
+  {
+   "slot": 2909228,
+   "ordinal": 1
+  },
+  {
+   "slot": 2909232,
+   "ordinal": 2
+  },
+  {
+   "slot": 2909236,
+   "ordinal": 4
+  },
+  {
+   "slot": 2909240,
+   "ordinal": 3
+  },
+  {
+   "slot": 2909244,
+   "ordinal": 129
+  },
+  {
+   "slot": 2909248,
+   "ordinal": 166
+  },
+  {
+   "slot": 2909252,
+   "ordinal": 159
+  },
+  {
+   "slot": 2909256,
+   "ordinal": 161
+  },
+  {
+   "slot": 2909260,
+   "ordinal": 98
+  },
+  {
+   "slot": 2909264,
+   "ordinal": 107
+  },
+  {
+   "slot": 2909268,
+   "ordinal": 322
+  },
+  {
+   "slot": 2909272,
+   "ordinal": 47
+  },
+  {
+   "slot": 2909276,
+   "ordinal": 44
+  },
+  {
+   "slot": 2909280,
+   "ordinal": 109
+  },
+  {
+   "slot": 2909284,
+   "ordinal": 100
+  },
+  {
+   "slot": 2909288,
+   "ordinal": 46
+  },
+  {
+   "slot": 2909292,
+   "ordinal": 236
+  },
+  {
+   "slot": 2909296,
+   "ordinal": 226
+  },
+  {
+   "slot": 2909300,
+   "ordinal": 190
+  },
+  {
+   "slot": 2909304,
+   "ordinal": 187
+  },
+  {
+   "slot": 2909308,
+   "ordinal": 219
+  },
+  {
+   "slot": 2909312,
+   "ordinal": 145
+  },
+  {
+   "slot": 2909316,
+   "ordinal": 119
+  },
+  {
+   "slot": 2909320,
+   "ordinal": 151
+  },
+  {
+   "slot": 2909324,
+   "ordinal": 168
+  },
+  {
+   "slot": 2909328,
+   "ordinal": 8
+  },
+  {
+   "slot": 2909332,
+   "ordinal": 189
+  },
+  {
+   "slot": 2909336,
+   "ordinal": 16
+  },
+  {
+   "slot": 2909340,
+   "ordinal": 289
+  },
+  {
+   "slot": 2909344,
+   "ordinal": 225
+  },
+  {
+   "slot": 2909348,
+   "ordinal": 186
+  },
+  {
+   "slot": 2909352,
+   "ordinal": 192
+  },
+  {
+   "slot": 2909356,
+   "ordinal": 221
+  },
+  {
+   "slot": 2909360,
+   "ordinal": 234
+  },
+  {
+   "slot": 2909364,
+   "ordinal": 235
+  },
+  {
+   "slot": 2909368,
+   "ordinal": 99
+  },
+  {
+   "slot": 2909372,
+   "ordinal": 165
+  },
+  {
+   "slot": 2909376,
+   "ordinal": 164
+  },
+  {
+   "slot": 2909380,
+   "ordinal": 301
+  },
+  {
+   "slot": 2909384,
+   "ordinal": 49
+  },
+  {
+   "slot": 2909388,
+   "ordinal": 24
+  },
+  {
+   "slot": 2909392,
+   "ordinal": 128
+  },
+  {
+   "slot": 2909396,
+   "ordinal": 197
+  },
+  {
+   "slot": 2909400,
+   "ordinal": 65
+  },
+  {
+   "slot": 2909404,
+   "ordinal": 113
+  },
+  {
+   "slot": 2909408,
+   "ordinal": 74
+  },
+  {
+   "slot": 2909412,
+   "ordinal": 233
+  },
+  {
+   "slot": 2909416,
+   "ordinal": 211
+  },
+  {
+   "slot": 2909420,
+   "ordinal": 218
+  },
+  {
+   "slot": 2909424,
+   "ordinal": 198
+  },
+  {
+   "slot": 2909428,
+   "ordinal": 200
+  },
+  {
+   "slot": 2909432,
+   "ordinal": 196
+  },
+  {
+   "slot": 2909436,
+   "ordinal": 250
+  },
+  {
+   "slot": 2909440,
+   "ordinal": 246
+  },
+  {
+   "slot": 2909444,
+   "ordinal": 71
+  },
+  {
+   "slot": 2909448,
+   "ordinal": 202
+  },
+  {
+   "slot": 2909452,
+   "ordinal": 40
+  },
+  {
+   "slot": 2909456,
+   "ordinal": 67
+  },
+  {
+   "slot": 2909460,
+   "ordinal": 215
+  },
+  {
+   "slot": 2909464,
+   "ordinal": 203
+  },
+  {
+   "slot": 2909468,
+   "ordinal": 69
+  },
+  {
+   "slot": 2909472,
+   "ordinal": 337
+  },
+  {
+   "slot": 2909476,
+   "ordinal": 336
+  },
+  {
+   "slot": 2909480,
+   "ordinal": 335
+  },
+  {
+   "slot": 2909484,
+   "ordinal": 326
+  },
+  {
+   "slot": 2909488,
+   "ordinal": 172
+  },
+  {
+   "slot": 2909492,
+   "ordinal": 167
+  },
+  {
+   "slot": 2909496,
+   "ordinal": 207
+  },
+  {
+   "slot": 2909500,
+   "ordinal": 83
+  },
+  {
+   "slot": 2909504,
+   "ordinal": 87
+  },
+  {
+   "slot": 2909508,
+   "ordinal": 81
+  },
+  {
+   "slot": 2909512,
+   "ordinal": 17
+  },
+  {
+   "slot": 2909516,
+   "ordinal": 182
+  },
+  {
+   "slot": 2909520,
+   "ordinal": 179
+  },
+  {
+   "slot": 2909524,
+   "ordinal": 15
+  },
+  {
+   "slot": 2909528,
+   "ordinal": 359
+  },
+  {
+   "slot": 2909532,
+   "ordinal": 358
+  },
+  {
+   "slot": 2909536,
+   "ordinal": 149
+  },
+  {
+   "slot": 2909540,
+   "ordinal": 97
+  },
+  {
+   "slot": 2909544,
+   "ordinal": 324
+  },
+  {
+   "slot": 2909548,
+   "ordinal": 294
+  },
+  {
+   "slot": 2909552,
+   "ordinal": 277
+  },
+  {
+   "slot": 2909556,
+   "ordinal": 143
+  },
+  {
+   "slot": 2909560,
+   "ordinal": 259
+  },
+  {
+   "slot": 2909564,
+   "ordinal": 224
+  },
+  {
+   "slot": 2909568,
+   "ordinal": 302
+  },
+  {
+   "slot": 2909572,
+   "ordinal": 258
+  },
+  {
+   "slot": 2909576,
+   "ordinal": 255
+  },
+  {
+   "slot": 2909580,
+   "ordinal": 340
+  },
+  {
+   "slot": 2909584,
+   "ordinal": 323
+  },
+  {
+   "slot": 2909588,
+   "ordinal": 160
+  },
+  {
+   "slot": 2909592,
+   "ordinal": 279
+  },
+  {
+   "slot": 2909596,
+   "ordinal": 327
+  },
+  {
+   "slot": 2909600,
+   "ordinal": 328
+  },
+  {
+   "slot": 2909604,
+   "ordinal": 199
+  },
+  {
+   "slot": 2909608,
+   "ordinal": 184
+  },
+  {
+   "slot": 2909612,
+   "ordinal": 269
+  },
+  {
+   "slot": 2909616,
+   "ordinal": 291
+  },
+  {
+   "slot": 2909620,
+   "ordinal": 217
+  },
+  {
+   "slot": 2909624,
+   "ordinal": 360
+  },
+  {
+   "slot": 2909628,
+   "ordinal": 357
+  },
+  {
+   "slot": 2909632,
+   "ordinal": 325
+  },
+  {
+   "slot": 2909636,
+   "ordinal": 354
+  },
+  {
+   "slot": 2909640,
+   "ordinal": 210
+  },
+  {
+   "slot": 2909644,
+   "ordinal": 173
+  },
+  {
+   "slot": 2909648,
+   "ordinal": 175
+  },
+  {
+   "slot": 2909652,
+   "ordinal": 176
+  },
+  {
+   "slot": 2909656,
+   "ordinal": 339
+  },
+  {
+   "slot": 2909660,
+   "ordinal": 338
+  },
+  {
+   "slot": 2909664,
+   "ordinal": 349
+  },
+  {
+   "slot": 2909668,
+   "ordinal": 347
+  },
+  {
+   "slot": 2909672,
+   "ordinal": 346
+  },
+  {
+   "slot": 2909676,
+   "ordinal": 345
+  },
+  {
+   "slot": 2909680,
+   "ordinal": 344
+  },
+  {
+   "slot": 2909684,
+   "ordinal": 195
+  },
+  {
+   "slot": 2909688,
+   "ordinal": 252
+  },
+  {
+   "slot": 2909692,
+   "ordinal": 253
+  },
+  {
+   "slot": 2909696,
+   "ordinal": 158
+  },
+  {
+   "slot": 2909700,
+   "ordinal": 304
+  },
+  {
+   "slot": 2909704,
+   "ordinal": 305
+  },
+  {
+   "slot": 2909708,
+   "ordinal": 228
+  },
+  {
+   "slot": 2909712,
+   "ordinal": 156
+  },
+  {
+   "slot": 2909716,
+   "ordinal": 150
+  },
+  {
+   "slot": 2909720,
+   "ordinal": 137
+  },
+  {
+   "slot": 2909724,
+   "ordinal": 355
+  },
+  {
+   "slot": 2909728,
+   "ordinal": 353
+  },
+  {
+   "slot": 2909732,
+   "ordinal": 86
+  },
+  {
+   "slot": 2909736,
+   "ordinal": 62
+  },
+  {
+   "slot": 2909740,
+   "ordinal": 247
+  },
+  {
+   "slot": 2909744,
+   "ordinal": 126
+  },
+  {
+   "slot": 2909748,
+   "ordinal": 127
+  },
+  {
+   "slot": 2909752,
+   "ordinal": 42
+  },
+  {
+   "slot": 2909756,
+   "ordinal": 41
+  },
+  {
+   "slot": 2909760,
+   "ordinal": 181
+  },
+  {
+   "slot": 2909764,
+   "ordinal": 312
+  },
+  {
+   "slot": 2909768,
+   "ordinal": 95
+  },
+  {
+   "slot": 2909772,
+   "ordinal": 260
+  },
+  {
+   "slot": 2909776,
+   "ordinal": 308
+  },
+  {
+   "slot": 2909780,
+   "ordinal": 85
+  },
+  {
+   "slot": 2909784,
+   "ordinal": 84
+  },
+  {
+   "slot": 2909788,
+   "ordinal": 356
+  },
+  {
+   "slot": 2909792,
+   "ordinal": 142
+  },
+  {
+   "slot": 2909796,
+   "ordinal": 139
+  },
+  {
+   "slot": 2909800,
+   "ordinal": 23
+  },
+  {
+   "slot": 2909804,
+   "ordinal": 153
+  },
+  {
+   "slot": 2909808,
+   "ordinal": 170
+  },
+  {
+   "slot": 2909812,
+   "ordinal": 169
+  }
+ ]
+}
